@@ -68,7 +68,7 @@ function panelMarkup(p) {
   const photos = p.photos || [];
   const btn = (ph, i, mod = "") => `
     <button class="parcel-photo ${mod}" type="button" data-photo-index="${i}">
-      <img src="${esc(ph.src)}" alt="${esc(p.name)}" loading="lazy" />
+      <img src="${esc(ph.src)}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" />
       <span class="photo-credit">${esc(ph.credit || "")}</span>
     </button>`;
   const gallery = photos.slice(1);
@@ -80,7 +80,7 @@ function panelMarkup(p) {
     : "";
   const reels = (p.reels || []).map((r) => `
     <a class="reel-card" href="${esc(r.url)}" target="_blank" rel="noopener">
-      ${r.thumb ? `<img src="${esc(r.thumb)}" alt="" loading="lazy" />` : "<span></span>"}
+      ${r.thumb ? `<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" />` : "<span></span>"}
       <div>
         <div class="reel-author">@${esc(r.author)}</div>
         <div class="reel-says">${esc(r.says)}</div>
@@ -93,6 +93,7 @@ function panelMarkup(p) {
       <p class="place-sub">${esc([k.label, p.name_local, p.region].filter(Boolean).join(" · "))}</p>
       <p class="place-desc">${esc(p.description)}</p>
       <div class="details-list">
+        ${row("Рейтинг Google", p.rating ? `★ ${p.rating}` : "")}
         ${row("Години роботи", p.hours)}
         ${row("Вартість", p.price)}
         ${row("Адреса", p.address)}
@@ -134,6 +135,7 @@ function openPanel(p, { push = true } = {}) {
   layoutNode.classList.add("panel-open");
   panelNode.setAttribute("aria-hidden", "false");
   if (push) history.replaceState(null, "", `#${encodeURIComponent(p.id)}`);
+  map.flyTo([p.lat, p.lng], Math.max(map.getZoom(), p.kind === "city" ? 12 : 14), { duration: 0.8 });
   render();
   setTimeout(() => map.invalidateSize(), 260);
 }
