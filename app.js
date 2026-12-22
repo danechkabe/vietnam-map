@@ -99,8 +99,8 @@ function panelMarkup(p) {
         ${linkRow("Сайт", p.website)}
       </div>
       ${photoMarkup}
-      <div class="section-label">Рілси про це місце · ${(p.reels || []).length}</div>
-      <div class="reel-list">${reels}</div>
+      ${(p.notes || []).map((n) => `<div class="tip-card">💬 ${esc(n)}</div>`).join("")}
+      ${(p.reels || []).length ? `<div class="section-label">Рілси про це місце · ${p.reels.length}</div><div class="reel-list">${reels}</div>` : ""}
       <div class="panel-actions">
         <a class="action-link action-link--maps" href="${esc(p.google_maps_url)}" target="_blank" rel="noopener">
           <img src="./assets/maps.png" alt="" /><span>Google Maps</span>
@@ -122,7 +122,7 @@ function render({ fit = false } = {}) {
     m.bindTooltip(esc(p.name), { direction: "top", offset: [0, -16] });
     clusterLayer.addLayer(m);
   });
-  const reels = new Set(places.flatMap((p) => p.reels.map((r) => r.code)));
+  const reels = new Set(places.flatMap((p) => (p.reels || []).map((r) => r.code)));
   countsNode.textContent = `${items.length} місць з ${reels.size} рілсів · оновлено ${window.__updated || ""}`;
   if (fit && items.length) map.fitBounds(L.latLngBounds(items.map((p) => [p.lat, p.lng])), { padding: [30, 30] });
 }

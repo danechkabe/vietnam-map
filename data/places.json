@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 15:49",
+ "updated": "2026-12-22 16:07",
  "places": [
   {
    "id": "da-nang",
@@ -15,6 +15,7 @@
    "address": "Дананг, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.068501,108.2240242",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_da-nang.jpg",
@@ -124,6 +125,7 @@
    "address": "Ханой, В'єтнам",
    "website": "https://hanoi.gov.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0283334,105.854041",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_hanoi.jpg",
@@ -233,6 +235,7 @@
    "address": "Са-Па, провінція Лаокай, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3153883,103.8399788",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_sa-pa.jpg",
@@ -335,6 +338,7 @@
    "address": "Hội An, Quảng Nam, Vietnam",
    "website": "https://gratitudevietnam.com/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.8683304,108.3502537",
+   "notes": [],
    "photos": [
     {
      "src": "photos/De_fNaHyLrT_008.jpg",
@@ -436,6 +440,7 @@
    "address": "Ніньбінь, провінція Ніньбінь, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2572484,105.9718894",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_ninh-binh.jpg",
@@ -531,6 +536,7 @@
    "address": "Хошимін, В'єтнам",
    "website": "https://www.hochiminhcity.gov.vn/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7737261,106.7166008",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_ho-chi-minh-city.jpg",
@@ -626,6 +632,7 @@
    "address": "Hoa Ninh, Hoa Vang, Da Nang, Vietnam",
    "website": "https://banahills.sunworld.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0127349,108.0520377",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DeHrPalOSF7_042.jpg",
@@ -709,6 +716,7 @@
    "address": "Міжнародний пасажирський порт Халонг, Бай Тяй, м. Халонг, провінція Куангнінь",
    "website": "https://halongbay.com.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.9084384,107.0682782",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DeHrPalOSF7_076.jpg",
@@ -792,7 +800,14 @@
    "address": "Далат, провінція Ламдонг, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.9082632,108.4572089",
+   "notes": [],
    "photos": [
+    {
+     "src": "photos/wiki_da-lat.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Da_Lat",
+     "reel": null
+    },
     {
      "src": "photos/DfWh-bHxMeq_001.jpg",
      "credit": "@vietnammoment",
@@ -869,7 +884,14 @@
    "address": "Нячанг, провінція Кханьхоа, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2084991,109.2871204",
+   "notes": [],
    "photos": [
+    {
+     "src": "photos/wiki_nha-trang.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Nha_Trang",
+     "reel": null
+    },
     {
      "src": "photos/Dfg_IhuSTy5_014.jpg",
      "credit": "@vietnam.meetuptours",
@@ -951,6 +973,7 @@
    "address": "Sơn Trạch, Bố Trạch, Quảng Bình, Vietnam (≈45 км на північний захід від Донгхої)",
    "website": "https://phongnhakebang.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.5918,106.2837",
+   "notes": [],
    "photos": [
     {
      "src": "photos/Df7K1NHOKBk_004.jpg",
@@ -1029,6 +1052,7 @@
    "address": "Хюе, провінція Тхианьтхьєн-Хюе, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4639321,107.5863388",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_hue.jpg",
@@ -1112,6 +1136,7 @@
    "address": "Sun World Fansipan Legend, Tả Van / Sa Pa, провінція Лаокай, В'єтнам",
    "website": "https://sunworld.vn/en/sun-world-fansipan-legend",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3066106,103.7747781",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DdjSa3MS3Za_006.jpg",
@@ -1166,6 +1191,7 @@
    "address": "Перевал Хайвань, між провінцією Хюе та містом Дананг, В'єтнам",
    "website": "https://dsvn.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0715831,108.2092693",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DeHrPalOSF7_063.jpg",
@@ -1219,6 +1245,7 @@
    "address": "Національний парк Фоння-Ке Банг, повіт Бо Чать, провінція Куангчі (до 2025 — Куангбінь), В'єтнам; відправлення з офісу Oxalis Adventure у селищі Фоння",
    "website": "https://oxalisadventure.com",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.4553,106.2889",
+   "notes": [],
    "photos": [
     {
      "src": "photos/Df7K1NHOKBk_003.jpg",
@@ -1278,6 +1305,7 @@
    "address": "Xã Tà Xùa, huyện Bắc Yên, tỉnh Sơn La, Việt Nam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.2483024,104.4304229",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfT1QyHJAhV_043.jpg",
@@ -1326,6 +1354,7 @@
    "address": "Острів Фукуок, провінція Анзянг (раніше Кієнзянг), В'єтнам",
    "website": "https://nha-hang-happy.localo.site/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.1336078,103.984045",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_011.jpg",
@@ -1375,6 +1404,7 @@
    "address": "Стартова точка: місто Ха Занг, провінція Ха Занг, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8168007,104.9504515",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgXwmi9Aw8q_010.jpg",
@@ -1390,6 +1420,12 @@
      "src": "photos/DgjszNuTpZI_007.jpg",
      "credit": "@vnexpress_hanoi",
      "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/wiki_ha-giang-loop.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/H%C3%A0_Giang_province",
+     "reel": null
     }
    ],
    "reels": [
@@ -1423,6 +1459,7 @@
    "address": "Tràng An, Phường Hoa Lư, Ninh Bình, Việt Nam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2594323,105.9131606",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DeHrPalOSF7_008.jpg",
@@ -1477,6 +1514,7 @@
    "address": "",
    "website": "https://www.instagram.com/coastalmart_vn/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2451,109.1943",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgZNirsSswT_003.jpg",
@@ -1513,6 +1551,7 @@
    "address": "Bãi Dài, Gành Dầu, Đặc khu Phú Quốc, Tỉnh An Giang, Việt Nam",
    "website": "https://vinwonders.com/en/grand-world-phu-quoc/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.32494,103.8581376",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_011.jpg",
@@ -1550,6 +1589,7 @@
    "address": "Центральний цирк (Rạp Xiếc Trung ương), 67–69 Trần Nhân Tông, Hai Bà Trưng, Ханой",
    "website": "https://lumishow.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0178,105.8466",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgsEYRoJNsb_005.jpg",
@@ -1586,6 +1626,7 @@
    "address": "Острів Хонче (Hòn Tre), Vĩnh Nguyên, Нячанг, провінція Кханьхоа",
    "website": "https://vinwonders.com",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2096,109.2297",
+   "notes": [],
    "photos": [
     {
      "src": "photos/Dfg_IhuSTy5_003.jpg",
@@ -1622,6 +1663,7 @@
    "address": "Đường 23 Tháng 8, phường Thuận Hòa (Phú Xuân), місто Хюе, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4689726,107.5781266",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_008.jpg",
@@ -1659,6 +1701,7 @@
    "address": "Xuân Thiều Resort Area, Nguyễn Tất Thành, Hòa Hiệp Nam, Liên Chiểu, Đà Nẵng",
    "website": "https://mikazukiwaterpark.com",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.118,108.123",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DeHrPalOSF7_017.jpg",
@@ -1695,6 +1738,7 @@
    "address": "Xã Đàm Thủy, Tỉnh Cao Bằng, Việt Nam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8539003,106.7232867",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfGq5YQz4jw_006.jpg",
@@ -1737,6 +1781,7 @@
    "address": "Phố Phùng Hưng / Phố Đường Tàu, район Хоанкьєм, Ханой",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0295823,105.8433197",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_002.jpg",
@@ -1774,6 +1819,7 @@
    "address": "Chau Chu Mountain, Thuy Xuan, Hue 530000, Vietnam (близько 10 км на південь від центру Хюе)",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.3990174,107.5903393",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_008.jpg",
@@ -1811,11 +1857,24 @@
    "address": "Хионг Тхо, Хионг Ча (приблизно 12 км від центру Хюе), Тхуатхьєн-Хюе, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.3877545,107.5677832",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_008.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_minh-mang-tomb_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Minh_M%E1%BA%A1ng-036.JPG",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_minh-mang-tomb_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Minh_M%E1%BA%A1ng-040.JPG",
+     "reel": null
     }
    ],
    "reels": [
@@ -1842,11 +1901,18 @@
    "address": "Дельта Меконгу, південний В'єтнам (найпопулярніші точки: Мітхо, Бенче, Кантхо)",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.0452,105.7469",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_010.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_mekong-delta.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Mekong_Delta",
+     "reel": null
     }
    ],
    "reels": [
@@ -1873,6 +1939,7 @@
    "address": "Tổ 19, thôn 1, xã Tà Nung, TP. Đà Lạt, Lâm Đồng",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.8605,108.3965",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfWh-bHxMeq_001.jpg",
@@ -1909,6 +1976,7 @@
    "address": "Долина Мионг Хоа, поруч із селами Лаочай і Тафан, за 8–10 км від Са Па, провінція Лаокай",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3,103.87",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_004.jpg",
@@ -1940,6 +2008,7 @@
    "address": "Провінція Каобанг, північний В'єтнам; центр — місто Каобанг",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.7426936,106.1060926",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgjszNuTpZI_008.jpg",
@@ -1971,6 +2040,7 @@
    "address": "16–18 An Nhon 3, Phường An Hải, Đà Nẵng, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0693218,108.2338885",
+   "notes": [],
    "photos": [
     {
      "src": "photos/Dd8lXIJz1yu_008.jpg",
@@ -2007,11 +2077,24 @@
    "address": "Cẩm Thanh, Hội An (нині Hội An Đông, Дананг), ~3 км на південний схід від старого міста",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.8775,108.3715",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_007.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_bay-mau-coconut-forest_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Hoi_An,_Vietnam_(3340893082).jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_bay-mau-coconut-forest_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Hoi_An,_Vietnam_(3340064859).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2038,11 +2121,24 @@
    "address": "Côn Đảo, особлива зона Кондао, Хошимін, В'єтнам",
    "website": "http://condaoresort.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.6778963,106.6011901",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgjszNuTpZI_023.jpg",
      "credit": "@vnexpress_hanoi",
      "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/commons_con-dao_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:V%C3%A2n_S%C6%A1n_t%E1%BB%B1_C%C3%B4n_%C4%90%E1%BA%A3o_-_panoramio.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_con-dao_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_n%C6%B0%E1%BB%9Bc_ng%E1%BB%8Dt_C%C3%B4n_D%E1%BA%A3o_-_panoramio.jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2069,6 +2165,7 @@
    "address": "Куїнён, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8964735,109.0327591",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgjszNuTpZI_018.jpg",
@@ -2100,6 +2197,7 @@
    "address": "81 Huyền Trân Công Chúa, Ngũ Hành Sơn, Đà Nẵng",
    "website": "https://nguhanhson.org",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.00402,108.2627745",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_006.jpg",
@@ -2137,7 +2235,14 @@
    "address": "Мок Тяу, провінція Шонла, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8702795,104.6292295",
+   "notes": [],
    "photos": [
+    {
+     "src": "photos/wiki_moc-chau.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/M%E1%BB%99c_Ch%C3%A2u_(town)",
+     "reel": null
+    },
     {
      "src": "photos/DfT1QyHJAhV_003.jpg",
      "credit": "@bel4iy",
@@ -2173,6 +2278,7 @@
    "address": "28 Võ Văn Tần, Phường Xuân Hòa (колишній район 3), Хошимін",
    "website": "https://www.baotangchungtichchientranh.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7793647,106.6922806",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_009.jpg",
@@ -2210,6 +2316,7 @@
    "address": "Муйне, Фантх'єт, провінція Ламдонг (раніше Біньтхуан), В'єтнам",
    "website": "https://www.centarahotelsresorts.com/centara/cmv",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.9468964,108.2686757",
+   "notes": [],
    "photos": [
     {
      "src": "photos/wiki_mui-ne.jpg",
@@ -2252,6 +2359,7 @@
    "address": "Duy Phú, Duy Xuyên, провінція Куангнам (м. Дананг), В'єтнам; близько 40 км на захід від Хойана",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.7634,108.1239",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DhBWKTOh23-_009.jpg",
@@ -2294,6 +2402,7 @@
    "address": "Станція Ханой (Ga Hà Nội), 120 Lê Duẩn, Hoàn Kiếm, Ханой",
    "website": "https://dsvn.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0242144,105.8410943",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DgMoBB8BWUc_016.jpg",
@@ -2304,6 +2413,12 @@
      "src": "photos/DgMoBB8BWUc_019.jpg",
      "credit": "@alexandr.khyzhniak",
      "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/wiki_vietnam-night-train.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/North%E2%80%93South_railway_(Vietnam)",
+     "reel": null
     }
    ],
    "reels": [
@@ -2330,6 +2445,7 @@
    "address": "Phường Hoàn Kiếm, Hà Nội, Вʼєтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0288313,105.8525357",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_002.jpg",
@@ -2367,11 +2483,24 @@
    "address": "Острів Ті Топ, затока Халонг, місто Халонг, провінція Куангнінь, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8561,107.0889",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_005.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_ti-top-island_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Our_Boat_from_the_Kayak_(3695241396).jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_ti-top-island_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Kayaking_in_Halong_Bay_(3694432205).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2398,11 +2527,24 @@
    "address": "Станція канатної дороги Hòn Thơm: An Thới, особливий округ Фукуок, пров. Анзянг (посадка на півдні острова Фукуок)",
    "website": "https://sunworld.vn",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.9542801,104.0176176",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_011.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_hon-thom-island_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Cap-treo-hon-thom-4.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_hon-thom-island_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Cap-treo-hon-thom-3.jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2429,6 +2571,7 @@
    "address": "Nguyễn Phúc Nguyên, Kim Long, Huế",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4537195,107.5445808",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_008.jpg",
@@ -2466,6 +2609,7 @@
    "address": "Річка Хионг, м. Хюе, провінція Тхирен-Хюе; човни відходять від набережної Ле Лой / Нгуєн Шиет",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4947888,107.5791468",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_008.jpg",
@@ -2503,6 +2647,7 @@
    "address": "Khe Dau Ha, Ninh Xuan, Hoa Lu, Ninh Binh",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2427541,105.9324334",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_003.jpg",
@@ -2534,6 +2679,7 @@
    "address": "Острів Бо Хон (Bo Hon), затока Халонг, Ха Лонг, Куангнінь, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.9042,107.0928",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_005.jpg",
@@ -2571,11 +2717,24 @@
    "address": "вул. Хай Ба Чунг (Hai Ba Trung), Хойан Тай, Хойан, Дананг, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.902,108.356",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_007.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_an-bang-beach_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Agribank_-_Hoi_An_Bearch_Resort_-_panoramio.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_an-bang-beach_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Agribank_-_Hoi_An_Bearch_Resort_-_panoramio_(1).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2602,11 +2761,24 @@
    "address": "Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Дананг, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0756254,108.2468784",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_006.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_my-khe-beach_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Temple_in_Phan_Rang%E2%80%93Th%C3%A1p_Ch%C3%A0m_Vietnam.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_my-khe-beach_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_Ch%C3%ADnh_tr%E1%BB%8B_Tp._%C4%90%C3%A0_N%E1%BA%B5ng.jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2633,11 +2805,18 @@
    "address": "Bãi Sao, An Thới, Phú Quốc, An Giang, Vietnam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.052473,104.0351928",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_011.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_sao-beach-phu-quoc_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Bai_Sao,_Ph%C3%BA_Qu%E1%BB%91c,_Vietnam_(3870300491).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2664,6 +2843,7 @@
    "address": "Пором Ван Єн (Vạn Yên), водосховище річки Да, на північ від Мок Тяу, пров. Шонла",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.1,104.55",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfT1QyHJAhV_022.jpg",
@@ -2700,11 +2880,24 @@
    "address": "Phường Sơn Trà, Thành phố Đà Nẵng, Việt Nam",
    "website": "http://wikitravel.org/en/Da_Nang#b",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.12049,108.2647075",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_006.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_son-tra-peninsula_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Red-shanked_douc_langur_(Pygathrix_nemaeus)_female_and_juvenile_Son_Tra_4.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_son-tra-peninsula_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Red-shanked_douc_langur_(Pygathrix_nemaeus)_female_and_juvenile_Son_Tra.jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2731,6 +2924,7 @@
    "address": "Nguyễn Huệ, Phường Bến Nghé, 1-й район, Хошимін",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7754135,106.7001378",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_009.jpg",
@@ -2768,6 +2962,7 @@
    "address": "Công trường Quách Thị Trang, phường Bến Thành, район 1, Хошімін",
    "website": "https://benthanhmarket.vn/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7725301,106.6980365",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_009.jpg",
@@ -2805,11 +3000,24 @@
    "address": "Sun Premier Village Primavera, An Thới, Phú Quốc, An Giang, Vietnam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.0294252,104.0083142",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_011.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_sunset-town-phu-quoc_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Sun_Grand_City_New_An_Th%E1%BB%9Bi_(52681391688).jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_sunset-town-phu-quoc_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Sun_Grand_City_New_An_Th%E1%BB%9Bi_(52681175554).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2836,11 +3044,24 @@
    "address": "Cát Cát, Xã Tả Van, Tỉnh Lào Cai, Việt Nam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3309651,103.8339613",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_004.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_cat-cat-village_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Cat_Cat_Waterfalls,_Sa_Pa,_Vietnam,_20240126_1230_3628.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_cat-cat-village_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Cat_Cat_Waterfalls,_Sa_Pa,_Vietnam,_20240126_1229_3625.jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2867,6 +3088,7 @@
    "address": "Вершина перевалу О Ки Хо (Ô Quy Hồ), поблизу Са-Па, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3575,103.7706",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfoZ5DjTMgB_010.jpg",
@@ -2903,6 +3125,7 @@
    "address": "1 Công xã Paris, Bến Nghé, 1-й район, Хошимін",
    "website": "https://www.hochiminhcity.gov.vn/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.77978,106.69902",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_009.jpg",
@@ -2940,11 +3163,24 @@
    "address": "Khu phố cổ, quận Hoàn Kiếm, Hà Nội (між озером Хоанкем і ринком Донгсуан)",
    "website": "http://Vietnam-Rejser.dk",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0347561,105.8515999",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_002.jpg",
      "credit": "@work.in.vietnam",
      "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/commons_hanoi-old-quarter_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_Gia_Ng%C6%B0.jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_hanoi-old-quarter_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Woman_selling_vegetables_(3694382185).jpg",
+     "reel": null
     }
    ],
    "reels": [
@@ -2971,6 +3207,7 @@
    "address": "Trường Yên, Hoa Lư, Ninh Bình, Việt Nam",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.283483,105.8995986",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_003.jpg",
@@ -3008,6 +3245,7 @@
    "address": "58 Quốc Tử Giám, Văn Miếu – Quốc Tử Giám, Ханой",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0287903,105.8359533",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfHoXOAn7B6_002.jpg",
@@ -3045,6 +3283,7 @@
    "address": "Район Ханг Донг, ≈13–15 км від центру Та Суа, комуна Та Суа, провінція Шонла",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.3,104.5",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfT1QyHJAhV_048.jpg",
@@ -3081,6 +3320,7 @@
    "address": "Плато Мак Чау, провінція Шонла, В'єтнам",
    "website": "",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8333,104.6833",
+   "notes": [],
    "photos": [
     {
      "src": "photos/DfT1QyHJAhV_009.jpg",
@@ -3091,6 +3331,12 @@
      "src": "photos/DfT1QyHJAhV_012.jpg",
      "credit": "@bel4iy",
      "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/wiki_muong-chai-tea-plantation.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/M%E1%BB%99c_Ch%C3%A2u_(town)",
+     "reel": null
     }
    ],
    "reels": [
@@ -3102,6 +3348,144 @@
      "thumb": "photos/DfT1QyHJAhV_009.jpg"
     }
    ]
+  },
+  {
+   "id": "dalat-fairytale-land",
+   "name": "Dalat Fairytale Land (Казкова країна Далат)",
+   "name_local": "Dalat Fairytale Land",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "attraction",
+   "lat": 11.9427,
+   "lng": 108.413,
+   "description": "Казковий парк просто неба в Далаті: мініатюрні замки, будиночки в стилі європейських казок, фігури персонажів і фотозони серед квітів. Поруч — винний льох Vinh Tien, тож часто беруть комбінований квиток. Приходьте ближче до відкриття або ввечері, щоб уникнути натовпів на фото; офіціантка в закладі радила це місце.",
+   "hours": "щодня приблизно 8:00–17:00 (джерела розходяться: 7:30–17:00), останній вхід за годину до закриття",
+   "price": "ціни в джерелах різняться (від ~70 000 до ~380 000 VND для дорослого; діти 80–140 см — ~190 000 VND, до 80 см безкоштовно) — уточнюйте на сайті",
+   "address": "81D Hoàng Văn Thụ, Phường 5, Đà Lạt, Lâm Đồng",
+   "website": "https://dalatfairytaleland.com",
+   "google_maps_url": "https://maps.app.goo.gl/wsM15XYUgXaH5vQo8",
+   "notes": [
+    "Порадила офіціантка в закладі"
+   ],
+   "photos": [],
+   "reels": []
+  },
+  {
+   "id": "happy-hill-coffee-tuyen-lam",
+   "name": "Happy Hill Coffee (острів-серце на озері Туєн Лам)",
+   "name_local": "Đảo trái tim Hồ Tuyền Lâm (Happy Hill Coffee)",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "venue",
+   "lat": 11.8714,
+   "lng": 108.4178,
+   "description": "Затишна кав'ярня на штучному острівці у формі серця посеред озера Туєн Лам. Звідси відкриваються краєвиди на воду та соснові пагорби, а ще тут гарні фотозони. Порада: приїжджайте зранку або перед заходом сонця, коли менше людей і м'якше світло. Дорога з центру Далата займає близько 20–30 хвилин.",
+   "hours": "щодня 7:00–17:30 (за даними Trip.com, краще перевірити перед візитом)",
+   "price": "вхід вільний, оплата лише за напої та їжу",
+   "address": "Hồ Tuyền Lâm, Đà Lạt, Lâm Đồng (plus code VCM9+H4)",
+   "website": "",
+   "google_maps_url": "https://maps.app.goo.gl/VMrguUUrkV1tG8Nu9",
+   "notes": [
+    "Порадила офіціантка в закладі"
+   ],
+   "photos": [],
+   "reels": []
+  },
+  {
+   "id": "puppy-farm-da-lat",
+   "name": "Puppy Farm (Ферма цуценят), Далат",
+   "name_local": "Puppy Farm Đà Lạt",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "attraction",
+   "lat": 11.964233,
+   "lng": 108.391468,
+   "description": "Затишна ферма-кафе біля Далата, де по галявинах бігають десятки собак: хаскі, коргі, золотисті ретривери, самоїди та інші. Можна гратися з ними, фотографуватися, пити каву й покататися на картингу чи іншій розвазі. Приїжджайте зранку, поки спекотно менше, а собаки активніші, і пам'ятайте, що напої в квиток не входять.",
+   "hours": "щодня 7:30–17:30",
+   "price": "дорослі ≈100 000 VND, діти 0,9–1,3 м ≈50 000 VND, до 0,9 м безкоштовно (напої окремо)",
+   "address": "Cam Ly, Phường Lang Biang, Đà Lạt, Lâm Đồng (≈8 км від центру)",
+   "website": "",
+   "google_maps_url": "https://maps.app.goo.gl/yYJd5Qs39fu9D8ez5",
+   "notes": [
+    "Порадила офіціантка в закладі"
+   ],
+   "photos": [],
+   "reels": []
+  },
+  {
+   "id": "datanla-waterfall",
+   "name": "Водоспад Датанла",
+   "name_local": "Thác Datanla",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "nature",
+   "lat": 11.901177,
+   "lng": 108.448844,
+   "description": "Каскадний водоспад у соснових лісах на перевалі Прен біля Далата, до якого можна спуститися пішки або на альпійських санях (Alpine Coaster) серед джунглів. Поруч є зіплайн і мотузкові траси, а в самому ущелині популярний каньйонінг. Приїжджайте зранку, щоб уникнути черг на коастер, і візьміть взуття, що не ковзає.",
+   "hours": "щодня приблизно 7:30–17:00 (джерела розходяться: 7:00–17:00 або 7:30–16:30)",
+   "price": "вхід ≈ 50 000–80 000 ₫ дорослий, ≈ 25 000–50 000 ₫ дитина; Alpine Coaster окремо (≈ 130 000 ₫ в обидва боки)",
+   "address": "Національне шосе 20, перевал Прен, Далат, провінція Ламдонг",
+   "website": "",
+   "google_maps_url": "https://maps.app.goo.gl/dYRE4SKwkr2GMQjF9",
+   "notes": [
+    "Порадила офіціантка в закладі"
+   ],
+   "photos": [
+    {
+     "src": "photos/commons_datanla-waterfall_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t_(3).JPG",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_datanla-waterfall_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t.JPG",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_datanla-waterfall_2.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Datanla,_%C4%90%C3%A0_L%E1%BA%A1t_(2).JPG",
+     "reel": null
+    }
+   ],
+   "reels": []
+  },
+  {
+   "id": "lam-vien-square",
+   "name": "Площа Лам Вієн",
+   "name_local": "Quảng trường Lâm Viên",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "attraction",
+   "lat": 11.9375,
+   "lng": 108.4448,
+   "description": "Головна площа Далата на березі озера Суан Хионг із величезним скляним куполом-«артишоком» і фігурою у формі розкритої квітки. Вдень тут гуляють сім'ї та знімають фото, а ввечері площа підсвічується й оживає. Найкраще приходити на світанку або надвечір, коли прохолодно, а потім пройтися набережною озера.",
+   "hours": "цілодобово (громадський простір)",
+   "price": "безкоштовно",
+   "address": "Đ. Trần Quốc Toản, Phường 1, Đà Lạt, Lâm Đồng",
+   "website": "https://localvietnam.com/lam-dong/dalat/lam-vien-square/",
+   "google_maps_url": "https://maps.app.goo.gl/7tvvQyyY7G4DEf3n6",
+   "notes": [
+    "Порадила офіціантка в закладі"
+   ],
+   "photos": [
+    {
+     "src": "photos/commons_lam-vien-square_0.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Ph%C6%B0%E1%BB%9Dng_10,_Dalat,_L%C3%A2m_%C4%90%E1%BB%93ng,_Vietnam_-_panoramio_(1).jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_lam-vien-square_1.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_-_panoramio_(3).jpg",
+     "reel": null
+    },
+    {
+     "src": "photos/commons_lam-vien-square_2.jpg",
+     "credit": "Wikimedia Commons",
+     "page": "https://commons.wikimedia.org/wiki/File:Hai_B%C3%AAn_l%C3%A0_Th%C3%B4ng_%E1%BB%9F_%C4%91%C3%A0_l%E1%BA%A1t_-_panoramio.jpg",
+     "reel": null
+    }
+   ],
+   "reels": []
   }
  ],
  "reels_total": 24,

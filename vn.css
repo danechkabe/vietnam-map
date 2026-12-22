@@ -31,3 +31,5 @@
   .kind-chip { min-height: 36px; padding: 0 12px; }
   .parcel-panel { box-sizing: border-box; overflow: hidden; }
 }
+
+.tip-card { margin: 14px 0; padding: 12px 14px; border-radius: 18px; background: #fff6d6; border: 1px solid #f0d77a; font-weight: 800; font-size: 14px; }
