@@ -1,0 +1,33 @@
+.hero-bar { grid-template-columns: auto 1fr; }
+.hero-flag { font-size: 0.8em; }
+.kind-filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.kind-chip {
+  min-height: 40px; padding: 0 14px; border: 1px solid rgba(24, 33, 20, 0.72); border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82); color: var(--ink); cursor: pointer; font: inherit; font-size: 13px; font-weight: 900;
+}
+.kind-chip.is-active { background: var(--ink); color: #fff; }
+.place-sub { margin: -6px 0 12px; color: var(--muted); font-weight: 700; font-size: 14px; }
+.place-desc { margin: 0 0 14px; line-height: 1.5; font-size: 15px; }
+.reel-list { display: grid; gap: 10px; margin: 14px 0; }
+.reel-card {
+  display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: center; padding: 10px;
+  border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,0.7); color: var(--ink); text-decoration: none;
+}
+.reel-card:hover { background: #fff; }
+.reel-card img { width: 64px; height: 86px; object-fit: cover; border-radius: 12px; }
+.reel-card .reel-author { font-weight: 900; font-size: 13px; }
+.reel-card .reel-says { font-size: 13px; line-height: 1.4; margin-top: 4px; }
+.reel-card .reel-open { font-size: 12px; font-weight: 800; color: #d6336c; margin-top: 6px; }
+.section-label { margin: 16px 0 6px; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.photo-credit { position: absolute; left: 8px; bottom: 8px; padding: 2px 8px; border-radius: 999px; background: rgba(0,0,0,.55); color: #fff; font-size: 11px; font-weight: 700; }
+.parcel-photo { position: relative; }
+.lightbox-credit { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); color: #fff; font-weight: 800; font-size: 13px; background: rgba(0,0,0,.5); padding: 4px 12px; border-radius: 999px; }
+.lightbox-credit a { color: #fff; }
+@media (max-width: 900px) { .hero-bar { grid-template-columns: 1fr; } .kind-filters { justify-content: flex-start; } }
+.reel-card > div, .detail-row strong { min-width: 0; overflow-wrap: anywhere; }
+.parcel-details, .panel-content { min-width: 0; max-width: 100%; box-sizing: border-box; }
+@media (max-width: 960px) {
+  .kind-filters { order: 3; justify-content: flex-start; }
+  .kind-chip { min-height: 36px; padding: 0 12px; }
+  .parcel-panel { box-sizing: border-box; overflow: hidden; }
+}

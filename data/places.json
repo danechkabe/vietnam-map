@@ -1,0 +1,3164 @@
+{
+ "updated": "2026-12-22 15:49",
+ "places": [
+  {
+   "id": "da-nang",
+   "name": "Дананг",
+   "name_local": "Đà Nẵng",
+   "region": "Центральний В'єтнам",
+   "kind": "city",
+   "lat": 16.068501,
+   "lng": 108.224024,
+   "description": "Великий приморський місто в центрі В'єтнаму з довгими пляжами, мостом Дракона та сучасною набережною. Поруч — Ba Na Hills із Золотим мостом і гарячими джерелами, Мармурові гори та старовинний Хойан за 30 хвилин. Зручна база для пляжного відпочинку, а на Ba Na Hills краще їхати зранку, щоб уникнути натовпів.",
+   "hours": "",
+   "price": "",
+   "address": "Дананг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.068501,108.2240242",
+   "photos": [
+    {
+     "src": "photos/wiki_da-nang.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Da_Nang",
+     "reel": null
+    },
+    {
+     "src": "photos/Dd8lXIJz1yu_002.jpg",
+     "credit": "@baldin_digital",
+     "reel": "Dd8lXIJz1yu"
+    },
+    {
+     "src": "photos/Dd8lXIJz1yu_005.jpg",
+     "credit": "@baldin_digital",
+     "reel": "Dd8lXIJz1yu"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_010.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_011.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_006.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_010.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_010.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    }
+   ],
+   "reels": [
+    {
+     "code": "Dd8lXIJz1yu",
+     "author": "baldin_digital",
+     "url": "https://www.instagram.com/reel/Dd8lXIJz1yu/",
+     "says": "Автор майже два роки живе у Вʼєтнамі й показує коворкінги Дананга. Типовий день: пляж, швидкий сніданок, байком до коворкінгу.",
+     "thumb": "photos/Dd8lXIJz1yu_002.jpg"
+    },
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Найвища оцінка (жартома 1000/10): Ba Na Hills як казкова країна, відчуття раю, гарні пляжі та гарячі джерела.",
+     "thumb": "photos/De_fNaHyLrT_010.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "3 дні: Ба На, Золотий міст, пляж Мікхе, Мармурові гори та півострів Шонча.",
+     "thumb": "photos/DfHoXOAn7B6_006.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Дананг — зупинка на маршруті нічного потяга між Хюе та Хошиміном.",
+     "thumb": "photos/DgMoBB8BWUc_010.jpg"
+    },
+    {
+     "code": "DgXwmi9Aw8q",
+     "author": "lesya.zdesyaaa",
+     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
+     "says": "Авторка дивується, що російські туристи їдуть у Дананг, але ігнорують північ В'єтнаму.",
+     "thumb": "photos/DgXwmi9Aw8q_003.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Дананг — для любителів пляжів.",
+     "thumb": "photos/DgjszNuTpZI_010.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "2-ге місце: мегаполіс із морем і чудовими пляжами та неймовірним Ba Na Hills — майже все в одному місці.",
+     "thumb": "photos/DgniRVDhDkX_015.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hanoi",
+   "name": "Ханой",
+   "name_local": "Hà Nội",
+   "region": "Північний В'єтнам",
+   "kind": "city",
+   "lat": 21.028333,
+   "lng": 105.854041,
+   "description": "Столиця В'єтнаму з вузькими вуличками Старого кварталу, французькою колоніальною архітектурою, кав'ярнями та вуличною їжею. Місто для тих, кого цікавить культура: храми, театр водяних ляльок, нічні ринки та шоу на кшталт Lumishow. Для знайомства вистачить пари днів, а Ханой — зручна база для поїздок до Ха Занга та Ха Лонга; нічний потяг іде звідси на південь.",
+   "hours": "",
+   "price": "",
+   "address": "Ханой, В'єтнам",
+   "website": "https://hanoi.gov.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0283334,105.854041",
+   "photos": [
+    {
+     "src": "photos/wiki_hanoi.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Hanoi",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_003.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_004.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_002.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_008.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_009.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgXwmi9Aw8q_002.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_002.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Оцінка 4/10: автори вважають, що досліджувати нічого, крім ринку Старого кварталу. Місто здалося переоціненим.",
+     "thumb": "photos/De_fNaHyLrT_003.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Маршрут на 2 дні: вулиця з поїздами, озеро Хоанкім, Старий квартал, Храм літератури та гастротур вуличною їжею.",
+     "thumb": "photos/DfHoXOAn7B6_002.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Ханой — північна кінцева точка нічного потяга, що йде через усю країну на південь.",
+     "thumb": "photos/DgMoBB8BWUc_008.jpg"
+    },
+    {
+     "code": "DgXwmi9Aw8q",
+     "author": "lesya.zdesyaaa",
+     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
+     "says": "У підписі згадано, що до Ха Занг Лупа можна дістатися автобусом з Ханоя.",
+     "thumb": "photos/DgXwmi9Aw8q_002.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Рекомендація для тих, хто любить культуру: Ханой — місто, куди варто їхати за культурним досвідом.",
+     "thumb": "photos/DgjszNuTpZI_002.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "5-те місце: атмосферні вузькі вулички та старовинна архітектура, але для знайомства з містом вистачить пари днів.",
+     "thumb": "photos/DgniRVDhDkX_007.jpg"
+    },
+    {
+     "code": "DgsEYRoJNsb",
+     "author": "lumishow.va",
+     "url": "https://www.instagram.com/reel/DgsEYRoJNsb/",
+     "says": "Шоу Lumishow проходить у Ханої; автор підкреслює, що за $7 у Ханої можна потрапити на таке видовище.",
+     "thumb": "photos/DgsEYRoJNsb_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sa-pa",
+   "name": "Са-Па",
+   "name_local": "Sa Pa",
+   "region": "Лаокай, північний захід В'єтнаму",
+   "kind": "city",
+   "lat": 22.315388,
+   "lng": 103.839979,
+   "description": "Гірське містечко на висоті близько 1500 м біля підніжжя Фансіпану, оточене безкраїми рисовими терасами та селами етнічних меншин (хмонг, зао). Тут прохолодно, часто туманно, а краєвиди долини Мионг Хоа — одні з найсильніших у країні. Найкраще їхати у вересні–жовтні (золотий рис) або у квітні–травні, а для треків краще взяти місцевого гіда.",
+   "hours": "",
+   "price": "",
+   "address": "Са-Па, провінція Лаокай, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3153883,103.8399788",
+   "photos": [
+    {
+     "src": "photos/wiki_sa-pa.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Sa_Pa",
+     "reel": null
+    },
+    {
+     "src": "photos/DdjSa3MS3Za_002.jpg",
+     "credit": "@dhaneswrr",
+     "reel": "DdjSa3MS3Za"
+    },
+    {
+     "src": "photos/DdjSa3MS3Za_006.jpg",
+     "credit": "@dhaneswrr",
+     "reel": "DdjSa3MS3Za"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_004.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_008.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_009.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DgXwmi9Aw8q_002.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_003.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DdjSa3MS3Za",
+     "author": "dhaneswrr",
+     "url": "https://www.instagram.com/reel/DdjSa3MS3Za/",
+     "says": "Автор їхав 6 годин спальним автобусом до Сапи заради гірських краєвидів. На місці видимість була майже нульова через туман.",
+     "thumb": "photos/DdjSa3MS3Za_002.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "3 дні в горах: Фансіпан, село Кат-Кат, долина Мионг Хоа, трекінг рисовими терасами.",
+     "thumb": "photos/DfHoXOAn7B6_004.jpg"
+    },
+    {
+     "code": "DfoZ5DjTMgB",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfoZ5DjTMgB/",
+     "says": "У Са-Па показано «Радужную горку» (веселкова гірка/атракціон) як пункт для любителів адреналіну.",
+     "thumb": "photos/DfoZ5DjTMgB_008.jpg"
+    },
+    {
+     "code": "DgXwmi9Aw8q",
+     "author": "lesya.zdesyaaa",
+     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
+     "says": "У підписі сказано, що до Ха Занг Лупа можна поїхати автобусом і з Сапи.",
+     "thumb": "photos/DgXwmi9Aw8q_002.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Сапа — вибір для любителів гір.",
+     "thumb": "photos/DgjszNuTpZI_003.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "1-ше місце: безкраї рисові тераси, карстові гори та краєвиди — одне з найсильніших вражень автора від В'єтнаму.",
+     "thumb": "photos/DgniRVDhDkX_017.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hoi-an",
+   "name": "Хойан",
+   "name_local": "Hội An",
+   "region": "Центральний В'єтнам, провінція Куангнам (поруч із Дананґом)",
+   "kind": "city",
+   "lat": 15.86833,
+   "lng": 108.350254,
+   "description": "Затишне старовинне портове місто, де сплелися китайська, японська та в'єтнамська архітектура: жовті будинки, Японський критий міст, майстерні кравців і великий ринок. Найкраще — увечері, коли місто сяє ліхтарями, а річкою Тху Бон пливуть свічки; тут же можна покататися на човні й погодувати качок. Порада: приходьте на світанку або після заходу сонця, щоб уникнути натовпів, а до пляжу Анбанг їдьте велосипедом.",
+   "hours": "",
+   "price": "Вхід у старе місто — квиток близько 120 000 ₫ (діє на кілька пам'яток)",
+   "address": "Hội An, Quảng Nam, Vietnam",
+   "website": "https://gratitudevietnam.com/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.8683304,108.3502537",
+   "photos": [
+    {
+     "src": "photos/De_fNaHyLrT_008.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_009.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_007.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_012.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_012.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_014.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_005.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_007.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Оцінка 10/10: спокійно, мало людей, гарний пляж. Магічне місто ліхтарів.",
+     "thumb": "photos/De_fNaHyLrT_008.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "1 день: Старе місто з ліхтарями, пляж Ан Банг і прогулянка на кошикових човнах.",
+     "thumb": "photos/DfHoXOAn7B6_007.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Хойан — найромантичніше місце за версією рілса.",
+     "thumb": "photos/DgjszNuTpZI_012.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "3-тє місце: справжня казка з ліхтариками, особливо ввечері, а навколо багато розваг і красивих місць.",
+     "thumb": "photos/DgniRVDhDkX_012.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "П'яте місце: автор їхав би сюди заради поєднання китайської, японської та в'єтнамської культур. Величезний ринок і нічні прогулянки.",
+     "thumb": "photos/DhBWKTOh23-_005.jpg"
+    },
+    {
+     "code": "DfoZ5DjTMgB",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfoZ5DjTMgB/",
+     "says": "У Хойані в рілсі пропонують розвагу «годування качок».",
+     "thumb": "photos/DfoZ5DjTMgB_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ninh-binh",
+   "name": "Ніньбінь",
+   "name_local": "Ninh Bình",
+   "region": "Північний В'єтнам, провінція Ніньбінь (приблизно 90 км на південь від Ханоя)",
+   "kind": "city",
+   "lat": 20.257248,
+   "lng": 105.971889,
+   "description": "Ніньбінь — це «Ха-Лонг на суші»: карстові скелі, що здіймаються з рисових полів, річки з печерами й давня столиця Хоалу. Тут можна покататися на човні в Чанг-Ані чи Там-Кок, піднятися сходами на оглядовий майданчик Мua та Ханг. Порада: приїжджайте на 2 дні, їдьте на світанку, щоб уникнути натовпів і спеки, а найкраще збирайтеся з травня до червня, коли вирують золоті рисові поля.",
+   "hours": "",
+   "price": "",
+   "address": "Ніньбінь, провінція Ніньбінь, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2572484,105.9718894",
+   "photos": [
+    {
+     "src": "photos/wiki_ninh-binh.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ninh_B%C3%ACnh_province",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_005.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_007.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_003.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_008.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_009.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_005.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_028.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Оцінка 8/10: гарна прогулянка на човні та шалений трекінг.",
+     "thumb": "photos/De_fNaHyLrT_005.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "1 день: прогулянка на човні по Чангану, печера Муа та стародавня столиця Хоалу.",
+     "thumb": "photos/DfHoXOAn7B6_003.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Ніньбінь — одна зі станцій на маршруті нічного потяга; можна зійти тут на кілька днів і їхати далі наступним потягом.",
+     "thumb": "photos/DgMoBB8BWUc_008.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Нінь Бінь — для любителів природи.",
+     "thumb": "photos/DgjszNuTpZI_005.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Перше місце: автор поставив його на перше через поєднання природи, води й гір. Ідеальне місце, щоб відчути душу В'єтнаму.",
+     "thumb": "photos/DhBWKTOh23-_028.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Хошимін",
+   "name_local": "Thành phố Hồ Chí Minh",
+   "region": "Південний В'єтнам",
+   "kind": "city",
+   "lat": 10.773726,
+   "lng": 106.716601,
+   "description": "Найбільше місто В'єтнаму (колишній Сайгон): шалений мотоциклетний потік, колоніальні будівлі, ринки та сотні кав'ярень. Серед головного — Собор Нотр-Дам, Поштамп, Музей залишків війни й ринок Бенх'тхань. Місто дуже волого й гамірно, тож вибирайте прохолодні ранки та вечори. Гарна база для поїздок у дельту Меконгу й до тунелів Кути.",
+   "hours": "",
+   "price": "",
+   "address": "Хошимін, В'єтнам",
+   "website": "https://www.hochiminhcity.gov.vn/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7737261,106.7166008",
+   "photos": [
+    {
+     "src": "photos/wiki_ho-chi-minh-city.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_014.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_016.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_009.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_010.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_011.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_020.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_002.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Оцінка 7/10: гарні кав'ярні та міська атмосфера, але дуже волого.",
+     "thumb": "photos/De_fNaHyLrT_014.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "2 дні: ринок Бентхань, собор Нотр-Дам, вулиця Нгуєн Хюе, Музей залишків війни.",
+     "thumb": "photos/DfHoXOAn7B6_009.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Хошимін — південна кінцева точка маршруту нічного потяга.",
+     "thumb": "photos/DgMoBB8BWUc_010.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Хошимін — для любителів енергії великого міста.",
+     "thumb": "photos/DgjszNuTpZI_020.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "Автор ставить Хошимін на 7-ме (останнє) місце: на його думку, особливо дивитись нема на що, місто не зачепило.",
+     "thumb": "photos/DgniRVDhDkX_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ba-na-hills",
+   "name": "Ба На Хіллз (Золотий міст)",
+   "name_local": "Sun World Ba Na Hills",
+   "region": "Дананг, центральний В'єтнам",
+   "kind": "attraction",
+   "lat": 16.012735,
+   "lng": 108.052038,
+   "description": "Гірський курорт-«казкове містечко» на висоті близько 1400 м із французьким селом, садами та атракціонами. Головна зірка — Золотий міст, що спирається на гігантські кам'яні «руки». Їдьте рано вранці: у тумані й без натовпів фото виходять найкращими, а нагорі прохолодніше, тож візьміть легку куртку.",
+   "hours": "щодня приблизно 8:00–22:00 (години різняться залежно від джерела та сезону, уточніть на офіційному сайті)",
+   "price": "приблизно 1 000 000 ₫ для дорослого (включає канатну дорогу та Золотий міст), дітям 100–139 см дешевше, приблизно 800 000 ₫",
+   "address": "Hoa Ninh, Hoa Vang, Da Nang, Vietnam",
+   "website": "https://banahills.sunworld.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0127349,108.0520377",
+   "photos": [
+    {
+     "src": "photos/DeHrPalOSF7_042.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DeHrPalOSF7_048.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_010.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_006.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_016.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_018.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/wiki_ba-na-hills.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Golden_Bridge_(Vietnam)",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DeHrPalOSF7",
+     "author": "sawenkoway",
+     "url": "https://www.instagram.com/reel/DeHrPalOSF7/",
+     "says": "Парк коштує приблизно 3000–4000 ₽. Автор називає його цікавим місцем, де можна сфотографуватися.",
+     "thumb": "photos/DeHrPalOSF7_042.jpg"
+    },
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Названо казковою країною, що нагадує рай.",
+     "thumb": "photos/De_fNaHyLrT_010.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Гора Ба На із Золотим мостом — головна точка данангської програми.",
+     "thumb": "photos/DfHoXOAn7B6_006.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Лише шосте місце: виглядає дуже круто, але для автора це тільки вау-ефект.",
+     "thumb": "photos/DhBWKTOh23-_016.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ha-long-bay",
+   "name": "Бухта Халонг",
+   "name_local": "Vịnh Hạ Long",
+   "region": "Куангнінь, північний В'єтнам",
+   "kind": "nature",
+   "lat": 20.908438,
+   "lng": 107.068278,
+   "description": "Об'єкт ЮНЕСКО з майже двома тисячами вапнякових островів і скель, що здіймаються з смарагдової води, — тут знімали «Конга: Острів Черепа». Найкраще відчути бухту з круїзу з ночівлею, каяками та печерами. Порада: бронюйте круїз заздалегідь, а за можливості обирайте маршрути в бік Лань Ха, де менше людей.",
+   "hours": "Офіційних годин не знайдено; денні круїзи зазвичай відпливають зранку з порту Бай Тяй",
+   "price": "Вхідний збір на денні маршрути ≈250 000 ₫ + 40 000 ₫ портовий збір (≈290 000 ₫); ціни круїзів окремо",
+   "address": "Міжнародний пасажирський порт Халонг, Бай Тяй, м. Халонг, провінція Куангнінь",
+   "website": "https://halongbay.com.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.9084384,107.0682782",
+   "photos": [
+    {
+     "src": "photos/DeHrPalOSF7_076.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DeHrPalOSF7_081.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_005.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_004.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_003.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_004.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/wiki_ha-long-bay.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DeHrPalOSF7",
+     "author": "sawenkoway",
+     "url": "https://www.instagram.com/reel/DeHrPalOSF7/",
+     "says": "Тур по бухті коштує 5000–6000 ₽. Це об'єкт спадщини з великими скелями й печерами, можна покататися на каяках.",
+     "thumb": "photos/DeHrPalOSF7_076.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "2 дні: нічний круїз із ночівлею на борту серед скель, каякінг по прихованих лагунах.",
+     "thumb": "photos/DfHoXOAn7B6_005.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Бухта Халонг — для тих, хто любить океан і море.",
+     "thumb": "photos/DgjszNuTpZI_004.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Друге місце в рейтингу автора: мальовничі бухти з тисячами карстових островів, де знімали «Конга».",
+     "thumb": "photos/DhBWKTOh23-_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "da-lat",
+   "name": "Далат",
+   "name_local": "Đà Lạt",
+   "region": "Центральне нагір'я, провінція Ламдонг",
+   "kind": "city",
+   "lat": 11.908263,
+   "lng": 108.457209,
+   "description": "Гірське місто на висоті близько 1500 м із прохолодним кліматом, соснами, озерами та французькою колоніальною архітектурою. Тут багато парків, водоспадів і активностей: від каньйонінгу до гонок на картах. Беріть теплу кофту на вечір і виділіть мінімум 2–3 дні.",
+   "hours": "",
+   "price": "",
+   "address": "Далат, провінція Ламдонг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.9082632,108.4572089",
+   "photos": [
+    {
+     "src": "photos/DfWh-bHxMeq_001.jpg",
+     "credit": "@vietnammoment",
+     "reel": "DfWh-bHxMeq"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_003.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_004.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_019.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_009.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_011.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfWh-bHxMeq",
+     "author": "vietnammoment",
+     "url": "https://www.instagram.com/reel/DfWh-bHxMeq/",
+     "says": "Місце розташоване на околицях Далата, і автор радить заглянути сюди під час поїздки до міста.",
+     "thumb": "photos/DfWh-bHxMeq_001.jpg"
+    },
+    {
+     "code": "DfoZ5DjTMgB",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfoZ5DjTMgB/",
+     "says": "У списку «справ для відчайдухів» у Далаті пропонують покататися на «Маріо карті» (карти-гонки).",
+     "thumb": "photos/DfoZ5DjTMgB_003.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Далат — для тих, хто любить прохолодну погоду.",
+     "thumb": "photos/DgjszNuTpZI_019.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "4-те місце: гарна природа, безліч парків та цікавих активностей — є чим зайнятись.",
+     "thumb": "photos/DgniRVDhDkX_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nha-trang",
+   "name": "Нячанг",
+   "name_local": "Nha Trang",
+   "region": "Кханьхоа, південно-центральне узбережжя",
+   "kind": "city",
+   "lat": 12.208499,
+   "lng": 109.28712,
+   "description": "Головний пляжний курорт В'єтнаму з довгою піщаною набережною, теплим морем, дайвінгом і поїздками на острови. Тут є розважальний парк VinWonders, а ще багато магазинів із усім потрібним для відпустки. Туристів багато, тож для спокою обирайте ранок або менш відвідувані пляжі.",
+   "hours": "",
+   "price": "",
+   "address": "Нячанг, провінція Кханьхоа, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2084991,109.2871204",
+   "photos": [
+    {
+     "src": "photos/Dfg_IhuSTy5_014.jpg",
+     "credit": "@vietnam.meetuptours",
+     "reel": "Dfg_IhuSTy5"
+    },
+    {
+     "src": "photos/Dfg_IhuSTy5_015.jpg",
+     "credit": "@vietnam.meetuptours",
+     "reel": "Dfg_IhuSTy5"
+    },
+    {
+     "src": "photos/DgZNirsSswT_042.jpg",
+     "credit": "@miledy_olya",
+     "reel": "DgZNirsSswT"
+    },
+    {
+     "src": "photos/DgZNirsSswT_043.jpg",
+     "credit": "@miledy_olya",
+     "reel": "DgZNirsSswT"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_016.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_005.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_006.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "Dfg_IhuSTy5",
+     "author": "vietnam.meetuptours",
+     "url": "https://www.instagram.com/reel/Dfg_IhuSTy5/",
+     "says": "Парк із новим атракціоном розташований у Нячанзі; рілс подає його як одну з адреналінових розваг міста.",
+     "thumb": "photos/Dfg_IhuSTy5_014.jpg"
+    },
+    {
+     "code": "DgZNirsSswT",
+     "author": "miledy_olya",
+     "url": "https://www.instagram.com/reel/DgZNirsSswT/",
+     "says": "Авторка живе у В'єтнамі 2 роки й радить у Нячангу магазин з приємними цінами, де є все з її підбірки засобів для відпустки.",
+     "thumb": "photos/DgZNirsSswT_042.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Нячанг — для любителів тропічних пляжів.",
+     "thumb": "photos/DgjszNuTpZI_016.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "6-те місце: забагато туристів, із вражаючого автор виділяє хіба VinWonders.",
+     "thumb": "photos/DgniRVDhDkX_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "phong-nha",
+   "name": "Фонг На — Ке Банг",
+   "name_local": "Vườn quốc gia Phong Nha - Kẻ Bàng",
+   "region": "Куангбінь, Центральний В'єтнам",
+   "kind": "nature",
+   "lat": 17.5918,
+   "lng": 106.2837,
+   "description": "Національний парк ЮНЕСКО з карстовими горами, джунглями та однією з найбільших печерних систем світу: підземні річки, величезні зали, сталактити. Тут і Фонг На з поїздкою на човні, і Тьєн Шон, і Тхієн Зионг (Райська печера), і Сон Дунг. Порада: найкращий сезон — лютий–серпень, а на Сон Дунг та інші трекінги бронюйте тур заздалегідь.",
+   "hours": "Печера Фонг На: щодня приблизно 7:00–17:00 (уточнюйте на місці); сам парк — вільний прохід",
+   "price": "Вхід у парк безкоштовний; печера Фонг На ≈150 000 ₫ (дорослий) + човен ≈550 000 ₫ на 12 осіб; Тьєн Шон ≈40 000 ₫; Райська печера ≈250 000 ₫",
+   "address": "Sơn Trạch, Bố Trạch, Quảng Bình, Vietnam (≈45 км на північний захід від Донгхої)",
+   "website": "https://phongnhakebang.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.5918,106.2837",
+   "photos": [
+    {
+     "src": "photos/Df7K1NHOKBk_004.jpg",
+     "credit": "@topg.matthew",
+     "reel": "Df7K1NHOKBk"
+    },
+    {
+     "src": "photos/DfGq5YQz4jw_010.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfGq5YQz4jw"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_014.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_021.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_023.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/wiki_phong-nha.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Phong_Nha%E2%80%93K%E1%BA%BB_B%C3%A0ng_National_Park",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "Df7K1NHOKBk",
+     "author": "topg.matthew",
+     "url": "https://www.instagram.com/reel/Df7K1NHOKBk/",
+     "says": "Шондонг розташована в національному парку Фонгня-Ке Банг; у рілсі парк прямо не називається, але це регіон, де відбувається експедиція.",
+     "thumb": "photos/Df7K1NHOKBk_004.jpg"
+    },
+    {
+     "code": "DfGq5YQz4jw",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfGq5YQz4jw/",
+     "says": "Район печери Шондонг, показаний як локація пейзажів рівня «Конга».",
+     "thumb": "photos/DfGq5YQz4jw_010.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Фонг На — для тих, хто любить досліджувати печери.",
+     "thumb": "photos/DgjszNuTpZI_014.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Третє місце: місце, яке навряд чи зустрінеш деінде у світі. Підводні річки, печери, відчуття, ніби потрапив на іншу планету.",
+     "thumb": "photos/DhBWKTOh23-_021.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hue",
+   "name": "Хюе",
+   "name_local": "Huế",
+   "region": "Центральний В'єтнам, провінція Тхианьтхьєн-Хюе",
+   "kind": "city",
+   "lat": 16.463932,
+   "lng": 107.586339,
+   "description": "Колишня столиця династії Нгуєн (1802–1945) на Запашній річці з величною Імператорською цитаделлю, палацами та гробницями імператорів. Це історичне й культурне серце центрального В'єтнаму, а старовинна кухня Хюе вважається однією з найвишуканіших у країні. Порада: виділіть мінімум день на цитадель і гробниці (Мін Манг, Кхай Динь, Ту Дик), а по дорозі до Дананга зупиніться на перевалі Хайван.",
+   "hours": "",
+   "price": "",
+   "address": "Хюе, провінція Тхианьтхьєн-Хюе, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4639321,107.5863388",
+   "photos": [
+    {
+     "src": "photos/wiki_hue.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Hu%E1%BA%BF",
+     "reel": null
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_009.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_010.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_013.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_012.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_014.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "2 дні: імператорське місто, пагода Тхієн Му, королівські гробниці та прогулянка Парфумною річкою.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Хюе — зупинка на маршруті; саме звідси починається найкрасивіший ділянка до Дананга.",
+     "thumb": "photos/DgMoBB8BWUc_009.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Хюе — для любителів історії.",
+     "thumb": "photos/DgjszNuTpZI_013.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Четверте місце: можна доторкнутися до давньої китайської історії, побачити, як виглядали палаци, і зайти всередину.",
+     "thumb": "photos/DhBWKTOh23-_012.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fansipan",
+   "name": "Гора Фансіпан",
+   "name_local": "Fansipan (Phan Xi Păng)",
+   "region": "Лаокай, Північний В'єтнам (Са Па)",
+   "kind": "nature",
+   "lat": 22.306611,
+   "lng": 103.774778,
+   "description": "Фансіпан (3143 м) — найвища гора В'єтнаму та всього Індокитаю, «дах Індокитаю». Нагору можна піднятися пішим треком на 1–2 дні або канатною дорогою Sun World з Са Па, а далі — сходами чи фунікулером до вершини. Погода тут примхлива: вітер і густий туман часто закривають вид, тож їдьте зранку й перевіряйте прогноз та камери перед підйомом, одягніться тепло.",
+   "hours": "Канатна дорога Sun World Fansipan Legend: орієнтовно щодня 7:00–17:30 (джерела розходяться, залежить від дня й погоди; уточнюйте в оператора)",
+   "price": "Канатка туди-назад ≈ 41–45 USD за дорослого (залежно від пакета; з фунікулером до ≈ 66 USD)",
+   "address": "Sun World Fansipan Legend, Tả Van / Sa Pa, провінція Лаокай, В'єтнам",
+   "website": "https://sunworld.vn/en/sun-world-fansipan-legend",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3066106,103.7747781",
+   "photos": [
+    {
+     "src": "photos/DdjSa3MS3Za_006.jpg",
+     "credit": "@dhaneswrr",
+     "reel": "DdjSa3MS3Za"
+    },
+    {
+     "src": "photos/DdjSa3MS3Za_007.jpg",
+     "credit": "@dhaneswrr",
+     "reel": "DdjSa3MS3Za"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_004.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_fansipan.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Fansipan",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DdjSa3MS3Za",
+     "author": "dhaneswrr",
+     "url": "https://www.instagram.com/reel/DdjSa3MS3Za/",
+     "says": "Фансіпан «не дав виду» цього дня: нульова видимість, попередження про сильний вітер. Автор все одно залишився вдячний за подорож.",
+     "thumb": "photos/DdjSa3MS3Za_006.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Найвища точка В’єтнаму.",
+     "thumb": "photos/DfHoXOAn7B6_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hai-van-pass-train",
+   "name": "Перевал Хайвань (залізниця Хюе – Дананг)",
+   "name_local": "Đèo Hải Vân",
+   "region": "Центральний В'єтнам, між Хюе та Дананґом",
+   "kind": "nature",
+   "lat": 16.071583,
+   "lng": 108.209269,
+   "description": "Залізниця між Хюе та Даналгом повільно петляє схилами хребта Хайвань, а внизу відкриваються затока, пляжі й гірські ліси. Це один із наймальовничіших відрізків «Об'єднаної» магістралі, який тягнеться вздовж узбережжя, повз рисові поля й лагуни. Порада: беріть денний потяг Хюе – Дананг і сідайте з правого боку за напрямком руху, щоб бачити море. Розклад і ціни краще перевірити на dsvn.vn.",
+   "hours": "",
+   "price": "",
+   "address": "Перевал Хайвань, між провінцією Хюе та містом Дананг, В'єтнам",
+   "website": "https://dsvn.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0715831,108.2092693",
+   "photos": [
+    {
+     "src": "photos/DeHrPalOSF7_063.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DeHrPalOSF7_070.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_033.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_034.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DeHrPalOSF7",
+     "author": "sawenkoway",
+     "url": "https://www.instagram.com/reel/DeHrPalOSF7/",
+     "says": "Поїздка потягом коштує близько 700 ₽. У вагонах грає туристичний співак.",
+     "thumb": "photos/DeHrPalOSF7_063.jpg"
+    },
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Денний відрізок потяга йде повз гори, рисові поля, море й знаменитий перевал Хайвань, де залізниця проходить уздовж узбережжя.",
+     "thumb": "photos/DgMoBB8BWUc_033.jpg"
+    }
+   ]
+  },
+  {
+   "id": "son-doong-cave",
+   "name": "Печера Шондонг",
+   "name_local": "Hang Sơn Đoòng",
+   "region": "Куангчі, Національний парк Фоння-Ке Банг",
+   "kind": "nature",
+   "lat": 17.4553,
+   "lng": 106.2889,
+   "description": "Найбільша за об'ємом печера світу: зал заввишки до 200 м вміщує цілі квартали, тут є підземна річка, власні джунглі в провалах стелі й навіть хмари. Потрапити можна лише в експедиції з єдиним ліцензованим оператором Oxalis: кілька днів трекінгу, ночівлі в наметах, броди річками та підйом по «Великій стіні Вʼєтнаму». Бронюйте за 1–2 роки наперед і заздалегідь тренуйтеся: місць обмаль, а група — до 10 осіб.",
+   "hours": "Лише за записом, сезон експедицій приблизно з січня по серпень (у сезон дощів печера закрита)",
+   "price": "≈ 72–80 млн донгів (≈ $2 850–3 000) за людину за тур на 4 дні / 3 ночі; усе включено, крім перельотів, готелю в Донгхої та страховки",
+   "address": "Національний парк Фоння-Ке Банг, повіт Бо Чать, провінція Куангчі (до 2025 — Куангбінь), В'єтнам; відправлення з офісу Oxalis Adventure у селищі Фоння",
+   "website": "https://oxalisadventure.com",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=17.4553,106.2889",
+   "photos": [
+    {
+     "src": "photos/Df7K1NHOKBk_003.jpg",
+     "credit": "@topg.matthew",
+     "reel": "Df7K1NHOKBk"
+    },
+    {
+     "src": "photos/Df7K1NHOKBk_006.jpg",
+     "credit": "@topg.matthew",
+     "reel": "Df7K1NHOKBk"
+    },
+    {
+     "src": "photos/DfGq5YQz4jw_009.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfGq5YQz4jw"
+    },
+    {
+     "src": "photos/DfGq5YQz4jw_010.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfGq5YQz4jw"
+    },
+    {
+     "src": "photos/wiki_son-doong-cave.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Hang_S%C6%A1n_%C4%90o%C3%B2ng",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "Df7K1NHOKBk",
+     "author": "topg.matthew",
+     "url": "https://www.instagram.com/reel/Df7K1NHOKBk/",
+     "says": "Автор називає Шондонг найбільшою печерою у світі, де вміщаються цілі квартали хмарочосів, є власна річка, джунглі та навіть хмари. Експедиція: 6 днів під землею, 3 ночі в наметах, без зв'язку й готелів, ~17 км, броди підземними річками, підйом 90 м по «Великій стіні Вʼєтнаму». Це його нова мрія.",
+     "thumb": "photos/Df7K1NHOKBk_003.jpg"
+    },
+    {
+     "code": "DfGq5YQz4jw",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfGq5YQz4jw/",
+     "says": "Найбільша печера світу показана як місце, що виглядає наче з фільму. Згадано, що саме в цих краях знімали «Конга».",
+     "thumb": "photos/DfGq5YQz4jw_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ta-xua",
+   "name": "Та Суа",
+   "name_local": "Tà Xùa",
+   "region": "Шонла (повіт Бак’єн), північний захід В'єтнаму",
+   "kind": "nature",
+   "lat": 21.248302,
+   "lng": 104.430423,
+   "description": "Високогірна комуна на межі провінцій Шонла та Єнбай, на висоті 1600–1800 м, відома «полюванням на хмари»: уранці долини вкриті морем туману, а гребінь «Спина динозавра» здіймається над ним. Поряд піки Дінь Зіо (Вітряний пік, ≈2865 м) та оглядовий пункт Кхе Кай. Найкращий сезон — з вересня до березня (особливо січень–березень); хмари непередбачувані, тож закладайте 2 ночі. Дорога вузька й крута, тепло вдягайтеся — вночі холодно.",
+   "hours": "",
+   "price": "",
+   "address": "Xã Tà Xùa, huyện Bắc Yên, tỉnh Sơn La, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.2483024,104.4304229",
+   "photos": [
+    {
+     "src": "photos/DfT1QyHJAhV_043.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DfT1QyHJAhV_071.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_009.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Кінцева точка 3-го дня мототрипу: село в горах, де піднімаються вище хмар, бачать народ хмонгів і їдуть до Хребта Динозавра. Автори заселилися в готель з видом на гори (~18°C, дуже дешево), дорога — серпантини по розбитій дорозі, на заході сонця на висоті ~3000 м.",
+     "thumb": "photos/DfT1QyHJAhV_043.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Та Суа — місце для тих, хто любить хмари.",
+     "thumb": "photos/DgjszNuTpZI_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "phu-quoc",
+   "name": "Фукуок",
+   "name_local": "Phú Quốc",
+   "region": "Кієнзянг, південний В'єтнам (Сіамська затока)",
+   "kind": "nature",
+   "lat": 10.133608,
+   "lng": 103.984045,
+   "description": "Найбільший острів В'єтнаму з білими пляжами, пальмами та національним парком, що вкриває майже половину острова. Тут добре для пляжного відпочинку, снорклінгу, нічного ринку в Зионгдонгу, ферм з перловими устрицями та виробництва рибного соусу. Порада: найкращий сезон — з листопада по квітень, а скутер зручно орендувати, щоб об'їхати південні пляжі (Бай Сао, Бай Кхем).",
+   "hours": "",
+   "price": "",
+   "address": "Острів Фукуок, провінція Анзянг (раніше Кієнзянг), В'єтнам",
+   "website": "https://nha-hang-happy.localo.site/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.1336078,103.984045",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_022.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/wiki_phu-quoc.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "4 дні: пляж Сао, острів Хон Том з канатною дорогою, Sunset Town, Grand World, снорклінг і острівний хопінг.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Фукуок — для любителів острівного життя.",
+     "thumb": "photos/DgjszNuTpZI_022.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ha-giang-loop",
+   "name": "Ха Занг Луп",
+   "name_local": "Hà Giang Loop",
+   "region": "Провінція Ха Занг, північ В'єтнаму",
+   "kind": "route",
+   "lat": 22.816801,
+   "lng": 104.950451,
+   "description": "Культовий мотомаршрут приблизно на 350 км гірськими дорогами на кордоні з Китаєм. Дорога йде через перевал Ма Пі Ленг, каньйон Ньо Куе, рисові тераси й села народностей мяо та яо. Більшість їде 3–4 дні з тур-оператором або з водієм-«easy rider», а ночують у хостелах і homestay з караоке та посиденьками. Найкращий сезон: осінь (рисові тераси жовтіють у вересні–жовтні) і весна. Не їдьте без досвіду, бо дороги круті й туманні. Беріть теплий одяг і перевіряйте страховку на мотоцикл.",
+   "hours": "",
+   "price": "Тур на 3–4 дні зазвичай коштує приблизно $100–200 з ночівлями та харчуванням (залежить від хостелу й формату)",
+   "address": "Стартова точка: місто Ха Занг, провінція Ха Занг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8168007,104.9504515",
+   "photos": [
+    {
+     "src": "photos/DgXwmi9Aw8q_010.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgXwmi9Aw8q_026.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_007.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgXwmi9Aw8q",
+     "author": "lesya.zdesyaaa",
+     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
+     "says": "Авторка називає Ха Занг Луп улюбленим досвідом у Південно-Східній Азії: з ранку до 16:00 катаєшся горами з неймовірними краєвидами й оглядовими майданчиками, ввечері — хостел, караоке, більярд і карти. Радить молодим мандрівникам, які говорять англійською; 4-денний тур коштував їй 17 000 рублів з усім включеним.",
+     "thumb": "photos/DgXwmi9Aw8q_010.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Хажанг — напрям для любителів пригод.",
+     "thumb": "photos/DgjszNuTpZI_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "trang-an-ninh-binh",
+   "name": "Чанг-ан (Ніньбінь)",
+   "name_local": "Tràng An",
+   "region": "Ніньбінь, північ В'єтнаму",
+   "kind": "attraction",
+   "lat": 20.259432,
+   "lng": 105.913161,
+   "description": "Чанг-ан — об'єкт ЮНЕСКО: річки між вапняковими скелями, печери, через які човен проходить навиліт, і рисові поля. Місцева веслярка везе вас маршрутом на 2–3 години з зупинками біля храмів. Їдьте рано вранці або в будній день, щоб уникнути черг, і беріть легкий дощовик чи капелюх.",
+   "hours": "щодня приблизно 7:00–16:30 (влітку з 6:00); джерела розходяться",
+   "price": "≈250 000–300 000 ₫ з дорослого (спільний човен на 4–5 осіб); ціни на 2026 рік уточнюються",
+   "address": "Tràng An, Phường Hoa Lư, Ninh Bình, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2594323,105.9131606",
+   "photos": [
+    {
+     "src": "photos/DeHrPalOSF7_008.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DeHrPalOSF7_010.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_003.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_trang-an-ninh-binh.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Tr%C3%A0ng_An_Scenic_Landscape_Complex",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DeHrPalOSF7",
+     "author": "sawenkoway",
+     "url": "https://www.instagram.com/reel/DeHrPalOSF7/",
+     "says": "Прогулянка на човні в Чанг-ані коштує близько 900 ₽; на човні веслує місцева бабуся, довкола скелі та печери.",
+     "thumb": "photos/DeHrPalOSF7_008.jpg"
+    },
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Прогулянка на човні по Чангану — головна активність дня в Ниньбіні.",
+     "thumb": "photos/DfHoXOAn7B6_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "coast-mart-nha-trang",
+   "name": "Coast Mart (Coastal Mart), Нячанг",
+   "name_local": "Coast Mart",
+   "region": "Нячанг, провінція Кханьхоа",
+   "kind": "venue",
+   "lat": 12.2451,
+   "lng": 109.1943,
+   "description": "Невеликий магазин у Нячангу з помірними цінами: репеленти від комарів, в’єтнамські бальзами «Зірка», шампуні, кокосова олія, алое, а також сувеніри, кава й цукерки. Зручно закупитися подарунками й побутовими дрібницями в одному місці. Порада: точну адресу й години роботи перевірте в Instagram магазину @coastalmart_vn перед візитом.",
+   "hours": "",
+   "price": "",
+   "address": "",
+   "website": "https://www.instagram.com/coastalmart_vn/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2451,109.1943",
+   "photos": [
+    {
+     "src": "photos/DgZNirsSswT_003.jpg",
+     "credit": "@miledy_olya",
+     "reel": "DgZNirsSswT"
+    },
+    {
+     "src": "photos/DgZNirsSswT_005.jpg",
+     "credit": "@miledy_olya",
+     "reel": "DgZNirsSswT"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgZNirsSswT",
+     "author": "miledy_olya",
+     "url": "https://www.instagram.com/reel/DgZNirsSswT/",
+     "says": "Магазин з доступними цінами в Нячангу: репеленти від комарів, бальзами «Зірка», шампуні, кокосова олія, алое, а ще сувеніри, кава й цукерки. Авторка знайшла його в інсті (@coastalmart_vn).",
+     "thumb": "photos/DgZNirsSswT_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "grand-world-phu-quoc",
+   "name": "Grand World Phu Quoc",
+   "name_local": "Grand World Phú Quốc",
+   "region": "Фукуок, пров. Анзянг",
+   "kind": "attraction",
+   "lat": 10.32494,
+   "lng": 103.858138,
+   "description": "«Місто, що не спить» на півночі Фукуока: венеційські канали з гондолами, яскраві площі, ресторани, магазини та вечірні шоу, зокрема «Quintessence of Vietnam». Вхід на територію вільний, платні лише катання на човнах і шоу. Найкраще приїжджати надвечір, коли спадає спека і вмикається підсвітка.",
+   "hours": "Територія — цілодобово; катання на човнах приблизно щодня 9:00–19:30; вечірні шоу зазвичай близько 20:00 (розклад краще уточнити на сайті)",
+   "price": "Вхід на територію вільний; човни й шоу — окремі квитки (за даними агрегаторів, від кількох сотень тисяч донгів)",
+   "address": "Bãi Dài, Gành Dầu, Đặc khu Phú Quốc, Tỉnh An Giang, Việt Nam",
+   "website": "https://vinwonders.com/en/grand-world-phu-quoc/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.32494,103.8581376",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_grand-world-phu-quoc.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ph%C3%BA_Qu%E1%BB%91c",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Розваги, шоу й атмосфера.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    }
+   ]
+  },
+  {
+   "id": "lumishow-hanoi",
+   "name": "Lumishow «Шон Тхан – Тхюї Куай» (Бог гори і чудовисько води)",
+   "name_local": "Lumishow «Sơn Thần Thuỷ Quái»",
+   "region": "Ханой, північ В'єтнаму",
+   "kind": "venue",
+   "lat": 21.0178,
+   "lng": 105.8466,
+   "description": "Циркова вистава з 3D-мапінгом Panorama 360° за легендою про Шон Тінь і Туї Тінь, Бога гори і Бога води. Акробатика поєднується з ефектами вогню та води на одній сцені. Вистава йде в Центральному цирку Ханоя на понад 1200 місць, і зали часто заповнені. Квитки краще брати заздалегідь на офіційному сайті, бо сторонні джерела розходяться в датах і цінах.",
+   "hours": "",
+   "price": "від ~200 000 ₫ (≈$7–8)",
+   "address": "Центральний цирк (Rạp Xiếc Trung ương), 67–69 Trần Nhân Tông, Hai Bà Trưng, Ханой",
+   "website": "https://lumishow.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0178,105.8466",
+   "photos": [
+    {
+     "src": "photos/DgsEYRoJNsb_005.jpg",
+     "credit": "@lumishow.va",
+     "reel": "DgsEYRoJNsb"
+    },
+    {
+     "src": "photos/DgsEYRoJNsb_008.jpg",
+     "credit": "@lumishow.va",
+     "reel": "DgsEYRoJNsb"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgsEYRoJNsb",
+     "author": "lumishow.va",
+     "url": "https://www.instagram.com/reel/DgsEYRoJNsb/",
+     "says": "3D-мапінг шоу 360° за в'єтнамською легендою про Шон Тінь і Туї Тінь (Бог гори і Бог води), з ефектами вогню та води на одній сцені. Квитки від $7, бронювати напряму на Lumishow.vn; шоу йде до кінця грудня.",
+     "thumb": "photos/DgsEYRoJNsb_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "vinwonders-nha-trang",
+   "name": "VinWonders Нячанг",
+   "name_local": "VinWonders Nha Trang",
+   "region": "Кханьхоа, Нячанг",
+   "kind": "attraction",
+   "lat": 12.2096,
+   "lng": 109.2297,
+   "description": "Великий тематичний парк розваг на острові Хонче біля Нячанга: гірки, водний парк, акваріум і шоу. Новинка — американські гірки Cú Lật Sấm Sét (Tilt of Thunder) з нахилом 90° для любителів адреналіну. Добирайтесь канатною дорогою над морем і приходьте до відкриття, щоб уникнути черг.",
+   "hours": "щодня приблизно 9:00–20:00 (джерела розходяться; канатна дорога до 22:00 — уточнюйте на сайті)",
+   "price": "від ~300 000 ₫ (≈17 USD), залежить від зросту та продавця",
+   "address": "Острів Хонче (Hòn Tre), Vĩnh Nguyên, Нячанг, провінція Кханьхоа",
+   "website": "https://vinwonders.com",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=12.2096,109.2297",
+   "photos": [
+    {
+     "src": "photos/Dfg_IhuSTy5_003.jpg",
+     "credit": "@vietnam.meetuptours",
+     "reel": "Dfg_IhuSTy5"
+    },
+    {
+     "src": "photos/Dfg_IhuSTy5_006.jpg",
+     "credit": "@vietnam.meetuptours",
+     "reel": "Dfg_IhuSTy5"
+    }
+   ],
+   "reels": [
+    {
+     "code": "Dfg_IhuSTy5",
+     "author": "vietnam.meetuptours",
+     "url": "https://www.instagram.com/reel/Dfg_IhuSTy5/",
+     "says": "Рілс показує новий атракціон — американські гірки Cú Lật Sấm Sét (Tilt of Thunder) у VinWonders Нячанг. Автор обіцяє екстремальний нахил на 90° і багато адреналіну, подробиці — в описі.",
+     "thumb": "photos/Dfg_IhuSTy5_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hue-imperial-city",
+   "name": "Імператорське місто Хюе",
+   "name_local": "Hoàng thành Huế (Đại Nội)",
+   "region": "Тхуатхьєн-Хюе, центральний В'єтнам",
+   "kind": "attraction",
+   "lat": 16.468973,
+   "lng": 107.578127,
+   "description": "Цитадель династії Нгуєн на березі річки Хионг — колишня резиденція імператорів з брамою Нгомон, палацом Тхайхоа, Забороненим Пурпуровим містом і павільйонами. Об'єкт ЮНЕСКО, де відчуваєш королівську історію В'єтнаму, хоч частину споруд зруйновано війною. Приходьте зранку, щоб уникнути спеки й груп, і закладайте 2–3 години; квитки продають біля брами Нгомон.",
+   "hours": "Літо щодня приблизно 6:30–17:30, взимку приблизно 7:00–17:00 (джерела розходяться, перевірте на місці)",
+   "price": "200 000 VND для дорослих; комбі-квиток на цитадель і 3 гробниці — 580 000 VND (діє 2 дні); діти 7–12 років — близько 40 000 VND, до 7 років безкоштовно",
+   "address": "Đường 23 Tháng 8, phường Thuận Hòa (Phú Xuân), місто Хюе, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4689726,107.5781266",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_hue-imperial-city.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Imperial_City_of_Hu%E1%BA%BF",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Історія та королівська архітектура.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mikazuki-water-park-da-nang",
+   "name": "Аквапарк Mikazuki Water Park 365 (Дананг)",
+   "name_local": "Mikazuki Water Park 365",
+   "region": "Дананг, район Льєнчьєу",
+   "kind": "venue",
+   "lat": 16.118,
+   "lng": 108.123,
+   "description": "Великий аквапарк на узбережжі Дананга з критою та відкритою зонами: гірки, басейни, лінивий потік і японський онсен. Одного квитка вистачає на все, а крита частина рятує в дощ. Приїжджайте до відкриття й у будній день: у вихідні квитки дорожчі, а народу більше.",
+   "hours": "щодня 9:00–19:00 (відкрита зона до 18:00; джерела розходяться, перевірте перед візитом)",
+   "price": "≈325 000 ₫ у будні, ≈375 000 ₫ у вихідні для дорослих; діти 1–1,39 м ≈175 000–200 000 ₫; до 1 м безкоштовно",
+   "address": "Xuân Thiều Resort Area, Nguyễn Tất Thành, Hòa Hiệp Nam, Liên Chiểu, Đà Nẵng",
+   "website": "https://mikazukiwaterpark.com",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.118,108.123",
+   "photos": [
+    {
+     "src": "photos/DeHrPalOSF7_017.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    },
+    {
+     "src": "photos/DeHrPalOSF7_024.jpg",
+     "credit": "@sawenkoway",
+     "reel": "DeHrPalOSF7"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DeHrPalOSF7",
+     "author": "sawenkoway",
+     "url": "https://www.instagram.com/reel/DeHrPalOSF7/",
+     "says": "Аквапарк у Дананзі коштує близько 1500 ₽ і має басейни та лінивий потік. Є також ігрові автомати.",
+     "thumb": "photos/DeHrPalOSF7_017.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ban-gioc-waterfall",
+   "name": "Водоспад Бан Гіок",
+   "name_local": "Thác Bản Giốc",
+   "region": "Каобанг, північ В'єтнаму (кордон з Китаєм)",
+   "kind": "nature",
+   "lat": 22.8539,
+   "lng": 106.723287,
+   "description": "Один із найбільших водоспадів Азії: багатоступінчасті потоки річки Куейшон падають вапняковими терасами просто на кордоні з Китаєм. Навколо — рисові поля й карстові гори, а можна покататися на бамбукових плотах біля підніжжя. Їдьте у вересні–жовтні, коли води багато і навколо золоті рисові поля; на місце краще виїжджати з Каобангу зранку.",
+   "hours": "Літо щодня 7:00–18:00, взимку 7:30–17:30 (джерела трохи різняться)",
+   "price": "≈45 000 VND дорослі, ≈20 000 VND діти; пліт — окремо",
+   "address": "Xã Đàm Thủy, Tỉnh Cao Bằng, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8539003,106.7232867",
+   "photos": [
+    {
+     "src": "photos/DfGq5YQz4jw_006.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfGq5YQz4jw"
+    },
+    {
+     "src": "photos/DfGq5YQz4jw_007.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfGq5YQz4jw"
+    },
+    {
+     "src": "photos/wiki_ban-gioc-waterfall.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ban_Gioc%E2%80%93Detian_Falls",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfGq5YQz4jw",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfGq5YQz4jw/",
+     "says": "Показаний як одне з місць, що «не відчуваються реальними». Рілс подає водоспад як один із фантастичних пейзажів В'єтнаму.",
+     "thumb": "photos/DfGq5YQz4jw_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "train-street-hanoi",
+   "name": "Вулиця з поїздами (Ханой)",
+   "name_local": "Phố Đường Tàu",
+   "region": "Ханой",
+   "kind": "attraction",
+   "lat": 21.029582,
+   "lng": 105.84332,
+   "description": "Вузький провулок у Старому місті Ханоя, де залізнична колія проходить за кілька сантиметрів від вікон і кав'ярень, а поїзд протискається буквально впритул до людей. Атмосфера унікальна, але офіційного статусу атракції немає: влада періодично закриває кав'ярні й обмежує доступ, а розклад руху поїздів скорочують. Порада: на місці уточніть у власників кав'ярень актуальні години поїздів і не стійте на колії під час проїзду.",
+   "hours": "Офіційного графіка немає; кав'ярні зазвичай працюють з ранку приблизно до 22:00, час проходження поїздів змінюється — уточнюйте на місці",
+   "price": "Вхід вільний (замовлення в кав'ярні ~40 000–80 000 ₫)",
+   "address": "Phố Phùng Hưng / Phố Đường Tàu, район Хоанкьєм, Ханой",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0295823,105.8433197",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_002.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_train-street-hanoi.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Hanoi_Train_Street",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Знаменита вулиця в Ханої, де поїзд проїжджає впритул до будинків; перша точка програми по Ханою.",
+     "thumb": "photos/DfHoXOAn7B6_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "khai-dinh-tomb",
+   "name": "Гробниця Кхай Діня",
+   "name_local": "Lăng Khải Định",
+   "region": "Хюе, провінція Тхуатхьєн-Хюе",
+   "kind": "attraction",
+   "lat": 16.399017,
+   "lng": 107.590339,
+   "description": "Гробниця імператора Кхай Діня (1925–1931) — найпізніша і найекстравагантніша з королівських гробниць Хюе, що поєднує в’єтнамську та європейську архітектуру. Особливо вражають зали, оздоблені мозаїкою з розбитої кераміки й скла, та позолочений інтер’єр. Приїжджайте зранку, щоб уникнути натовпів, і поєднайте з гробницями Ту Дик і Мін Манг за комбінованим квитком.",
+   "hours": "щодня 7:00–17:30",
+   "price": "150 000 VND дорослий; 30 000 VND діти 5–12 років; до 5 років безкоштовно; комбіквиток на 3 гробниці — 420 000 VND",
+   "address": "Chau Chu Mountain, Thuy Xuan, Hue 530000, Vietnam (близько 10 км на південь від центру Хюе)",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.3990174,107.5903393",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_khai-dinh-tomb.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Tomb_of_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Одна з королівських гробниць з унікальною архітектурою.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "minh-mang-tomb",
+   "name": "Гробниця Мінь Манга",
+   "name_local": "Lăng Minh Mạng",
+   "region": "Хюе, провінція Тхуатхьєн-Хюе",
+   "kind": "attraction",
+   "lat": 16.387754,
+   "lng": 107.567783,
+   "description": "Мавзолей другого імператора династії Нгуєн, збудований у 1840–1843 роках серед лісу, озер і лотосових ставків. Симетрична композиція з павільйонами, мостами й двориками вважається вершиною архітектури гробниць Хюе та входить до об'єктів ЮНЕСКО. Їдьте зранку, поки мало людей, і майте 1,5–2 години на прогулянку.",
+   "hours": "щодня приблизно 7:00–17:00 (за різними джерелами 6:30/7:00–17:30; уточніть на місці)",
+   "price": "150 000 ₫ дорослі, 30 000 ₫ діти 7–12 років (офіційний прайс 2023 року); є комбо-квитки з Імператорським містом: 420 000 ₫ (+2 гробниці) і 530 000 ₫ (+3 гробниці)",
+   "address": "Хионг Тхо, Хионг Ча (приблизно 12 км від центру Хюе), Тхуатхьєн-Хюе, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.3877545,107.5677832",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Королівська гробниця серед природи, у списку гробниць Хюе.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mekong-delta",
+   "name": "Дельта Меконгу",
+   "name_local": "Đồng bằng sông Cửu Long",
+   "region": "Південний В'єтнам (провінції Тьєнзянг, Бенче, Вінглонг, Кантхо)",
+   "kind": "nature",
+   "lat": 10.0452,
+   "lng": 105.7469,
+   "description": "Величезна мережа річкових рукавів, каналів і фруктових садів на півдні В'єтнаму, де вирощують значну частину рису та тропічних фруктів країни. Тут цікаво кататися на човні між кокосовими пальмами, відвідувати місцеві села та плавучі ринки, куштувати фрукти просто з гілки. Порада: на плавучий ринок Кайранг (Кантхо) приїжджайте на світанку, коли найбільше торгівлі й менше спеки; на одноденну поїздку з Хошиміна закладайте 2–3 години дороги в один бік.",
+   "hours": "",
+   "price": "Одноденні тури з Хошиміна зазвичай коштують приблизно 15–40 USD залежно від групи й програми",
+   "address": "Дельта Меконгу, південний В'єтнам (найпопулярніші точки: Мітхо, Бенче, Кантхо)",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.0452,105.7469",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_010.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "1 день: плавучі ринки, прогулянка човном каналами серед кокосових пальм, місцеві села та свіжі тропічні фрукти просто з садів.",
+     "thumb": "photos/DfHoXOAn7B6_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "god-valley-da-lat",
+   "name": "Долина Богів (God Valley), Далат",
+   "name_local": "GOD Valley – Thung Lũng Các Vị Thần",
+   "region": "Далат, провінція Ламдонг",
+   "kind": "attraction",
+   "lat": 11.8605,
+   "lng": 108.3965,
+   "description": "Тематичний парк у долині Та Нунг за ~20 км від центру Далата: безліч мініатюрних будиночків у «селі гобітів» і великі рухомі моделі з міфології. Відкрито у 2024 році, добре для фото та прогулянки з дітьми. Порада: приїжджайте до шоу гобітів (близько 10:30–11:30) і беріть зручне взуття — територія горбиста.",
+   "hours": "щодня 7:30–17:30",
+   "price": "від ~120 000 ₫ (стандартний квиток), від ~150 000 ₫ (з активностями); ціни можуть змінюватися",
+   "address": "Tổ 19, thôn 1, xã Tà Nung, TP. Đà Lạt, Lâm Đồng",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=11.8605,108.3965",
+   "photos": [
+    {
+     "src": "photos/DfWh-bHxMeq_001.jpg",
+     "credit": "@vietnammoment",
+     "reel": "DfWh-bHxMeq"
+    },
+    {
+     "src": "photos/DfWh-bHxMeq_007.jpg",
+     "credit": "@vietnammoment",
+     "reel": "DfWh-bHxMeq"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfWh-bHxMeq",
+     "author": "vietnammoment",
+     "url": "https://www.instagram.com/reel/DfWh-bHxMeq/",
+     "says": "Маленьке «село гобітів» у долині на околицях Далата — безліч крихітних будиночків, наче з казки. Автор називає це цікавим місцем для візиту; у кадрі шоу гобітів із виступом приблизно о 10:30–11:30.",
+     "thumb": "photos/DfWh-bHxMeq_001.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muong-hoa-valley",
+   "name": "Долина Мионг Хоа",
+   "name_local": "Thung lũng Mường Hoa",
+   "region": "Са Па, провінція Лаокай",
+   "kind": "nature",
+   "lat": 22.3,
+   "lng": 103.87,
+   "description": "Мальовнича долина під Са Па з терасами рису, що тягнуться схилами, і селами народів хмонг та зяй: Лаочай, Тафан, Каттат. Тут проходить найпопулярніший трекінг околиць, приблизно 10–12 км зі стежками повз струмки й камені з давніми петрогліфами. Найкраще їхати у вересні–жовтні, коли рис золотіє, або в травні–червні, коли тераси зелені. Візьміть міцне взуття, а ще краще місцевого гіда з села.",
+   "hours": "",
+   "price": "Трекінг-квиток у долині бл. 75 000 ₫ (орієнтовно, уточнюйте на місці)",
+   "address": "Долина Мионг Хоа, поруч із селами Лаочай і Тафан, за 8–10 км від Са Па, провінція Лаокай",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3,103.87",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_004.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Нескінченні рисові тераси й трекінг із неймовірними видами на гори.",
+     "thumb": "photos/DfHoXOAn7B6_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cao-bang",
+   "name": "Каобанг",
+   "name_local": "Cao Bằng",
+   "region": "Північний В'єтнам, провінція Каобанг (кордон з Китаєм)",
+   "kind": "nature",
+   "lat": 22.742694,
+   "lng": 106.106093,
+   "description": "Каобанг — гірська провінція на кордоні з Китаєм із рисовими терасами, карстовими пейзажами та геопарком ЮНЕСКО. Головна зірка — потужний водоспад Банзьок (Дек-Тян) на кордоні, поруч печера Нгуом Нгао й озеро Бабе. Порада: найкраще їхати у вересні–жовтні, коли рис золотий, а після дощів водоспад найповноводніший. Для поїздок по серпантинах краще орендувати скутер із гідом або авто.",
+   "hours": "",
+   "price": "",
+   "address": "Провінція Каобанг, північний В'єтнам; центр — місто Каобанг",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.7426936,106.1060926",
+   "photos": [
+    {
+     "src": "photos/DgjszNuTpZI_008.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Каобанг — для тих, хто любить водоспади.",
+     "thumb": "photos/DgjszNuTpZI_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "coworking-da-nang",
+   "name": "Коворкінг-«храм віддалених працівників» (Дананг)",
+   "name_local": "Enosta Space (колишній Enouvo Space)",
+   "region": "Дананг, район Ан Хай (Sơn Trà)",
+   "kind": "venue",
+   "lat": 16.069322,
+   "lng": 108.233889,
+   "description": "Великий коворкінг у Данангу біля пляжу Мі Кхе. Тут тихо, швидкий вайфай і багато місць, а за відео є ще зала з капсульними ліжками для сну. Вхід, за словами авторів відео, вільний, а платиш лише за напій, як у кафе: чайник чаю з медом коштує близько 2,5 $, а рис із куркою чи стейк близько 1,5 $. Перед візитом уточніть умови на місці, бо інтернет-джерела не підтверджують ні вільного входу, ні капсул для сну.",
+   "hours": "За відео працює 24/7 (персонал, імовірно, 9:00–21:00); офіційно не підтверджено",
+   "price": "Вхід вільний за покупку напою (чай ~2,5 $, страва ~1,5 $); денний пас у довідниках від ~110 000 ₫",
+   "address": "16–18 An Nhon 3, Phường An Hải, Đà Nẵng, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0693218,108.2338885",
+   "photos": [
+    {
+     "src": "photos/Dd8lXIJz1yu_008.jpg",
+     "credit": "@baldin_digital",
+     "reel": "Dd8lXIJz1yu"
+    },
+    {
+     "src": "photos/Dd8lXIJz1yu_013.jpg",
+     "credit": "@baldin_digital",
+     "reel": "Dd8lXIJz1yu"
+    }
+   ],
+   "reels": [
+    {
+     "code": "Dd8lXIJz1yu",
+     "author": "baldin_digital",
+     "url": "https://www.instagram.com/reel/Dd8lXIJz1yu/",
+     "says": "Працює 24/7, вхід вільний, оплата лише покупкою напою як у кафе. Чайник чаю з медом і цукерками коштував ~200 ₽ (2,5 $), рис з куркою чи стейк ~120 ₽ (1,5 $). Швидкий вайфай, тиша, понад 200 місць і окрема зала з капсульними ліжками для сну.",
+     "thumb": "photos/Dd8lXIJz1yu_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bay-mau-coconut-forest",
+   "name": "Кокосовий ліс Бай Мау",
+   "name_local": "Rừng dừa Bảy Mẫu",
+   "region": "Хойан, Дананг (колишня провінція Куангнам)",
+   "kind": "attraction",
+   "lat": 15.8775,
+   "lng": 108.3715,
+   "description": "Мангрові заплави з водяними кокосовими пальмами за ~3 км від старого Хойана, де ловили рибу й тепер катають на круглих плетених кошикових човнах. Веслярі співають, крутяться в кошику й показують трюки, а ще можна половити краба чи рибу. Їдьте зранку або надвечір, щоб уникнути спеки й натовпів, і торгуйтеся за ціну човна.",
+   "hours": "щодня 7:00–17:00 (джерела розходяться, подекуди до 18:00)",
+   "price": "вхід ≈30 000 ₫; кошиковий човен ≈150 000 ₫ за 45 хв (на 2 дорослих), 180 000 ₫ за 60 хв",
+   "address": "Cẩm Thanh, Hội An (нині Hội An Đông, Дананг), ~3 км на південний схід від старого міста",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.8775,108.3715",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_007.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Прогулянка на кошикових човнах — унікальний досвід на річці.",
+     "thumb": "photos/DfHoXOAn7B6_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "con-dao",
+   "name": "Кондао",
+   "name_local": "Côn Đảo",
+   "region": "Південь В'єтнаму, архіпелаг у Південно-Китайському морі (особлива зона Кондао, м. Хошимін)",
+   "kind": "nature",
+   "lat": 8.677896,
+   "lng": 106.60119,
+   "description": "Кондао — архіпелаг із 16 островів із дикими пляжами, коралами та національним парком, де на пляжах відкладають яйця морські черепахи. Тут тихо, без масового туризму, а ще лишилася похмура історія колишніх французьких і південнов'єтнамських в'язниць, які нині музеї. Порада: беріть скутер для об'їзду острова, а за черепашками (сезон приблизно травень–вересень) їдьте з рейнджерами за попередньою реєстрацією.",
+   "hours": "",
+   "price": "",
+   "address": "Côn Đảo, особлива зона Кондао, Хошимін, В'єтнам",
+   "website": "http://condaoresort.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=8.6778963,106.6011901",
+   "photos": [
+    {
+     "src": "photos/DgjszNuTpZI_023.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Кондао — для тих, хто шукає спокійний відпочинок.",
+     "thumb": "photos/DgjszNuTpZI_023.jpg"
+    }
+   ]
+  },
+  {
+   "id": "quy-nhon",
+   "name": "Куїнён",
+   "name_local": "Quy Nhơn",
+   "region": "Центральне узбережжя, провінція Зялай (раніше Біньдінь)",
+   "kind": "city",
+   "lat": 13.896474,
+   "lng": 109.032759,
+   "description": "Спокійне прибережне місто в центральному В'єтнамі з довгою міською набережною, чистими пляжами та рибальськими селищами поруч. Тут значно менше туристів, ніж у Нячангу чи Дананзі, тож це гарне місце, щоб відпочити від натовпів. Поїздьте мопедом на Ки Ко, Ейкей Сунг і до пагод та веж чампа, а свіжі морепродукти їжте на місцевих ринках і в закладах біля пляжу.",
+   "hours": "",
+   "price": "",
+   "address": "Куїнён, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8964735,109.0327591",
+   "photos": [
+    {
+     "src": "photos/DgjszNuTpZI_018.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Куїнён названо місцем для тих, хто шукає приховані перлини.",
+     "thumb": "photos/DgjszNuTpZI_018.jpg"
+    }
+   ]
+  },
+  {
+   "id": "marble-mountains",
+   "name": "Мармурові гори",
+   "name_local": "Ngũ Hành Sơn",
+   "region": "Дананг",
+   "kind": "attraction",
+   "lat": 16.00402,
+   "lng": 108.262775,
+   "description": "П'ять вапнякових пагорбів, названих за п'ятьма стихіями, з печерами, буддійськими пагодами, святилищами й панорамними оглядовими точками. Найвідоміша гора — Тхюї Сон: там є печери Хуєн Кхонг і Ам Фу та ліфт до середнього рівня. Приходьте зранку, поки немає спеки й натовпу, і одягайте взуття з гарним зчепленням — сходи й камінь слизькі.",
+   "hours": "щодня 7:00–17:30 (останній вхід до печер близько 17:00)",
+   "price": "вхід 40 000 VND; ліфт 15 000 VND в один бік або 30 000 VND туди й назад; печера Ам Фу — окремий квиток",
+   "address": "81 Huyền Trân Công Chúa, Ngũ Hành Sơn, Đà Nẵng",
+   "website": "https://nguhanhson.org",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.00402,108.2627745",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_006.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_marble-mountains.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ng%C5%A9_H%C3%A0nh_S%C6%A1n",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Мармурові гори — частина данангських 3 днів.",
+     "thumb": "photos/DfHoXOAn7B6_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "moc-chau",
+   "name": "Мок Тяу (Мак Чау)",
+   "name_local": "Mộc Châu",
+   "region": "Провінція Шонла, північний захід В'єтнаму",
+   "kind": "city",
+   "lat": 20.870279,
+   "lng": 104.629229,
+   "description": "Гірське плато на висоті близько 1000 м із чайними плантаціями, молочними фермами та прохолодним кліматом. Зручна зупинка на мототрипі північним заходом: тут легко переночувати в селі, поснідати й рушити далі. Порада: виїжджайте зранку, поки немає туману, а на обід повертайтесь у село — місцева кухня смачна й недорога.",
+   "hours": "",
+   "price": "",
+   "address": "Мок Тяу, провінція Шонла, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8702795,104.6292295",
+   "photos": [
+    {
+     "src": "photos/DfT1QyHJAhV_003.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DfT1QyHJAhV_005.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Звідси стартував 3-й день мототрипу: прокинулись у селі, почистили зуби, перев'язались і рушили в дорогу. Пізніше повернулись у село пообідати.",
+     "thumb": "photos/DfT1QyHJAhV_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "war-remnants-museum",
+   "name": "Музей залишків війни",
+   "name_local": "Bảo tàng Chứng tích Chiến tranh",
+   "region": "Хошимін",
+   "kind": "attraction",
+   "lat": 10.779365,
+   "lng": 106.692281,
+   "description": "Один із найвідвідуваніших музеїв В'єтнаму: фотографії, документи та військова техніка часів В'єтнамської війни просто неба на подвір'ї. Експозиція важка емоційно, але дає чесне уявлення про наслідки війни, зокрема про «Агент Оранж». Порада: приходьте зранку, щоб уникнути натовпу й спеки, і закладіть мінімум 1,5–2 години.",
+   "hours": "щодня 7:30–17:30 (квитки до 17:00); перевірте актуальний час перед візитом",
+   "price": "≈40 000 VND для дорослих (діти до 6 років безкоштовно); ціна могла зрости з осені 2026",
+   "address": "28 Võ Văn Tần, Phường Xuân Hòa (колишній район 3), Хошимін",
+   "website": "https://www.baotangchungtichchientranh.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7793647,106.6922806",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_009.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_war-remnants-museum.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/War_Remnants_Museum",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Музей, присвячений війні, — частина хошимінської програми.",
+     "thumb": "photos/DfHoXOAn7B6_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "mui-ne",
+   "name": "Муйне",
+   "name_local": "Mũi Né",
+   "region": "Біньтхуан",
+   "kind": "city",
+   "lat": 10.946896,
+   "lng": 108.268676,
+   "description": "Курортне рибальське селище біля Фантх'єта з довгими пляжами, червоними й білими пісчаними дюнами та Феєричним струмком. Тут популярні сендбординг на дюнах, кайтсерфінг і вітрильний спорт, бо вітер майже цілий рік. Дюни найкраще бачити на світанку або перед заходом сонця: удень спекотно, а пісок сліпить.",
+   "hours": "",
+   "price": "",
+   "address": "Муйне, Фантх'єт, провінція Ламдонг (раніше Біньтхуан), В'єтнам",
+   "website": "https://www.centarahotelsresorts.com/centara/cmv",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.9468964,108.2686757",
+   "photos": [
+    {
+     "src": "photos/wiki_mui-ne.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/M%C5%A9i_N%C3%A9",
+     "reel": null
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_013.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_014.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfoZ5DjTMgB",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfoZ5DjTMgB/",
+     "says": "У Муйне пропонують сендбординг — катання на дошці по пісчаних дюнах.",
+     "thumb": "photos/DfoZ5DjTMgB_013.jpg"
+    }
+   ]
+  },
+  {
+   "id": "my-son",
+   "name": "Мішон (Мі Шон)",
+   "name_local": "Thánh địa Mỹ Sơn",
+   "region": "Центральний В'єтнам, провінція Куангнам (поблизу Хойана)",
+   "kind": "attraction",
+   "lat": 15.7634,
+   "lng": 108.1239,
+   "description": "Комплекс індуїстських храмів держави Чампа (IV–XIII ст.), схований у долині серед джунглів і внесений до списку ЮНЕСКО. Це найстаріші храми В'єтнаму: багато що зруйновано бомбардуваннями часів війни, але можна заходити всередину збережених веж і бачити цегляну кладку, яка тримається без розчину. Їдьте рано вранці, поки немає спеки й натовпів туристів, і беріть воду та засіб від комарів.",
+   "hours": "щодня 6:00–17:00 (джерела розходяться: початок 6:00–6:30, закриття 17:00–17:30; останній вхід близько 16:00–17:00)",
+   "price": "150 000 ₫ для іноземців (≈6 USD); для в'єтнамців 100 000 ₫, діти 5–15 років 30 000 ₫",
+   "address": "Duy Phú, Duy Xuyên, провінція Куангнам (м. Дананг), В'єтнам; близько 40 км на захід від Хойана",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.7634,108.1239",
+   "photos": [
+    {
+     "src": "photos/DhBWKTOh23-_009.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_010.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/wiki_my-son.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Сьоме місце: найстаріші храми В'єтнаму прямо в джунглях. Можна заходити в кожен храм усередину й дивитися, що від них лишилося.",
+     "thumb": "photos/DhBWKTOh23-_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "vietnam-night-train",
+   "name": "Нічний потяг Ханой — Хошимін («Reunification Express»)",
+   "name_local": "Tàu Thống Nhất Hà Nội – Sài Gòn",
+   "region": "Ханой — Хошимін (залізниця Північ—Південь)",
+   "kind": "route",
+   "lat": 21.024214,
+   "lng": 105.841094,
+   "description": "Легендарний потяг «Об'єднання» (SE1/SE3) їде вздовж усього узбережжя В'єтнаму понад 30 годин і дає змогу побачити країну з вікна. Замість звичайного купе на 4 людини можна взяти окреме купе на двох: зручні ліжка, кондиціонер, розетки, місце для великих валіз; їжу й напої замовляють за QR-кодом. Мінус — шум, тож чутко сплячим варто взяти беруші; квитки краще купувати заздалегідь на сайті dsvn.vn.",
+   "hours": "Відправлення з Ханоя орієнтовно ввечері (SE1 близько 21:45); розклад змінюється — перевіряйте на dsvn.vn",
+   "price": "Орієнтовно від ~$22 (жорстке сидіння) до ~$60–90+ (м'яке місце/спальне) за повний маршрут; ціни залежать від поїзда й сезону",
+   "address": "Станція Ханой (Ga Hà Nội), 120 Lê Duẩn, Hoàn Kiếm, Ханой",
+   "website": "https://dsvn.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0242144,105.8410943",
+   "photos": [
+    {
+     "src": "photos/DgMoBB8BWUc_016.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    },
+    {
+     "src": "photos/DgMoBB8BWUc_019.jpg",
+     "credit": "@alexandr.khyzhniak",
+     "reel": "DgMoBB8BWUc"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgMoBB8BWUc",
+     "author": "alexandr.khyzhniak",
+     "url": "https://www.instagram.com/reel/DgMoBB8BWUc/",
+     "says": "Замість звичайного купе на 4 людини можна взяти окреме купе на двох: зручні ліжка, кондиціонер, розетки, місце для великих валіз. Їжу й напої замовляють за QR-кодом, мінус — шум, тож для чутко сплячих радять беруші.",
+     "thumb": "photos/DgMoBB8BWUc_016.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hoan-kiem-lake",
+   "name": "Озеро Хоанкім",
+   "name_local": "Hồ Hoàn Kiếm",
+   "region": "Ханой",
+   "kind": "nature",
+   "lat": 21.028831,
+   "lng": 105.852536,
+   "description": "Озеро Хоанкім («озеро повернутого меча») — серце Ханоя, навколо якого крутиться місцеве життя: ранкова зарядка, кава, закохані пари. На острівці стоїть храм Нгокшон, до якого веде червоний міст Тхеху. Найкраще йти у вихідні: з вечора п'ятниці до опівночі неділі навколишні вулиці стають пішохідними, з вуличною їжею й музикою.",
+   "hours": "Озеро цілодобово; храм Нгокшон приблизно 7:00–18:00 (влітку до 19:00); пішохідна зона — з 19:00 п'ятниці до 24:00 неділі",
+   "price": "Озеро безкоштовно; вхід до храму Нгокшон ≈ 30 000 донгів",
+   "address": "Phường Hoàn Kiếm, Hà Nội, Вʼєтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0288313,105.8525357",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_002.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_hoan-kiem-lake.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Ho%C3%A0n_Ki%E1%BA%BFm_Lake",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Озеро в центрі Ханоя входить до дворічного плану по місту.",
+     "thumb": "photos/DfHoXOAn7B6_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ti-top-island",
+   "name": "Острів Ті Топ",
+   "name_local": "Đảo Ti Tốp",
+   "region": "Затока Халонг, провінція Куангнінь",
+   "kind": "nature",
+   "lat": 20.8561,
+   "lng": 107.0889,
+   "description": "Невеликий острів у затоці Халонг із білим пляжем і оглядовим майданчиком на вершині. Вгору ведуть близько 400–450 сходинок, а нагорі відкривається панорама затоки з сотнями скель. Йдіть вранці або ближче до заходу, коли менше спеки й туристів, і візьміть воду та купальник.",
+   "hours": "Орієнтовно щодня 8:00–17:30 (джерела розходяться, перевірте в оператора туру)",
+   "price": "Окремого квитка немає: вхід входить у маршрут затоки (Route 2) ≈ 290 000–300 000 ₫; у складі денних турів ≈ $49–69",
+   "address": "Острів Ті Топ, затока Халонг, місто Халонг, провінція Куангнінь, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8561,107.0889",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_005.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Пляж, панорамний краєвид і чудовий захід сонця.",
+     "thumb": "photos/DfHoXOAn7B6_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hon-thom-island",
+   "name": "Острів Хон Том (Sun World Hon Thom)",
+   "name_local": "Hòn Thơm",
+   "region": "Фукуок, пров. Анзянг",
+   "kind": "attraction",
+   "lat": 9.95428,
+   "lng": 104.017618,
+   "description": "Острів на півдні Фукуока з розважальним парком Sun World Hon Thom: аквапарк, пляжі та найдовша у світі триканатна канатна дорога над морем (майже 8 км). Квиток у парк уже включає поїздку на канатці, тож окремо її зазвичай не купують. Їдьте зранку й візьміть місце біля вікна: краєвиди на архіпелаг найкращі у ясну погоду.",
+   "hours": "канатна дорога щодня приблизно 9:00–17:00 (джерела розходяться, можлива перерва близько 12:00–13:00); уточнюйте на сайті оператора",
+   "price": "приблизно 750 000 ₫ за дорослого (квиток у парк із канатною дорогою); ціни різняться залежно від продавця",
+   "address": "Станція канатної дороги Hòn Thơm: An Thới, особливий округ Фукуок, пров. Анзянг (посадка на півдні острова Фукуок)",
+   "website": "https://sunworld.vn",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=9.9542801,104.0176176",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Острів із канатною дорогою.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    }
+   ]
+  },
+  {
+   "id": "thien-mu-pagoda",
+   "name": "Пагода Тхієн Му",
+   "name_local": "Chùa Thiên Mụ",
+   "region": "Хюе, провінція Тхуатхієн-Хюе",
+   "kind": "attraction",
+   "lat": 16.453719,
+   "lng": 107.544581,
+   "description": "Семиповерхова пагода Фуок Зуєн на пагорбі над Парфумерною річкою — неофіційний символ Хюе, заснована ще 1601 року. Тут красиві сади, старовинні дзвін і стели, а ще експонується автомобіль ченця Тхіка Куанг Дика. Порада: приїжджайте під вечір, коли м'яке світло і менше людей, або дістаньтеся сюди човном по річці.",
+   "hours": "щодня 8:00–18:00 (джерела розходяться: деякі вказують 7:00–17:30)",
+   "price": "безкоштовно (пожертви добровільні)",
+   "address": "Nguyễn Phúc Nguyên, Kim Long, Huế",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4537195,107.5445808",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_thien-mu-pagoda.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Thi%C3%AAn_M%E1%BB%A5_Temple",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Символ Хюе та гарні краєвиди.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "perfume-river-hue",
+   "name": "Парфумна річка",
+   "name_local": "Sông Hương",
+   "region": "Хюе, провінція Тхирен-Хюе (центральний В'єтнам)",
+   "kind": "nature",
+   "lat": 16.494789,
+   "lng": 107.579147,
+   "description": "Неспішна річка, що розділяє Хюе на стару цитадель із імператорським містом і новіше місто на півдні. Назву, за легендою, вона отримала від квітів, чий аромат опадає з верхів'я. Найкраще кататися на традиційному драконовому човні на заході сонця й зазирнути до пагод на берегах, зокрема до Тхієнму. Увечері міст Чанг Тьєн підсвічується, а ввечері на воді інколи співають пісні хюе.",
+   "hours": "",
+   "price": "Вільний доступ до набережної; прогулянка на човні зазвичай близько 150 000–400 000 ₫ за човен (домовляйтеся про ціну заздалегідь)",
+   "address": "Річка Хионг, м. Хюе, провінція Тхирен-Хюе; човни відходять від набережної Ле Лой / Нгуєн Шиет",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.4947888,107.5791468",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_008.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_perfume-river-hue.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Perfume_River",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Прогулянка на човні й мальовничі пейзажі.",
+     "thumb": "photos/DfHoXOAn7B6_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hang-mua",
+   "name": "Печера Муа (оглядовий пік Хангмуа)",
+   "name_local": "Hang Múa",
+   "region": "Ніньбінь",
+   "kind": "attraction",
+   "lat": 20.242754,
+   "lng": 105.932433,
+   "description": "Знаменита оглядова точка біля Ніньбіня: близько 500 кам'яних сходинок угору до статуї дракона і панорами на меандри річки, рисові поля та карстові скелі. Небагато печер усередині, головна цінність — краєвид. Приходьте рано, до 9:00, поки немає спеки й натовпів, і візьміть воду та зручне взуття.",
+   "hours": "щодня 6:00–19:00 (одне джерело вказує лише пн–пт, краще уточнити на місці)",
+   "price": "100 000 VND (діти до 1 м безкоштовно); паркінг мотоцикла 10 000 VND",
+   "address": "Khe Dau Ha, Ninh Xuan, Hoa Lu, Ninh Binh",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2427541,105.9324334",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_003.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Печера/оглядовий пік Муа входить до ниньбінського дня.",
+     "thumb": "photos/DfHoXOAn7B6_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sung-sot-cave",
+   "name": "Печера Сунг Сот",
+   "name_local": "Hang Sửng Sốt",
+   "region": "Ха Лонг, провінція Куангнінь",
+   "kind": "attraction",
+   "lat": 20.9042,
+   "lng": 107.0928,
+   "description": "Найбільша та одна з найефектніших печер затоки Халонг на острові Бо Хон: три величезні зали зі сталактитами, підсвіченими м'яким світлом. Назва означає «Печера здивування» — масштаб справді вражає. Порада: приходьте зранку або обирайте круїз із раннім заходом, щоб уникнути натовпів, і візьміть зручне взуття — сходи слизькі.",
+   "hours": "щодня 8:00–18:00",
+   "price": "окремого квитка немає: входить у квиток на огляд затоки Халонг (≈290 000–350 000 VND); човен до печери ≈200 000 VND, якщо не входить у круїз",
+   "address": "Острів Бо Хон (Bo Hon), затока Халонг, Ха Лонг, Куангнінь, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.9042,107.0928",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_005.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_sung-sot-cave.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Одна з найкрасивіших печер В’єтнаму.",
+     "thumb": "photos/DfHoXOAn7B6_005.jpg"
+    }
+   ]
+  },
+  {
+   "id": "an-bang-beach",
+   "name": "Пляж Ан Банг",
+   "name_local": "Bãi biển An Bàng",
+   "region": "Хойан, Дананг (провінція Куангнам)",
+   "kind": "nature",
+   "lat": 15.902,
+   "lng": 108.356,
+   "description": "Просторий піщаний пляж за 3–4 км від старого міста Хойан: лежаки, пляжні кафе й бари просто на березі, а ввечері тут особливо затишно. Сюди приїздять поплавати, поласувати морепродуктами та подивитися на захід сонця. Порада: найкраще їхати вранці або ввечері, а лежак безкоштовний, якщо щось замовити в кафе.",
+   "hours": "Цілодобово (кафе й бари зазвичай ~8:00–22:00)",
+   "price": "Вхід безкоштовний",
+   "address": "вул. Хай Ба Чунг (Hai Ba Trung), Хойан Тай, Хойан, Дананг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=15.902,108.356",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_007.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Відпочинок біля океану поруч із Хойаном.",
+     "thumb": "photos/DfHoXOAn7B6_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "my-khe-beach",
+   "name": "Пляж Мікхе",
+   "name_local": "Bãi biển Mỹ Khê",
+   "region": "Дананг, центральний В'єтнам",
+   "kind": "nature",
+   "lat": 16.075625,
+   "lng": 108.246878,
+   "description": "Один із найкращих міських пляжів В'єтнаму: понад 10 км м'якого світлого піску вздовж Данангу, чисті хвилі й пальми. Тут добре і плавати, і серфити, а зранку на сході сонця — особливо гарно. Порада: приходьте на світанку або перед заходом, удень сонце дуже пекуче; плавайте в зоні з рятувальниками.",
+   "hours": "",
+   "price": "Вхід безкоштовний (шезлонги та парасольки — за окрему плату)",
+   "address": "Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Дананг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.0756254,108.2468784",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_006.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Пляж у Данангу, включений до маршруту.",
+     "thumb": "photos/DfHoXOAn7B6_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sao-beach-phu-quoc",
+   "name": "Пляж Сао",
+   "name_local": "Bãi Sao",
+   "region": "Фукуок, пров. Анзянг",
+   "kind": "nature",
+   "lat": 10.052473,
+   "lng": 104.035193,
+   "description": "Один із найкрасивіших пляжів Фукуока: дрібний білий пісок, бірюзова мілка вода і пальми вздовж берега. Тут є кафе, шезлонги й гойдалки для фото. Приїжджайте зранку, поки мало людей, і беріть захист від сонця — тіні на пляжі небагато.",
+   "hours": "Цілодобово (публічний пляж); кафе та оренда шезлонгів зазвичай приблизно 7:00–18:00",
+   "price": "Вхід безкоштовний; шезлонг приблизно 50 000 ₫ (ціни можуть змінюватися)",
+   "address": "Bãi Sao, An Thới, Phú Quốc, An Giang, Vietnam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.052473,104.0351928",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Білосніжний пляж і бірюзова вода.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ferry-crossing-ta-xua-route",
+   "name": "Поромна переправа по дорозі до Та Суа",
+   "name_local": "Bến phà Vạn Yên",
+   "region": "Шонла, північно-західний В'єтнам",
+   "kind": "route",
+   "lat": 21.1,
+   "lng": 104.55,
+   "description": "Невеликий пором через водосховище річки Да на маршруті Мок Тяу — Бак Єн — Та Суа: мотоцикли перевозять разом із людьми. Після переправи починається мальовнича звивиста дорога до хребта Та Суа з морем хмар. За словами автора рілса, пором коштує близько 100 рублів, а з автостопом проблем немає; актуальний розклад і ціну краще уточнити на місці.",
+   "hours": "",
+   "price": "Приблизно 100 рублів за мотоцикл (за словами автора рілса)",
+   "address": "Пором Ван Єн (Vạn Yên), водосховище річки Да, на північ від Мок Тяу, пров. Шонла",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.1,104.55",
+   "photos": [
+    {
+     "src": "photos/DfT1QyHJAhV_022.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DfT1QyHJAhV_036.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Переправа з мотоциклами коштує приблизно 100 рублів (за словами автора). З автостопом проблем немає.",
+     "thumb": "photos/DfT1QyHJAhV_022.jpg"
+    }
+   ]
+  },
+  {
+   "id": "son-tra-peninsula",
+   "name": "Півострів Шонча",
+   "name_local": "Bán đảo Sơn Trà",
+   "region": "Дананг, центральний В'єтнам",
+   "kind": "nature",
+   "lat": 16.12049,
+   "lng": 108.264708,
+   "description": "Зелений заповідний півострів біля Дананга, відомий як «Мавп'яча гора»: тут живуть червононогі дуки, є серпантинні дороги з видами на море, пляжі та пагода Лінь Унг із величезною статуєю Будди-Леді. Найкраще їхати на скутері зранку; мавп не годуйте й не чіпайте, а маршрутів тримайтеся лише офіційних — частина шляхів може бути закрита після негоди.",
+   "hours": "Березень – кінець вересня 7:30–18:30; решта місяців 7:30–17:30. Відвідування можуть призупиняти під час штормових попереджень",
+   "price": "Вхід на півострів безкоштовний (окремі об'єкти, наприклад маяк Тьєнса, можуть брати невелику плату)",
+   "address": "Phường Sơn Trà, Thành phố Đà Nẵng, Việt Nam",
+   "website": "http://wikitravel.org/en/Da_Nang#b",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=16.12049,108.2647075",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_006.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Півострів Шонча — ще одна точка для Дананга.",
+     "thumb": "photos/DfHoXOAn7B6_006.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nguyen-hue-walking-street",
+   "name": "Пішохідна вулиця Нгуєн Хюе",
+   "name_local": "Phố đi bộ Nguyễn Huệ",
+   "region": "Хошимін (Сайгон), 1-й район",
+   "kind": "attraction",
+   "lat": 10.775414,
+   "lng": 106.700138,
+   "description": "Широкий пішохідний бульвар приблизно на 700 м від будівлі міської мерії з пам'ятником Хо Ші Міну до набережної річки Сайгон. Тут гуляють, слухають вуличну музику, фотографуються, а навколо — кав'ярні й старі будинки, зокрема «42 Nguyen Hue». Найживіше ввечері й у вихідні, тож приходьте після заходу сонця.",
+   "hours": "цілодобово (найбільше людей щовечора приблизно з 17:00 до півночі)",
+   "price": "безкоштовно",
+   "address": "Nguyễn Huệ, Phường Bến Nghé, 1-й район, Хошимін",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7754135,106.7001378",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_009.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_nguyen-hue-walking-street.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Hu%E1%BB%87_Boulevard",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Пішохідна вулиця в центрі Хошиміна.",
+     "thumb": "photos/DfHoXOAn7B6_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ben-thanh-market",
+   "name": "Ринок Бентхань",
+   "name_local": "Chợ Bến Thành",
+   "region": "Хошимін (Сайгон), район 1",
+   "kind": "attraction",
+   "lat": 10.77253,
+   "lng": 106.698037,
+   "description": "Найвідоміший ринок Хошіміна з 1914 року: сувеніри, кава, текстиль, сушені фрукти та дешеві наїдки під одним дахом. Увечері навколо відкривається нічний ринок із кафе. Порада: торгуйтесь, починаючи з половини названої ціни, і приходьте зранку, поки менше людей і спекотно не так.",
+   "hours": "щодня 6:00–18:00 (нічний ринок поруч приблизно до 22:00–24:00)",
+   "price": "вхід вільний",
+   "address": "Công trường Quách Thị Trang, phường Bến Thành, район 1, Хошімін",
+   "website": "https://benthanhmarket.vn/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.7725301,106.6980365",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_009.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_ben-thanh-market.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Th%C3%A0nh_Market",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Ринок Бентхань — перший пункт хошимінської програми.",
+     "thumb": "photos/DfHoXOAn7B6_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sunset-town-phu-quoc",
+   "name": "Санcет-Таун (Sunset Town)",
+   "name_local": "Sunset Town",
+   "region": "Фукуок, Ан Тхой (пров. Анзянг)",
+   "kind": "attraction",
+   "lat": 10.029425,
+   "lng": 104.008314,
+   "description": "Мальовниче «середземноморське» містечко на півдні Фукуока біля Ан Тхой: пастельні будинки, набережна, ресторани, бари та шоу з фонтанами. Найкраще йти ближче до заходу сонця — тоді найгарніше світло для фото, а ввечері стає жвавіше. Поруч канатка Хон Том і нічний ринок.",
+   "hours": "Територія відкрита цілодобово; окремі заклади й шоу мають свій розклад",
+   "price": "Вхід вільний",
+   "address": "Sun Premier Village Primavera, An Thới, Phú Quốc, An Giang, Vietnam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.0294252,104.0083142",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Гарні заходи сонця й фотолокації.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    }
+   ]
+  },
+  {
+   "id": "cat-cat-village",
+   "name": "Село Кат-Кат",
+   "name_local": "Bản Cát Cát",
+   "region": "Сапа, провінція Лаокай",
+   "kind": "attraction",
+   "lat": 22.330965,
+   "lng": 103.833961,
+   "description": "Мальовниче село народу мунг (хмонг) за 2 км від центру Сапи: тераси, водоспад, ткацькі майстерні та традиційні дерев'яні будинки. Тут можна побачити, як місцеві ткають і фарбують тканину індиго, і купити ручні сувеніри. Порада: приходьте зранку, поки мало людей, і спускайтеся пішки, а назад беріть мотобайк або підйом пішки.",
+   "hours": "щодня приблизно 6:00–18:00 (джерела розходяться)",
+   "price": "150 000 VND дорослі; 70 000 VND діти 1–1,4 м; до 1 м безкоштовно",
+   "address": "Cát Cát, Xã Tả Van, Tỉnh Lào Cai, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3309651,103.8339613",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_004.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Автентична культура гірських народів.",
+     "thumb": "photos/DfHoXOAn7B6_004.jpg"
+    }
+   ]
+  },
+  {
+   "id": "rong-may-sky-bridge-sapa",
+   "name": "Скляний міст Зонг Май (Небесний міст), Са-Па",
+   "name_local": "Cầu kính Rồng Mây",
+   "region": "Лайтяу / Лаокай, перевал О Ки Хо, біля Са-Па",
+   "kind": "attraction",
+   "lat": 22.3575,
+   "lng": 103.7706,
+   "description": "Скляний пішохідний міст на вершині перевалу О Ки Хо, за 10–18 км від Са-Па, з видом на гори й море хмар. Прогулянка прозорою підлогою над прірвою — адреналіновий пункт програми. Увага: за даними кількох джерел станом на жовтень 2026 міст міг припинити роботу, тож перед поїздкою обов'язково уточніть, чи він відкритий.",
+   "hours": "Востаннє публікувалось: щодня 7:00–17:30 (за іншими джерелами 7:30–18:00); актуальність не підтверджена",
+   "price": "Востаннє публікувалось: близько 500 000 ₫ для дорослих (онлайн ~475 000 ₫); актуальність не підтверджена",
+   "address": "Вершина перевалу О Ки Хо (Ô Quy Hồ), поблизу Са-Па, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.3575,103.7706",
+   "photos": [
+    {
+     "src": "photos/DfoZ5DjTMgB_010.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    },
+    {
+     "src": "photos/DfoZ5DjTMgB_011.jpg",
+     "credit": "@vietnam_samurai",
+     "reel": "DfoZ5DjTMgB"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfoZ5DjTMgB",
+     "author": "vietnam_samurai",
+     "url": "https://www.instagram.com/reel/DfoZ5DjTMgB/",
+     "says": "Прогулянка по Небесному мосту — ще один адреналіновий пункт зі списку.",
+     "thumb": "photos/DfoZ5DjTMgB_010.jpg"
+    }
+   ]
+  },
+  {
+   "id": "saigon-notre-dame",
+   "name": "Собор Нотр-Дам (Сайгонська базиліка)",
+   "name_local": "Nhà thờ Đức Bà Sài Gòn",
+   "region": "Хошимін (Сайгон), 1-й район",
+   "kind": "attraction",
+   "lat": 10.77978,
+   "lng": 106.69902,
+   "description": "Червоноцегляний неоромансько-готичний собор кінця XIX століття, збудований французами з цегли, привезеної з Марселя. Він стоїть навпроти старої поштамту в центрі Сайгона і є одним із символів міста. Порада: для відвідувачів внутрішній простір відкритий не завжди, а собор нині на реставрації, тож гарні кадри знімайте ззовні, а години перевірте напередодні.",
+   "hours": "Для туристів зазвичай 8:00–11:00 та 14:00–16:00 (години можуть змінюватися, під час меси закрито)",
+   "price": "Безкоштовно",
+   "address": "1 Công xã Paris, Bến Nghé, 1-й район, Хошимін",
+   "website": "https://www.hochiminhcity.gov.vn/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=10.77978,106.69902",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_009.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_saigon-notre-dame.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral_Basilica_of_Saigon",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Собор Нотр-Дам у Хошиміні — у списку обов’язкових місць.",
+     "thumb": "photos/DfHoXOAn7B6_009.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hanoi-old-quarter",
+   "name": "Старий квартал Ханоя",
+   "name_local": "Khu phố cổ Hà Nội",
+   "region": "Ханой, район Хоанкем",
+   "kind": "attraction",
+   "lat": 21.034756,
+   "lng": 105.8516,
+   "description": "Історичне серце Ханоя: лабіринт вузьких вулиць, де кожна колись була присвячена окремому ремеслу (Hàng Bạc — срібло, Hàng Đào — шовк). Тут вулична їжа, кав'ярні, храми, торгові ряди й мотобайки з усіх боків. Порада: приходьте ввечері на пʼятницю–неділю, коли вулиці стають пішохідними й працює нічний ринок, а їжу куштуйте в рамках гастротуру.",
+   "hours": "Квартал відкритий цілодобово; нічний ринок — пт–нд приблизно 18:00–23:00/24:00",
+   "price": "Вхід вільний",
+   "address": "Khu phố cổ, quận Hoàn Kiếm, Hà Nội (між озером Хоанкем і ринком Донгсуан)",
+   "website": "http://Vietnam-Rejser.dk",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0347561,105.8515999",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_002.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Старий квартал — частина маршруту по Ханою, поруч радять гастротур вуличною їжею.",
+     "thumb": "photos/DfHoXOAn7B6_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hoa-lu",
+   "name": "Хоалу — стародавня столиця",
+   "name_local": "Cố đô Hoa Lư",
+   "region": "Ниньбінь",
+   "kind": "attraction",
+   "lat": 20.283483,
+   "lng": 105.899599,
+   "description": "Хоалу — перша імператорська столиця В'єтнаму X століття, де правили династії Дінь і Ранні Ле. Від неї лишилися два храми — Дінь Тьєн Хоанга та Ле Дай Ханя — серед карстових скель, з різьбленим деревом і кам'яними драконами. Приїжджайте зранку, поєднуйте з Тамкоком чи Чанганом, а на оглядовий майданчик біля храмів краще не йти в спеку.",
+   "hours": "щодня 7:00–17:00 (за деякими джерелами до 17:30)",
+   "price": "20 000 донгів для дорослих, 10 000 для дітей (ціни можуть змінюватись)",
+   "address": "Trường Yên, Hoa Lư, Ninh Bình, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.283483,105.8995986",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_003.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_hoa-lu.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Hoa_L%C6%B0",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Стародавня столиця Хоалу — історична зупинка в Ниньбіні.",
+     "thumb": "photos/DfHoXOAn7B6_003.jpg"
+    }
+   ]
+  },
+  {
+   "id": "temple-of-literature-hanoi",
+   "name": "Храм літератури (Ван Мієу)",
+   "name_local": "Văn Miếu – Quốc Tử Giám",
+   "region": "Ханой",
+   "kind": "attraction",
+   "lat": 21.02879,
+   "lng": 105.835953,
+   "description": "Храм Конфуція 1070 року та перший університет В'єтнаму: п'ять внутрішніх дворів, ставок «Колодязь небесної ясності» і кам'яні стели з іменами докторів на спинах черепах. Приходьте зранку, поки мало груп, а у сезон випускних побачите студентів у традиційних строях. Увечері іноді проходить окреме 3D-шоу.",
+   "hours": "щодня 8:00–17:00 (16 жовтня – 14 квітня); приблизно 7:30–17:30 (15 квітня – 15 жовтня)",
+   "price": "70 000 VND (дорослі); студенти В'єтнаму 35 000 VND; діти безкоштовно; нічне шоу 199 000 VND",
+   "address": "58 Quốc Tử Giám, Văn Miếu – Quốc Tử Giám, Ханой",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.0287903,105.8359533",
+   "photos": [
+    {
+     "src": "photos/DfHoXOAn7B6_002.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/wiki_temple-of-literature-hanoi.jpg",
+     "credit": "Wikipedia",
+     "page": "https://en.wikipedia.org/wiki/Temple_of_Literature%2C_Hanoi",
+     "reel": null
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Храм літератури (Ван Мієу) — обов’язковий пункт ханойських 2 днів.",
+     "thumb": "photos/DfHoXOAn7B6_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "dinosaur-spine-ta-xua",
+   "name": "Хребет Динозавра (Та Суа)",
+   "name_local": "Sống lưng khủng long, Tà Xùa",
+   "region": "Та Суа, провінція Шонла (Північний В'єтнам)",
+   "kind": "nature",
+   "lat": 21.3,
+   "lng": 104.5,
+   "description": "Вузький гірський гребінь у Та Суа, схожий на хребет динозавра, який виринає з моря хмар. Це одна з найвідоміших локацій Півночі В'єтнаму для фото та «полювання на хмари». Їдьте на світанку: хмари зазвичай тримаються лише до 7–10 ранку. Дороги круті й слизькі в дощ чи туман, тому краще взяти місцевого водія.",
+   "hours": "",
+   "price": "Сам хребет безкоштовний; парковка ≈10 000–20 000 VND, сусідній луг ≈30 000 VND (орієнтовно, джерела розходяться)",
+   "address": "Район Ханг Донг, ≈13–15 км від центру Та Суа, комуна Та Суа, провінція Шонла",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=21.3,104.5",
+   "photos": [
+    {
+     "src": "photos/DfT1QyHJAhV_048.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DfT1QyHJAhV_049.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Одна з найвайбовіших локацій Півночі В'єтнаму, заради якої автори їдуть у Та Суа. У цьому рілсі до нього ще не доїхали — не встигли до темряви.",
+     "thumb": "photos/DfT1QyHJAhV_048.jpg"
+    }
+   ]
+  },
+  {
+   "id": "muong-chai-tea-plantation",
+   "name": "Чайна плантація біля Мак Чау",
+   "name_local": "Đồi chè Mộc Châu",
+   "region": "Шонла, плато Мак Чау (північний захід)",
+   "kind": "attraction",
+   "lat": 20.8333,
+   "lng": 104.6833,
+   "description": "Чайні пагорби плато Мак Чау — зелені хвилясті тераси серед гір, а місцеві господарі часто пригощають гостей чаєм. Тут можна взяти участь у чайній церемонії й навіть спробувати тютюн «туклау» через бамбукову трубку. Порада: їдьте зранку, коли прохолодно й туманно, а про відвідини приватної плантації краще домовитися з господарем заздалегідь.",
+   "hours": "",
+   "price": "",
+   "address": "Плато Мак Чау, провінція Шонла, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.8333,104.6833",
+   "photos": [
+    {
+     "src": "photos/DfT1QyHJAhV_009.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    },
+    {
+     "src": "photos/DfT1QyHJAhV_012.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Перша зупинка дня: чайна плантація, де господар запропонував автору спробувати тютюн «туклау» через бамбукову трубку, а його дружина влаштувала чайну церемонію.",
+     "thumb": "photos/DfT1QyHJAhV_009.jpg"
+    }
+   ]
+  }
+ ],
+ "reels_total": 24,
+ "reels_without_place": [
+  {
+   "code": "Ddi8QT4SPqE",
+   "author": "vietnam.meetuptours",
+   "url": "https://www.instagram.com/reel/Ddi8QT4SPqE/",
+   "summary": "Підбірка розваг у В'єтнамі за \"дорослі гроші\": годування качок ($4), скляний «невидимий» міст ($6), рафтинг ($12) і кольорова гірка ($5). Конкретних локацій у рілсі не названо.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "У рілсі перелічено чотири активності з цінами: качиний лідер ($4), невидимий міст ($6), рафтинг ($12) і веселкова гірка ($5). Але жодне місце не названо ні в OCR, ні в мовленні, ні в описі. Мовлення — лише пісня. Без вигадок неможливо надійно прив'язати їх до конкретної локації у В'єтнамі. Це \"Частина 1\" списку, а деталі автор пропонує отримати через коментар \"VNLIST\"."
+  },
+  {
+   "code": "Ddqxj5JSGPW",
+   "author": "vietnam.meetuptours",
+   "url": "https://www.instagram.com/reel/Ddqxj5JSGPW/",
+   "summary": "Підбірка божевільних розваг у В'єтнамі: човен-кошик, що крутиться ($3.5–8), гірський атракціон у стилі «Маріо Карт», їзда на страусі ($6.5) і велосипед по тонкому дроту. Конкретних локацій не названо, тому на мапу нічого не додаю.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "Рілс — підбірка розваг («круїз на кошику-човні, що крутиться», гірка-«Маріо Карт», їзда на страусі, велосипед по дроту) з цінами ($3.5–8, $6.5). Ні в тексті на екрані, ні в підписі, ні в мовленні немає назв конкретних міст чи закладів. Мовлення — лише пісня. Прив'язувати розваги до Хойана, Банахілз чи Далата було б вигадкою."
+  },
+  {
+   "code": "DfUPPOQn6wK",
+   "author": "anna.pavlova19",
+   "url": "https://www.instagram.com/reel/DfUPPOQn6wK/",
+   "summary": "Карусель-гайд «В'єтнам без стресу»: застосунки й поради для туристів. LocalPay для оплати за QR, Trip.com для бронювання, Vexere для автобусів і потягів, Grab для таксі, Google Maps з Translate, WhatsApp і Zalo для спілкування. Також поради шукати житло на місцевих сайтах і у Facebook-групах, мати готівку та зберігати адресу в'єтнамською. Конкретних локацій немає.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "Це карусель із загальними порадами для туристів у В'єтнамі: застосунки (LocalPay, Trip.com, Vexere, Grab, Google Maps/Translate, WhatsApp, Zalo), пошук житла та дрібні поради. Конкретних місць, закладів чи маршрутів у ній немає. В OCR є лише дорожній знак на фоні кадру («CẦM DI NGƯỚC CHIỀU», «ĐÌNH BẢI CỜ»), і він не є локацією, про яку йдеться в рілсі."
+  },
+  {
+   "code": "Dfj6GnqJoKm",
+   "author": "work.in.vietnam",
+   "url": "https://www.instagram.com/reel/Dfj6GnqJoKm/",
+   "summary": "Автор радить три в'єтнамські фрази для торгу на ринках, щоб не переплачувати як турист: «Скільки коштує?», «Занадто дорого!», «Можна дешевше?». Конкретних локацій немає.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "Рілс — загальний лайфхак про торг на ринках В'єтнаму (3 в'єтнамські фрази: «Bao nhiêu tiền?», «Quá đắt!», «Rẻ hơn được không?»). Конкретні місця не названі й не показані: лише випадкові вивіски ринків/крамниць без прив'язки до локації."
+  },
+  {
+   "code": "Dg5An3iiJzG",
+   "author": "shevchenkomasha24",
+   "url": "https://www.instagram.com/reel/Dg5An3iiJzG/",
+   "summary": "Авторка показує оренду електроскутера EasyGo у В'єтнамі та швидку заміну батареї на станції VinFast V-Green: розряджену батарею кладеш на зарядку, а заряджену вставляєш у скутер. Їздити віддавати скутер не треба. Втрьох на такому маленькому скутері не поміститися, тому для сім'ї краще брати більшу модель. Конкретної локації в рілсі немає.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "Рілс про лайфхак з орендою електроскутера у В'єтнамі (оренда EasyGo, обмін батарей на станціях VinFast V-Green). Конкретного міста чи місця ні в мовленні, ні в тексті на екрані не названо. Станція обміну «біля нашого дому» не має адреси чи назви, тому на мапі її не позначити."
+  },
+  {
+   "code": "DgNXDFfIQp7",
+   "author": "eva.korshik",
+   "url": "https://www.instagram.com/reel/DgNXDFfIQp7/",
+   "summary": "Інтерв'ю з Володимиром Носовим про те, як він купив барабани гурту «Бумбокс» на благодійному аукціоні на підтримку ЗСУ. Ціна зросла до 400 тисяч, і він жартує про те, що це були долари. Про В'єтнам у рілсі нічого немає.",
+   "taken_at": null,
+   "places": [],
+   "no_location": "Рілс — уривок інтерв'ю з Володимиром Носовим на каналі OkayEva про купівлю барабанів на благодійному аукціоні Бумбокса за $400 000. Він не стосується конкретних туристичних локацій у В'єтнамі: у ньому немає жодних географічних місць."
+  }
+ ]
+}
