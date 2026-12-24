@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:27",
+ "updated": "2026-12-25 03:02",
  "places": [
   {
    "id": "ba-na-hills",
@@ -110,6 +110,13 @@
      "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
      "says": "Лише шосте місце: виглядає дуже круто, але для автора це тільки вау-ефект.",
      "thumb": "photos/DhBWKTOh23-_016.jpg"
+    },
+    {
+     "code": "DhQAPc6tGTM",
+     "author": "yesd.vietnam",
+     "url": "https://www.instagram.com/reel/DhQAPc6tGTM/",
+     "says": "Імерсивне шоу зі світлових проєкцій та води в Ba Na Hills, квиток близько 7 AUD (ціна може змінюватися), водонепроникні чоботи видають на місці. Автор називає це найкраще витраченими $7 у В'єтнамі, хоча враження коротке.",
+     "thumb": "photos/DhQAPc6tGTM_001.jpg"
     }
    ]
   },
@@ -2376,6 +2383,63 @@
      "url": "https://www.instagram.com/reel/Ddqxj5JSGPW/",
      "says": "Їзда на велосипеді по тонкому тросу високо над землею — перевірка страху висоти. Місце в рілсі не названо, точне розташування не підтверджено. (місце визначено пошуком)",
      "thumb": "photos/Ddqxj5JSGPW_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "friendly-shoe-shop-hoi-an",
+   "name": "Взуттєві крамниці Хойана (Friendly Shoe Shop)",
+   "name_local": "Friendly Shoe Shop",
+   "region": "Хойан",
+   "kind": "venue",
+   "lat": 15.877784,
+   "lng": 108.33161,
+   "description": "Відома взуттєва крамниця Хойана, де шиють шкіряне взуття та сандалі на замовлення, зокрема моделі в стилі «біркенштоків», які можна пошукати й у ларьках на сусідніх вуличках. Якість буває різною, тож перед оплатою перевірте шви, шкіру й підошву та приміряйте готову пару.",
+   "hours": "щодня 8:30–21:00 (джерела розходяться, варто уточнити)",
+   "rating": "4,7",
+   "price": "",
+   "address": "18 Trần Phú, Hội An",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/Friendly+shoe+shop/@15.8777837,108.3316103,17z/data=!3m1!4b1!4m6!3m5!1s0x31420e7f6ebda90d:0xc390c8e0a485a59e!8m2!3d15.8777837!4d108.3316103!16s%2Fg%2F11b5yh10vc",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6KoPPqGMjwQhlvuFXbC2GRFnG-DGtrsWpPeM51bz9xRza1I22QzVfjfEO1-Q2GuiLFvAyDrOD7cfz2MrAOBP2SnhK6yeabhygGnfHTNh8XNOXSiG13ULwUMLxpZjAdScjqBNFdqA=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Friendly+shoe+shop/@15.8777837,108.3316103,17z/data=!3m1!4b1!4m6!3m5!1s0x31420e7f6ebda90d:0xc390c8e0a485a59e!8m2!3d15.8777837!4d108.3316103!16s%2Fg%2F11b5yh10vc",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7R34CFCX7ZObjXTBhXprLenunQH1M3toR_F8Ix60xMddJ5r7DK7gEvU6Nal_UwhNxN2KFioSBjXLnMV-R6SdMZAmEZu4GP4ZkvWkcpBcZOvRzAT6lVSaseEeZB7FpNUIdpzBsMgK0VPiTs=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Friendly+shoe+shop/@15.8777837,108.3316103,17z/data=!3m1!4b1!4m6!3m5!1s0x31420e7f6ebda90d:0xc390c8e0a485a59e!8m2!3d15.8777837!4d108.3316103!16s%2Fg%2F11b5yh10vc",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6oO6VaEtqLgRJ85SydSGi0DbLmVssehI2la_s1OD3CoR7U6dEgdIJEav-hIEmQ5yo15Gu-RlZ_S-6Owrpgp48y-U9tXMxzdQ3Ohtjil7T5rYHGyDGrIRhmfUJvnimhid5iCfwBMTkn18g=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Friendly+shoe+shop/@15.8777837,108.3316103,17z/data=!3m1!4b1!4m6!3m5!1s0x31420e7f6ebda90d:0xc390c8e0a485a59e!8m2!3d15.8777837!4d108.3316103!16s%2Fg%2F11b5yh10vc",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZrPARXsXwsrbA-W8tMKokV1CeEsI09Z6SRugLf8UL5_wN7RUQDIpzkgP2qICDHbtzxmGr3ySJuckRlUYlf6VdD9uyZxHnfbQnai3DpIfPAj-3AlTHggJfQPhM3llx-CsXZRl6akkdEz3U=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Friendly+shoe+shop/@15.8777837,108.3316103,17z/data=!3m1!4b1!4m6!3m5!1s0x31420e7f6ebda90d:0xc390c8e0a485a59e!8m2!3d15.8777837!4d108.3316103!16s%2Fg%2F11b5yh10vc",
+     "reel": null
+    },
+    {
+     "src": "photos/Df964ttztsD_001.jpg",
+     "credit": "@erotickorean",
+     "reel": "Df964ttztsD"
+    }
+   ],
+   "reels": [
+    {
+     "code": "Df964ttztsD",
+     "author": "erotickorean",
+     "url": "https://www.instagram.com/reel/Df964ttztsD/",
+     "says": "Авторка каже, що «біркенштоки» з ларьків на кількох вуличках Хойана дуже зручні, але не всюди якісні. Конкретну крамницю вона не називає: це відомий взуттєвий магазин, а не обов'язково той самий ларьок (місце визначено пошуком)",
+     "thumb": "photos/Df964ttztsD_001.jpg"
     }
    ]
   },
@@ -5832,7 +5896,7 @@
    "reels": []
   }
  ],
- "reels_total": 24,
+ "reels_total": 26,
  "reels_without_place": [
   {
    "code": "DfUPPOQn6wK",
