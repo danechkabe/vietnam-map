@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 03:02",
+ "updated": "2026-12-28 03:03",
  "places": [
   {
    "id": "ba-na-hills",
@@ -183,12 +183,12 @@
      "reel": "DfHoXOAn7B6"
     },
     {
-     "src": "photos/DgniRVDhDkX_012.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
+     "src": "photos/DgjszNuTpZI_012.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
     },
     {
-     "src": "photos/DgniRVDhDkX_014.jpg",
+     "src": "photos/DgniRVDhDkX_012.jpg",
      "credit": "@trubin_roman",
      "reel": "DgniRVDhDkX"
     }
@@ -207,6 +207,13 @@
      "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
      "says": "Затишні вулички й ліхтарики — атмосфера, заради якої їдуть у Хойан; на місто закладено 1 день.",
      "thumb": "photos/DfHoXOAn7B6_007.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для романтики — Хойан.",
+     "thumb": "photos/DgjszNuTpZI_012.jpg"
     },
     {
      "code": "DgniRVDhDkX",
@@ -269,6 +276,11 @@
      "reel": "DfHoXOAn7B6"
     },
     {
+     "src": "photos/DgjszNuTpZI_004.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
      "src": "photos/DhBWKTOh23-_003.jpg",
      "credit": "@nga_minh_sa",
      "reel": "DhBWKTOh23-"
@@ -293,6 +305,13 @@
      "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
      "says": "Нічний круїз із ночівлею на борту серед скель і каякінг по прихованих лагунах; на Халонг закладено 2 дні.",
      "thumb": "photos/DfHoXOAn7B6_005.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для тих, хто любить океан/море — бухта Халонг.",
+     "thumb": "photos/DgjszNuTpZI_004.jpg"
     },
     {
      "code": "DhBWKTOh23-",
@@ -360,6 +379,11 @@
      "reel": "DfHoXOAn7B6"
     },
     {
+     "src": "photos/DgjszNuTpZI_003.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
      "src": "photos/DgniRVDhDkX_017.jpg",
      "credit": "@trubin_roman",
      "reel": "DgniRVDhDkX"
@@ -386,11 +410,366 @@
      "thumb": "photos/DfHoXOAn7B6_004.jpg"
     },
     {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів гір — Са-Па.",
+     "thumb": "photos/DgjszNuTpZI_003.jpg"
+    },
+    {
      "code": "DgniRVDhDkX",
      "author": "trubin_roman",
      "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
      "says": "1-ше місце: «просто любов» — безкраї рисові тераси, карстові гори та види, від яких не відірватись; одне з найсильніших вражень від В'єтнаму.",
      "thumb": "photos/DgniRVDhDkX_017.jpg"
+    }
+   ]
+  },
+  {
+   "id": "da-nang",
+   "name": "Дананг",
+   "name_local": "Đà Nẵng",
+   "region": "Центральний В'єтнам",
+   "kind": "city",
+   "lat": 16.059969,
+   "lng": 108.211111,
+   "description": "Великий приморський місто в центрі В'єтнаму з довгими пляжами, мостом Дракона та сучасною набережною. Поруч — Ba Na Hills із Золотим мостом і гарячими джерелами, Мармурові гори та старовинний Хойан за 30 хвилин. Зручна база для пляжного відпочинку, а на Ba Na Hills краще їхати зранку, щоб уникнути натовпів.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Дананг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS2_AxSBiDsGd6lyWgdujEA1lADjTxjH8Fdf00M-wCve6A-UiHbAmKBwpSxDcbxJebLBh_h0a32klzCOwv7ZgktZ4FXU4SzMiwZXUdWkVpdTUAH8ziRB66L6AM7sapgW08e1e8=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8IuUkg9aUKyo4hVO1TklrxwZ1sc6I6duX3muCB4VUIRNWsys38GjcP-i1wl7qhPgU34ikkwNcc0HXFWP-JJ61pXKA6thr7XIdm4B4ctX8y3jiezAiuAoUkW1xcMzsaV33juYcSDtkVjc=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj5EXQn5iHJSIYTkCEUKqUvJKYd2LlZd1HZrh7288GxeTE4BNGcV2AadpJw-qv8P9pr7La3vxdGTj7JihIz00ApdRpUgYLPa1CjNd86VSJ7xydujxasK58nP381rYAf_wh_GNNv=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_010.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_011.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_010.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_015.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_016.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Дананг оцінено максимально («1000/10»): прекрасні пляжі та гарячі джерела.",
+     "thumb": "photos/De_fNaHyLrT_010.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів пляжів — Дананг.",
+     "thumb": "photos/DgjszNuTpZI_010.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "2-ге місце: мегаполіс, море, шикарні пляжі та неймовірний Ba Na Hills — майже все в одному місці.",
+     "thumb": "photos/DgniRVDhDkX_015.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ninh-binh",
+   "name": "Ніньбінь",
+   "name_local": "Ninh Bình",
+   "region": "Північний В'єтнам, провінція Ніньбінь (приблизно 90 км на південь від Ханоя)",
+   "kind": "city",
+   "lat": 20.257248,
+   "lng": 105.971889,
+   "description": "Ніньбінь — це «Ха-Лонг на суші»: карстові скелі, що здіймаються з рисових полів, річки з печерами й давня столиця Хоалу. Тут можна покататися на човні в Чанг-Ані чи Там-Кок, піднятися сходами на оглядовий майданчик Мua та Ханг. Порада: приїжджайте на 2 дні, їдьте на світанку, щоб уникнути натовпів і спеки, а найкраще збирайтеся з травня до червня, коли вирують золоті рисові поля.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Ніньбінь, провінція Ніньбінь, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2572484,105.9718894",
+   "notes": [],
+   "photos": [
+    {
+     "src": "photos/De_fNaHyLrT_005.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_007.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_005.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_028.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_030.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Ніньбінь — 8/10: гарна поїздка на човні та шалений трекінг.",
+     "thumb": "photos/De_fNaHyLrT_005.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів природи — Ніньбінь.",
+     "thumb": "photos/DgjszNuTpZI_005.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Перше місце: поєднання природи, води й гір, ідеальне місце, щоб відчути душу В'єтнаму.",
+     "thumb": "photos/DhBWKTOh23-_028.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hanoi",
+   "name": "Ханой",
+   "name_local": "Hà Nội",
+   "region": "Північний В'єтнам",
+   "kind": "city",
+   "lat": 21.027764,
+   "lng": 105.83416,
+   "description": "Столиця В'єтнаму з вузькими вуличками Старого кварталу, французькою колоніальною архітектурою, кав'ярнями та вуличною їжею. Місто для тих, кого цікавить культура: храми, театр водяних ляльок, нічні ринки та шоу на кшталт Lumishow. Для знайомства вистачить пари днів, а Ханой — зручна база для поїздок до Ха Занга та Ха Лонга; нічний потяг іде звідси на південь.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Ханой, В'єтнам",
+   "website": "https://hanoi.gov.vn",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXglkjgsyeJUPGMDv0uw_QrHubwVhm3A8nhv3vy-SiM_lYPKeRUpvWSJZ4rg2espz-DtdwrkhSth05lhKT4c8WOEZ48ao5glaxbLwkAhY-19qWNblcQV0JEdWAMdcp4iJ8MRH3BA=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWGzMEM8pEu8QN3BIQnjDh-tPSWt_T4qwGrdrnuuyPtDZs41cws1bmiKzZkh7rDSXUoIdvSBLFS2Tp0dI2g4gEL6t9eNwqj67MCQjOB6opZmEMc98Wnq7sXTN7JY9qOSoea2CABg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiW_atPMZKxh_bfuuB0orks7pWtuqGMG_VruKcFzUHi-ubHMXl_L0mrhcg6lQQ9PSgejQEeXAnl38MKRE8RO4NuTmKifQfN8pcdzKv_m8tYOIs73lQYIv3p01CgeGQsc4-yA1jN=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5d4YxYcVSLsrW4EEoHvCDrjQ6EdbZmfds0olxhREX6YDlsfSTZEMObXndJdnrGGfpB92uHHLK-OQXe-OrwDJcxJr2remY0lxkSoZGm1zHK0Dld9tvY40qlirAkABbw0NKQd8f=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjhvG4R23hoFJO1U3VnxeP-jhdRrRvpjwXDYsWoUzvDk4LWAf3bthacA7KjqMU2ATfFg4bmViTELGGIP8uCQiqlHvz5SYHxgLmVfo_q1cP_Ed62yN8agbkEH9AxuaJrwl-bBnjD=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4IMvXVWw62xPuOsmMQfiGsiWto8a9_RCJzpdVe_RjhaaE_IN0qhgj2RE3VtrcF-urEwOSnc1xk8OyplJWnzFmoeqwZB1cYtKPm5xZsQ0RY9udAOATE5q6ISKqq9UdYhf5yj8EBg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_003.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_004.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_001.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_007.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Автори оцінюють Ханой лише на 4/10: «нема що досліджувати, крім ринку Старого кварталу».",
+     "thumb": "photos/De_fNaHyLrT_003.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів культури автор радить Ханой.",
+     "thumb": "photos/DgjszNuTpZI_001.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "5-те місце: атмосферні вузькі вулички та стара архітектура, але для знайомства вистачить пари днів.",
+     "thumb": "photos/DgniRVDhDkX_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Хошимін",
+   "name_local": "Thành phố Hồ Chí Minh",
+   "region": "Південний В'єтнам",
+   "kind": "city",
+   "lat": 10.823099,
+   "lng": 106.629664,
+   "description": "Найбільше місто В'єтнаму (колишній Сайгон): шалений мотоциклетний потік, колоніальні будівлі, ринки та сотні кав'ярень. Серед головного — Собор Нотр-Дам, Поштамп, Музей залишків війни й ринок Бенх'тхань. Місто дуже волого й гамірно, тож вибирайте прохолодні ранки та вечори. Гарна база для поїздок у дельту Меконгу й до тунелів Кути.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Хошимін, В'єтнам",
+   "website": "https://www.hochiminhcity.gov.vn/",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS2_AxSBiDsGd6lyWgdujEA1lADjTxjH8Fdf00M-wCve6A-UiHbAmKBwpSxDcbxJebLBh_h0a32klzCOwv7ZgktZ4FXU4SzMiwZXUdWkVpdTUAH8ziRB66L6AM7sapgW08e1e8=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4IMvXVWw62xPuOsmMQfiGsiWto8a9_RCJzpdVe_RjhaaE_IN0qhgj2RE3VtrcF-urEwOSnc1xk8OyplJWnzFmoeqwZB1cYtKPm5xZsQ0RY9udAOATE5q6ISKqq9UdYhf5yj8EBg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAmK4ua7csJqyyxRKhw68iEEklqjXjgnespKNbG_sL4eChKYwWKrSWMt-Llv_1RfQl33DblauYE14z3fUPKHH_qgcet3upLLm0WvQcFc6zS2nv3VyqCWGb4GJ0ld0I64zwyCmL=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhL1HdvRO-DCb6Caxl4-ToNuMYRCMPJ9bZQgstnFpsHK0KolfNgSwWPjZmEPhaZS4x-eygFuoEee04Dx6JsamtEmNW3yt9MNS22fJB90sVJUz-HXTsNg6fFVfEor8UzxYZLrMzdZg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wge-2JvYyUF0t7FXaPBDFC1iuih6LJyZFFY6jI0wWiC7K-r7QUcWJiMESgtXai0x4Bys6Cz0q1wyw7E0zl2L0JnaPvLbvKayl5zpGKdKsioV7IohTDKpYYKU0H9NUIuI1i3j98=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5d4YxYcVSLsrW4EEoHvCDrjQ6EdbZmfds0olxhREX6YDlsfSTZEMObXndJdnrGGfpB92uHHLK-OQXe-OrwDJcxJr2remY0lxkSoZGm1zHK0Dld9tvY40qlirAkABbw0NKQd8f=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "reel": null
+    },
+    {
+     "src": "photos/De_fNaHyLrT_014.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/De_fNaHyLrT_016.jpg",
+     "credit": "@chintupintu_travels",
+     "reel": "De_fNaHyLrT"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_020.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_002.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    }
+   ],
+   "reels": [
+    {
+     "code": "De_fNaHyLrT",
+     "author": "chintupintu_travels",
+     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
+     "says": "Хошимін — 7/10: гарні кафе та атмосфера міста, але дуже волого.",
+     "thumb": "photos/De_fNaHyLrT_014.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів енергії великого міста — Хошимін.",
+     "thumb": "photos/DgjszNuTpZI_020.jpg"
+    },
+    {
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "7-ме місце в рейтингу автора: «особливо дивитись нема на що», не зачепив.",
+     "thumb": "photos/DgniRVDhDkX_002.jpg"
     }
    ]
   },
@@ -663,75 +1042,88 @@
    ]
   },
   {
-   "id": "da-nang",
-   "name": "Дананг",
-   "name_local": "Đà Nẵng",
-   "region": "Центральний В'єтнам",
+   "id": "da-lat",
+   "name": "Далат",
+   "name_local": "Đà Lạt",
+   "region": "Центральне нагір'я, провінція Ламдонг",
    "kind": "city",
-   "lat": 16.059969,
-   "lng": 108.211111,
-   "description": "Великий приморський місто в центрі В'єтнаму з довгими пляжами, мостом Дракона та сучасною набережною. Поруч — Ba Na Hills із Золотим мостом і гарячими джерелами, Мармурові гори та старовинний Хойан за 30 хвилин. Зручна база для пляжного відпочинку, а на Ba Na Hills краще їхати зранку, щоб уникнути натовпів.",
+   "lat": 11.935372,
+   "lng": 108.445617,
+   "description": "Гірське місто на висоті близько 1500 м із прохолодним кліматом, соснами, озерами та французькою колоніальною архітектурою. Тут багато парків, водоспадів і активностей: від каньйонінгу до гонок на картах. Беріть теплу кофту на вечір і виділіть мінімум 2–3 дні.",
    "hours": "",
-   "rating": "",
+   "rating": "4,8",
    "price": "",
-   "address": "Дананг, В'єтнам",
+   "address": "Далат, провінція Ламдонг, В'єтнам",
    "website": "",
-   "google_maps_url": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+   "google_maps_url": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
    "notes": [],
    "photos": [
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS2_AxSBiDsGd6lyWgdujEA1lADjTxjH8Fdf00M-wCve6A-UiHbAmKBwpSxDcbxJebLBh_h0a32klzCOwv7ZgktZ4FXU4SzMiwZXUdWkVpdTUAH8ziRB66L6AM7sapgW08e1e8=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikrSycTSsgbNifktf-1Y5DYwvbBofhcZePshv_OKgsPJDfPNKAwyf4LRe8-BHtsEidXMkYWbL_aMEn8KpfmMQScMTAi0r_w4gu8tKSd6vikWHzVzjRx6bj98Bc693hqf21Jr7PIlQi4PdX=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8IuUkg9aUKyo4hVO1TklrxwZ1sc6I6duX3muCB4VUIRNWsys38GjcP-i1wl7qhPgU34ikkwNcc0HXFWP-JJ61pXKA6thr7XIdm4B4ctX8y3jiezAiuAoUkW1xcMzsaV33juYcSDtkVjc=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2UvYGWuU_EtyEkSk_bnZ6EKZG-xcWz_smg_QNCuIQX_bGUSUDNWn-2jLPP-gGaKZB3CfXI6ynqg9pH4JF5fkz2XNkPvPvE4QN4wGxswewKZKHHcVWFedZE3sy7S3gj84EPEHUZCgcR5J_=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj5EXQn5iHJSIYTkCEUKqUvJKYd2LlZd1HZrh7288GxeTE4BNGcV2AadpJw-qv8P9pr7La3vxdGTj7JihIz00ApdRpUgYLPa1CjNd86VSJ7xydujxasK58nP381rYAf_wh_GNNv=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5XHK88El-QGMQXcTCD6FGHR5NRU0pAp3nEt_xr4DzQ5rs8pW23uv0QzQs237R4whvVN2BsnGH3RZSwwJ70u5Ticv87tPqu7W5tnI8SLXOVLDgmll6uTzY0BIGmC3qy_RA29fUG=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D0%B3,+Hai+Chau,+%D0%94%D0%B0%D0%BD%D0%B0%D0%BD%D2%91,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@15.5885359,107.9749555,9z/data=!3m1!4b1!4m6!3m5!1s0x314219c792252a13:0xfc14e3a044436487!8m2!3d16.0599691!4d108.211111!16s%2Fg%2F11bc5hq_qy",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
      "reel": null
     },
     {
-     "src": "photos/De_fNaHyLrT_010.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPu0n-dF_vLsLXhbxhoUe8GbadFzSCy8F3TpLn6YksC93x4r8SojwyHywtCN4QQIwJSohczGfoMpnUBDAnWHfgh85fRFSnNePhz1t5Y1qCZ56Dw5-J6QhwBLVwGOWHqNSTjFaiJs82VO9o=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
+     "reel": null
     },
     {
-     "src": "photos/De_fNaHyLrT_011.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb50XT6vxpabuAVEdPyg0mkJ784WKAO3NryiHoh4fF-JHR17SXx0vx-W-EixzZZperMirbElo1znqtWzrIraBMl6BbUSHdgAhXdy3z5UErmqfv4ezOQrt4lXcs33rfi15JvpTqjEai7b9LWU=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
+     "reel": null
     },
     {
-     "src": "photos/DgniRVDhDkX_015.jpg",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrhTb9SLvrKoD9sd_rwy4WgYKvqkeAHmiLBihj-LzA_UvjWtRSx452B8offTDJPEAlIsXVHb6OEX3qQknnxVNjF1sqSLY6tz_7s8nVmekV3OrYg7tfanvjY2rHyAODpaQ-r6cSUS9oxGg6=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_018.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_009.jpg",
      "credit": "@trubin_roman",
      "reel": "DgniRVDhDkX"
     },
     {
-     "src": "photos/DgniRVDhDkX_016.jpg",
+     "src": "photos/DgniRVDhDkX_010.jpg",
      "credit": "@trubin_roman",
      "reel": "DgniRVDhDkX"
     }
    ],
    "reels": [
     {
-     "code": "De_fNaHyLrT",
-     "author": "chintupintu_travels",
-     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
-     "says": "Дананг оцінено максимально («1000/10»): прекрасні пляжі та гарячі джерела.",
-     "thumb": "photos/De_fNaHyLrT_010.jpg"
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для тих, хто любить прохолодну погоду — Далат.",
+     "thumb": "photos/DgjszNuTpZI_018.jpg"
     },
     {
      "code": "DgniRVDhDkX",
      "author": "trubin_roman",
      "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
-     "says": "2-ге місце: мегаполіс, море, шикарні пляжі та неймовірний Ba Na Hills — майже все в одному місці.",
-     "thumb": "photos/DgniRVDhDkX_015.jpg"
+     "says": "4-те місце: гарна природа, купа парків і цікавих активностей — є чим зайнятись.",
+     "thumb": "photos/DgniRVDhDkX_009.jpg"
     }
    ]
   },
@@ -786,57 +1178,82 @@
    ]
   },
   {
-   "id": "ninh-binh",
-   "name": "Ніньбінь",
-   "name_local": "Ninh Bình",
-   "region": "Північний В'єтнам, провінція Ніньбінь (приблизно 90 км на південь від Ханоя)",
-   "kind": "nature",
-   "lat": 20.257248,
-   "lng": 105.971889,
-   "description": "Ніньбінь — це «Ха-Лонг на суші»: карстові скелі, що здіймаються з рисових полів, річки з печерами й давня столиця Хоалу. Тут можна покататися на човні в Чанг-Ані чи Там-Кок, піднятися сходами на оглядовий майданчик Мua та Ханг. Порада: приїжджайте на 2 дні, їдьте на світанку, щоб уникнути натовпів і спеки, а найкраще збирайтеся з травня до червня, коли вирують золоті рисові поля.",
+   "id": "nha-trang",
+   "name": "Нячанг",
+   "name_local": "Nha Trang",
+   "region": "Кханьхоа, південно-центральне узбережжя",
+   "kind": "city",
+   "lat": 12.240994,
+   "lng": 109.196397,
+   "description": "Головний пляжний курорт В'єтнаму з довгою піщаною набережною, теплим морем, дайвінгом і поїздками на острови. Тут є розважальний парк VinWonders, а ще багато магазинів із усім потрібним для відпустки. Туристів багато, тож для спокою обирайте ранок або менш відвідувані пляжі.",
    "hours": "",
    "rating": "",
    "price": "",
-   "address": "Ніньбінь, провінція Ніньбінь, В'єтнам",
+   "address": "Нячанг, провінція Кханьхоа, В'єтнам",
    "website": "",
-   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=20.2572484,105.9718894",
+   "google_maps_url": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
    "notes": [],
    "photos": [
     {
-     "src": "photos/De_fNaHyLrT_005.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTDXi2Fcn-KBhfSKSWO_LdZ47E09a_kD9lSGCkh7aLXaJZDSZzCDmgzrpgPK4rT1wBtSpIRqaI_qiIflzPpdnk5-25TK30EbXE5c8jKlNPVHbmshAyGGgKOHznseVDUgkTgBS1=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
+     "reel": null
     },
     {
-     "src": "photos/De_fNaHyLrT_007.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifejjrgLJZ2t6pCBRrjajWVVsptGb5EvUDvhHJXJx1pw55SvxF1bDkCUD7PQhhrgWZ9I92kdWN-Clbk6i_iL3dNsQEiaUJZyB87x2WEUQG6tfqjIbkIdsHag-lhFLlQPP9udNzn-0_Jjw=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
+     "reel": null
     },
     {
-     "src": "photos/DhBWKTOh23-_028.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0vPuDtbOazAk1-VVfEejm_ujUhqYyBZe_smCVITWOnF2na-E9Pj-euFLf47NSSJk2RpZJigS-1PJ8I9OkeuheTo1kdNac_IH_lrYXCDytbOqQI7rZK2HeBPpt17vomuWN9YWZtiMeHGL3=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
+     "reel": null
     },
     {
-     "src": "photos/DhBWKTOh23-_030.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhahxE_8Cn4D_FrViMBOCX3roi1IPlSgNult0hGQKjNcRvQUl4R-nWKaV7pxdYl86B93LCv8g5ZKZoiU1SJ5PUazkpJmre0qWMvKSpqtvmyEzG2rRcHcmHggbpNPcMOj_1R3sC1=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinXGpfzrYLEbUKdRvZCFhllqpc7hnLkS58dFG3y9CtAjTjxF2Vu9bpv2MsOpKNDRrfGIZon4J_EW3KhkMP1wDGE-cHLhztMJTkGJFHpYOTaoEOgGs4tNM1m59hcy5Ys0Ux50Nxnw=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_016.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_005.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
+    },
+    {
+     "src": "photos/DgniRVDhDkX_006.jpg",
+     "credit": "@trubin_roman",
+     "reel": "DgniRVDhDkX"
     }
    ],
    "reels": [
     {
-     "code": "De_fNaHyLrT",
-     "author": "chintupintu_travels",
-     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
-     "says": "Ніньбінь — 8/10: гарна поїздка на човні та шалений трекінг.",
-     "thumb": "photos/De_fNaHyLrT_005.jpg"
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів тропічних пляжів — Нячанг.",
+     "thumb": "photos/DgjszNuTpZI_016.jpg"
     },
     {
-     "code": "DhBWKTOh23-",
-     "author": "nga_minh_sa",
-     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
-     "says": "Перше місце: поєднання природи, води й гір, ідеальне місце, щоб відчути душу В'єтнаму.",
-     "thumb": "photos/DhBWKTOh23-_028.jpg"
+     "code": "DgniRVDhDkX",
+     "author": "trubin_roman",
+     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
+     "says": "6-те місце: забагато туристів, із вражаючого — хіба що VinWonders.",
+     "thumb": "photos/DgniRVDhDkX_005.jpg"
     }
    ]
   },
@@ -1023,184 +1440,355 @@
    ]
   },
   {
-   "id": "hanoi",
-   "name": "Ханой",
-   "name_local": "Hà Nội",
-   "region": "Північний В'єтнам",
-   "kind": "city",
-   "lat": 21.027764,
-   "lng": 105.83416,
-   "description": "Столиця В'єтнаму з вузькими вуличками Старого кварталу, французькою колоніальною архітектурою, кав'ярнями та вуличною їжею. Місто для тих, кого цікавить культура: храми, театр водяних ляльок, нічні ринки та шоу на кшталт Lumishow. Для знайомства вистачить пари днів, а Ханой — зручна база для поїздок до Ха Занга та Ха Лонга; нічний потяг іде звідси на південь.",
+   "id": "ta-xua",
+   "name": "Та Суа",
+   "name_local": "Tà Xùa",
+   "region": "Шонла (повіт Бак’єн), північний захід В'єтнаму",
+   "kind": "nature",
+   "lat": 21.299793,
+   "lng": 104.484712,
+   "description": "Високогірна комуна на межі провінцій Шонла та Єнбай, на висоті 1600–1800 м, відома «полюванням на хмари»: уранці долини вкриті морем туману, а гребінь «Спина динозавра» здіймається над ним. Поряд піки Дінь Зіо (Вітряний пік, ≈2865 м) та оглядовий пункт Кхе Кай. Найкращий сезон — з вересня до березня (особливо січень–березень); хмари непередбачувані, тож закладайте 2 ночі. Дорога вузька й крута, тепло вдягайтеся — вночі холодно.",
    "hours": "",
-   "rating": "",
+   "rating": "4,7",
    "price": "",
-   "address": "Ханой, В'єтнам",
-   "website": "https://hanoi.gov.vn",
-   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+   "address": "Xã Tà Xùa, huyện Bắc Yên, tỉnh Sơn La, Việt Nam",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
    "notes": [],
    "photos": [
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXglkjgsyeJUPGMDv0uw_QrHubwVhm3A8nhv3vy-SiM_lYPKeRUpvWSJZ4rg2espz-DtdwrkhSth05lhKT4c8WOEZ48ao5glaxbLwkAhY-19qWNblcQV0JEdWAMdcp4iJ8MRH3BA=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfFxxnX6adLhqoHrj4d5p6M1gZCGDH_nimcHseffHbJ_wN_531rzHcGFQ5-_sN_pT3Q_heO-onF9Tycd2-XCKzjMeLNoGkdm2I7KahlNbBLiXhfuJZ6uZ2vsbySmdJ-y6DStybSXGKqjs=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWGzMEM8pEu8QN3BIQnjDh-tPSWt_T4qwGrdrnuuyPtDZs41cws1bmiKzZkh7rDSXUoIdvSBLFS2Tp0dI2g4gEL6t9eNwqj67MCQjOB6opZmEMc98Wnq7sXTN7JY9qOSoea2CABg=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSL1G28bjgFig-V8Nc9apjxQL1bpIriIGt5EOouuxXm68KoLUKysysYnQkZST4EmmxdZiNadYM6BOc3OZ23a5DrtXxy5I4d14uABm9xZ77iu0s6MAN3e2yqdU986P09aqK4geEDQ=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiW_atPMZKxh_bfuuB0orks7pWtuqGMG_VruKcFzUHi-ubHMXl_L0mrhcg6lQQ9PSgejQEeXAnl38MKRE8RO4NuTmKifQfN8pcdzKv_m8tYOIs73lQYIv3p01CgeGQsc4-yA1jN=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6hugM5-bK_TmgnqH-ur01Hs2YkCn2PRqO8Z9ARxWrCb6kO7rCYGPhOOOEalh1pbkYjLndlIlc0oirP0qufDGgFt4YtUwOi-SVJUwyWU7RCi2pt78Al4jRVg3kt8FyHgG9e-aeF2ArmokOo=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5d4YxYcVSLsrW4EEoHvCDrjQ6EdbZmfds0olxhREX6YDlsfSTZEMObXndJdnrGGfpB92uHHLK-OQXe-OrwDJcxJr2remY0lxkSoZGm1zHK0Dld9tvY40qlirAkABbw0NKQd8f=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6VFbbyr4FYxY3e34v01MoAMHdaf4nXJ2qJrI7YjbYuACTfY6uFGrdWlobmEztwO9gBNdEmGbcfgyrWqYF_aQW_gEDQ_aWPo0VUbCk06kNXZSrYpLotNRdixbklT_TB4PiCo7Jqa4HQzJ8=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
+     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjhvG4R23hoFJO1U3VnxeP-jhdRrRvpjwXDYsWoUzvDk4LWAf3bthacA7KjqMU2ATfFg4bmViTELGGIP8uCQiqlHvz5SYHxgLmVfo_q1cP_Ed62yN8agbkEH9AxuaJrwl-bBnjD=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
-     "reel": null
+     "src": "photos/DfT1QyHJAhV_043.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4IMvXVWw62xPuOsmMQfiGsiWto8a9_RCJzpdVe_RjhaaE_IN0qhgj2RE3VtrcF-urEwOSnc1xk8OyplJWnzFmoeqwZB1cYtKPm5xZsQ0RY9udAOATE5q6ISKqq9UdYhf5yj8EBg=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%B0%D0%BD%D0%BE%D0%B9,+Ha+Noi,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@20.974852,105.65274,10z/data=!3m1!4b1!4m6!3m5!1s0x3135ab9bd9861ca1:0xe7887f7b72ca17a9!8m2!3d21.0277644!4d105.8341598!16zL20vMGZuZmY",
-     "reel": null
+     "src": "photos/DfT1QyHJAhV_071.jpg",
+     "credit": "@bel4iy",
+     "reel": "DfT1QyHJAhV"
     },
     {
-     "src": "photos/De_fNaHyLrT_003.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
-    },
-    {
-     "src": "photos/De_fNaHyLrT_004.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
-    },
-    {
-     "src": "photos/DgniRVDhDkX_007.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    },
-    {
-     "src": "photos/DgniRVDhDkX_008.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
+     "src": "photos/DgjszNuTpZI_009.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
     }
    ],
    "reels": [
     {
-     "code": "De_fNaHyLrT",
-     "author": "chintupintu_travels",
-     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
-     "says": "Автори оцінюють Ханой лише на 4/10: «нема що досліджувати, крім ринку Старого кварталу».",
-     "thumb": "photos/De_fNaHyLrT_003.jpg"
+     "code": "DfT1QyHJAhV",
+     "author": "bel4iy",
+     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
+     "says": "Кінцева точка 3-го дня мото-трипу: село, щоб піднятися вище хмар і побачити хмонгів. Дісталися вже в темряві по розбитій серпантинній дорозі, заселилися в готель з видом на гори; температура близько 18°, вечеря — після пошуків їжі, окрім свинячих субпродуктів.",
+     "thumb": "photos/DfT1QyHJAhV_043.jpg"
     },
     {
-     "code": "DgniRVDhDkX",
-     "author": "trubin_roman",
-     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
-     "says": "5-те місце: атмосферні вузькі вулички та стара архітектура, але для знайомства вистачить пари днів.",
-     "thumb": "photos/DgniRVDhDkX_007.jpg"
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів хмар — Та Суа.",
+     "thumb": "photos/DgjszNuTpZI_009.jpg"
     }
    ]
   },
   {
-   "id": "ho-chi-minh-city",
-   "name": "Хошимін",
-   "name_local": "Thành phố Hồ Chí Minh",
-   "region": "Південний В'єтнам",
-   "kind": "city",
-   "lat": 10.823099,
-   "lng": 106.629664,
-   "description": "Найбільше місто В'єтнаму (колишній Сайгон): шалений мотоциклетний потік, колоніальні будівлі, ринки та сотні кав'ярень. Серед головного — Собор Нотр-Дам, Поштамп, Музей залишків війни й ринок Бенх'тхань. Місто дуже волого й гамірно, тож вибирайте прохолодні ранки та вечори. Гарна база для поїздок у дельту Меконгу й до тунелів Кути.",
-   "hours": "",
-   "rating": "",
-   "price": "",
-   "address": "Хошимін, В'єтнам",
-   "website": "https://www.hochiminhcity.gov.vn/",
-   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+   "id": "phong-nha",
+   "name": "Фонг На — Ке Банг",
+   "name_local": "Vườn quốc gia Phong Nha - Kẻ Bàng",
+   "region": "Куангбінь, Центральний В'єтнам",
+   "kind": "nature",
+   "lat": 17.477679,
+   "lng": 106.13404,
+   "description": "Національний парк ЮНЕСКО з карстовими горами, джунглями та однією з найбільших печерних систем світу: підземні річки, величезні зали, сталактити. Тут і Фонг На з поїздкою на човні, і Тьєн Шон, і Тхієн Зионг (Райська печера), і Сон Дунг. Порада: найкращий сезон — лютий–серпень, а на Сон Дунг та інші трекінги бронюйте тур заздалегідь.",
+   "hours": "Печера Фонг На: щодня приблизно 7:00–17:00 (уточнюйте на місці); сам парк — вільний прохід",
+   "rating": "4,6",
+   "price": "Вхід у парк безкоштовний; печера Фонг На ≈150 000 ₫ (дорослий) + човен ≈550 000 ₫ на 12 осіб; Тьєн Шон ≈40 000 ₫; Райська печера ≈250 000 ₫",
+   "address": "Sơn Trạch, Bố Trạch, Quảng Bình, Vietnam (≈45 км на північний захід від Донгхої)",
+   "website": "https://phongnhakebang.vn",
+   "google_maps_url": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
    "notes": [],
    "photos": [
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS2_AxSBiDsGd6lyWgdujEA1lADjTxjH8Fdf00M-wCve6A-UiHbAmKBwpSxDcbxJebLBh_h0a32klzCOwv7ZgktZ4FXU4SzMiwZXUdWkVpdTUAH8ziRB66L6AM7sapgW08e1e8=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6FldrcanrdFNki3LknvCr2uP9Qdhw2LcPvGulu1duUufvHOypdOfTlTq1COa3nEklI5rh1rAI-Ls-JJoxabPzTf6DHCII88ClnLgNh6g-iTrFNksCf9_6LmAw_6j1iD-xcULSZJFFvfJI=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4IMvXVWw62xPuOsmMQfiGsiWto8a9_RCJzpdVe_RjhaaE_IN0qhgj2RE3VtrcF-urEwOSnc1xk8OyplJWnzFmoeqwZB1cYtKPm5xZsQ0RY9udAOATE5q6ISKqq9UdYhf5yj8EBg=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WTw_9OB8gp4bOW0C5FXByPC8S5yKkTtvO2DYU0idce-86eBlR0oRy8Apasy3YCZqCSqzYPBFM3uI5d02Y6JFB5uBofVf-PXj3a0ynxz0VEXs2e-PehRCMS8mBwKGRmg17GwSM=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAmK4ua7csJqyyxRKhw68iEEklqjXjgnespKNbG_sL4eChKYwWKrSWMt-Llv_1RfQl33DblauYE14z3fUPKHH_qgcet3upLLm0WvQcFc6zS2nv3VyqCWGb4GJ0ld0I64zwyCmL=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb41Dcf7UUKQZfZ8KadI1ydnpFwP8V5IS2zjO14N-_pzxtYagzCC4EsfjeyRbZSgEkFprMPpwI_xgUOGQZguw02dto6Fhdqo2Xgg7IadZwWodq47d0t4QdUzaZSza9E6p7djQXcb=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhL1HdvRO-DCb6Caxl4-ToNuMYRCMPJ9bZQgstnFpsHK0KolfNgSwWPjZmEPhaZS4x-eygFuoEee04Dx6JsamtEmNW3yt9MNS22fJB90sVJUz-HXTsNg6fFVfEor8UzxYZLrMzdZg=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyWvlPcFKDFAp34rqYAXaSlq5mzi95i9bQifNVePgPC154eD7dH5sqzGevt2b0TgaQ4VBJdEpHcp8-kFvPqMvZJK3O82qOxAjWQDqrldr-l75KdVg3jNmAR8i1jUBnb85e7tGr=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wge-2JvYyUF0t7FXaPBDFC1iuih6LJyZFFY6jI0wWiC7K-r7QUcWJiMESgtXai0x4Bys6Cz0q1wyw7E0zl2L0JnaPvLbvKayl5zpGKdKsioV7IohTDKpYYKU0H9NUIuI1i3j98=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRlPQrx9s8QJgGcUtZe83cdecuvG7Y-Jgo8B5ku7_Egub64eBcDsHVcXHTavNxubeQOcJ_Rx6LJACOHcaoJx2VbfrMtMxejMjzQVPB6ZFVoYtEDIp2i38T7yAfSzwcxLZJLWLb=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5d4YxYcVSLsrW4EEoHvCDrjQ6EdbZmfds0olxhREX6YDlsfSTZEMObXndJdnrGGfpB92uHHLK-OQXe-OrwDJcxJr2remY0lxkSoZGm1zHK0Dld9tvY40qlirAkABbw0NKQd8f=w1280-h960-k-no",
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGdUOIVzRKo3GBI_qvs8qKfoj-xSdOiVokj_kpYQpbiLRjZkLKAkynYRptUOz7jUFL6HkE6HJ1gpBgYIFPj5nO92gNZVmSqBEfa14_5-I2D9sM852wumEx3jlUaKOzbDOBBbT5-75Iym4H=w1280-h960-k-no",
      "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D0%BE%D1%88%D0%B8%D0%BC%D1%96%D0%BD,+Ho+Chi+Minh,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@10.064123,106.9491426,8z/data=!3m1!4b1!4m6!3m5!1s0x317529292e8d3dd1:0xf15f5aad773c112b!8m2!3d10.8230989!4d106.6296638!16zL20vMGhuNGg",
+     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
      "reel": null
     },
     {
-     "src": "photos/De_fNaHyLrT_014.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "photos/DgjszNuTpZI_014.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
     },
     {
-     "src": "photos/De_fNaHyLrT_016.jpg",
-     "credit": "@chintupintu_travels",
-     "reel": "De_fNaHyLrT"
+     "src": "photos/DhBWKTOh23-_021.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
     },
     {
-     "src": "photos/DgniRVDhDkX_002.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    },
-    {
-     "src": "photos/DgniRVDhDkX_003.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
+     "src": "photos/DhBWKTOh23-_023.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
     }
    ],
    "reels": [
     {
-     "code": "De_fNaHyLrT",
-     "author": "chintupintu_travels",
-     "url": "https://www.instagram.com/reel/De_fNaHyLrT/",
-     "says": "Хошимін — 7/10: гарні кафе та атмосфера міста, але дуже волого.",
-     "thumb": "photos/De_fNaHyLrT_014.jpg"
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів досліджувати печери — Фонгня.",
+     "thumb": "photos/DgjszNuTpZI_014.jpg"
     },
     {
-     "code": "DgniRVDhDkX",
-     "author": "trubin_roman",
-     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
-     "says": "7-ме місце в рейтингу автора: «особливо дивитись нема на що», не зачепив.",
-     "thumb": "photos/DgniRVDhDkX_002.jpg"
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Третє місце: місце, якого майже ніде не зустрінеш; підземні річки, печери, наче потрапив на іншу планету.",
+     "thumb": "photos/DhBWKTOh23-_021.jpg"
+    }
+   ]
+  },
+  {
+   "id": "phu-quoc",
+   "name": "Фукуок",
+   "name_local": "Phú Quốc",
+   "region": "Кієнзянг, південний В'єтнам (Сіамська затока)",
+   "kind": "nature",
+   "lat": 10.289879,
+   "lng": 103.98402,
+   "description": "Найбільший острів В'єтнаму з білими пляжами, пальмами та національним парком, що вкриває майже половину острова. Тут добре для пляжного відпочинку, снорклінгу, нічного ринку в Зионгдонгу, ферм з перловими устрицями та виробництва рибного соусу. Порада: найкращий сезон — з листопада по квітень, а скутер зручно орендувати, щоб об'їхати південні пляжі (Бай Сао, Бай Кхем).",
+   "hours": "",
+   "rating": "4,4",
+   "price": "",
+   "address": "Острів Фукуок, провінція Анзянг (раніше Кієнзянг), В'єтнам",
+   "website": "https://nha-hang-happy.localo.site/",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6IciOBy0WnJoZJn4VndGv2Iz_JS93TB9x7meXG5ixL5NBosvWblXPZsH5e-8z74S3zbTXT7PxxEzIHNImv_o5rYWI6GHJZiYYsLqhfyN8N7qlM5-sAW4aoHjiOkkDi8TIKVClK=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4AFmem8giQ-NapAlIBDvX0Kc6lRIFYVf5w4QVYTbH6OesbFa-Bj0T6PwoGYuDJQs8wEOhC24X_rBh7jkmqqHJ55csmINijKmeQ75Iq9grLcdnMNJEWf40mQ4lyNNiG2dfO_wt5=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5qnCwOO0hhVMG5gC3DNNAHuHgAm7XFUj71_eV9iPGaqkvLeVqFBwIQc3qRP1dLk4UNsQR7L0sO5kizsB7TLNuDafKJTZdpqu4_B-p8YxKzkHZT_Dd5H7ipF0K7i0PgL8F3r9O2L0NxPEH=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7XIBzcmNFWCATK0S8_kFQ4gxDsB13J2m8_WJslil5Dba0mbdnMvO6lS4t-_BSrYDDzGP-HOKojWPILwOQtFl57H1ldbvvG2wxfhnpWS8aARFcqU-mvX_ake57hCLGeNTKKTqz=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3Abl42t5yM74-a4eGE5yRtjb4NA-zCOSmJgNaBqQQYi8ipqmZDgJpCEXiK3pr3ZGgok9Ot7MWz7PobMJnOlBpFdpDchp95gWF7SMcWd6r0meG8pMNPZPL9vnXRinl6I51D8LKVg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whf01_AwwJLTE4JB_U7S0pKvih2_VvWjpTyh2lT2ZFua3dNYy2XIIIStPBi3r08i4NYoz15of-291wjSfa8bMknpZu3J4N7WzQxhw5SGS6cgCwLRUmStaYhlR0n3sUrZ_Q69Q2B=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
+     "reel": null
+    },
+    {
+     "src": "photos/DfHoXOAn7B6_011.jpg",
+     "credit": "@work.in.vietnam",
+     "reel": "DfHoXOAn7B6"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_022.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DfHoXOAn7B6",
+     "author": "work.in.vietnam",
+     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
+     "says": "Прогулянки островами та снорклінг; для Фукуока в маршруті відведено 4 дні.",
+     "thumb": "photos/DfHoXOAn7B6_011.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів острівного життя — Фукуок.",
+     "thumb": "photos/DgjszNuTpZI_022.jpg"
+    }
+   ]
+  },
+  {
+   "id": "ha-giang-loop",
+   "name": "Ха Занг Луп",
+   "name_local": "Hà Giang Loop",
+   "region": "Провінція Ха Занг, північ В'єтнаму",
+   "kind": "route",
+   "lat": 22.816801,
+   "lng": 104.950451,
+   "description": "Культовий мотомаршрут приблизно на 350 км гірськими дорогами на кордоні з Китаєм. Дорога йде через перевал Ма Пі Ленг, каньйон Ньо Куе, рисові тераси й села народностей мяо та яо. Більшість їде 3–4 дні з тур-оператором або з водієм-«easy rider», а ночують у хостелах і homestay з караоке та посиденьками. Найкращий сезон: осінь (рисові тераси жовтіють у вересні–жовтні) і весна. Не їдьте без досвіду, бо дороги круті й туманні. Беріть теплий одяг і перевіряйте страховку на мотоцикл.",
+   "hours": "",
+   "rating": "",
+   "price": "Тур на 3–4 дні зазвичай коштує приблизно $100–200 з ночівлями та харчуванням (залежить від хостелу й формату)",
+   "address": "Стартова точка: місто Ха Занг, провінція Ха Занг, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8168007,104.9504515",
+   "notes": [],
+   "photos": [
+    {
+     "src": "photos/DgXwmi9Aw8q_010.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgXwmi9Aw8q_012.jpg",
+     "credit": "@lesya.zdesyaaa",
+     "reel": "DgXwmi9Aw8q"
+    },
+    {
+     "src": "photos/DgjszNuTpZI_007.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgXwmi9Aw8q",
+     "author": "lesya.zdesyaaa",
+     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
+     "says": "Авторка називає Ха Занг Луп своїм улюбленим досвідом у Південно-Східній Азії: з ранку до 16:00 катаєшся горами з неймовірними видами й оглядовими майданчиками, бачиш життя місцевих. Вечорами хостел з караоке, більярдом і картами; тур на 4 дні коштував 17000 руб. усе включено. Дістатись можна автобусом з Ханоя чи Сапи; радить молодим, хто говорить англійською.",
+     "thumb": "photos/DgXwmi9Aw8q_010.jpg"
+    },
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів пригод — Хажанг.",
+     "thumb": "photos/DgjszNuTpZI_007.jpg"
+    }
+   ]
+  },
+  {
+   "id": "hue",
+   "name": "Хюе",
+   "name_local": "Huế",
+   "region": "Центральний В'єтнам, провінція Тхианьтхьєн-Хюе",
+   "kind": "city",
+   "lat": 16.463712,
+   "lng": 107.590863,
+   "description": "Колишня столиця династії Нгуєн (1802–1945) на Запашній річці з величною Імператорською цитаделлю, палацами та гробницями імператорів. Це історичне й культурне серце центрального В'єтнаму, а старовинна кухня Хюе вважається однією з найвишуканіших у країні. Порада: виділіть мінімум день на цитадель і гробниці (Мін Манг, Кхай Динь, Ту Дик), а по дорозі до Дананга зупиніться на перевалі Хайван.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Хюе, провінція Тхианьтхьєн-Хюе, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQgiTRYDJDcQsbfBWWu3vgWhhdpyCwe2oT5AR6bgHt9DRunpNlAnL2nktHLSDxS3gDxT6aIiYRWszFX3LeYzEO2vGExaXSP-gbCK6QNyjDl1Ky_VUvVN7-vRKnUA0nFaOpxuz5=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJMVCkHqQ_l8Tj4zqsaeTJZMBxGVm_aJ5EKdK2Ah199eAi0lbk0VuYkfmMg-f5Wmm7wPtAcSMzaJRz9Q9JOCIjDPCmsdTWYAEJZx6rtD9raok2C7Rtxov0eXYw6R8yYR7Covo=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_013.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_012.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    },
+    {
+     "src": "photos/DhBWKTOh23-_014.jpg",
+     "credit": "@nga_minh_sa",
+     "reel": "DhBWKTOh23-"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів історії — Хюе.",
+     "thumb": "photos/DgjszNuTpZI_013.jpg"
+    },
+    {
+     "code": "DhBWKTOh23-",
+     "author": "nga_minh_sa",
+     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
+     "says": "Четверте місце: можна торкнутися давньокитайської історії, побачити, як виглядали палаци, і зайти всередину.",
+     "thumb": "photos/DhBWKTOh23-_012.jpg"
     }
    ]
   },
@@ -1343,6 +1931,62 @@
      "url": "https://www.instagram.com/reel/Dg-RxTxpRri/",
      "says": "Автор радить цей спа-комплекс (поверх B1) для перезавантаження приблизно за 700 рублів: гарячі й холодні басейни, сауни, тиха зона, кінотеатр з Netflix і ресторан. В онсенах знімати не можна, купаються повністю голими, чоловіча й жіноча зони окремі.",
      "thumb": "photos/Dg-RxTxpRri_002.jpg"
+    }
+   ]
+  },
+  {
+   "id": "bababa-japanese-restaurant-da-nang",
+   "name": "Bababa — японський ресторан з безлімітом",
+   "name_local": "Bababa Japanese Restaurant",
+   "region": "Дананг",
+   "kind": "venue",
+   "lat": 16.064133,
+   "lng": 108.223265,
+   "description": "Японський ресторан-буфет неподалік пляжу Мі Кхе: замовляєте з меню суші, сашимі, темпуру чи м’ясо на грилі, а страви приносять до столу. Набір страв залежить від обраного тарифу, тож перед замовленням перевірте, що в нього входить. Ресторан працює у дві зміни, тому серед дня не приходьте.",
+   "hours": "щодня 11:00–13:30 та 17:00–21:30 (джерела трохи різняться, варто уточнити: 0789 68 68 56)",
+   "rating": "4,8",
+   "price": "буфет орієнтовно 279 000–469 000 ₫ з особи (сайт ресторану, червень 2026)",
+   "address": "333 Hồ Nghinh, An Hải, Đà Nẵng",
+   "website": "https://bababadanang.vn",
+   "google_maps_url": "https://www.google.com/maps/place/Ichiban+sushi+%C4%91%C3%A0+n%E1%BA%B5ng/@16.0641333,108.2232655,17z/data=!3m1!4b1!4m6!3m5!1s0x3142191c361b4823:0xdde87196e2cd2d16!8m2!3d16.0641333!4d108.2232655!16s%2Fg%2F11rmrxclsh",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBKsHZxfKOEi5r8mxhk1caClfZjOCoxdgHnktIPcIdoy4eEGqGThzhmYP96N5-1EWyDANaHo7kHETxrK0FzbKHFkbxU0apkQNBxgnLWZXWhRi_SJmVEPeADp5ofCJorVyQxyj5=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Ichiban+sushi+%C4%91%C3%A0+n%E1%BA%B5ng/@16.0641333,108.2232655,17z/data=!3m1!4b1!4m6!3m5!1s0x3142191c361b4823:0xdde87196e2cd2d16!8m2!3d16.0641333!4d108.2232655!16s%2Fg%2F11rmrxclsh",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5QZAvV-prXd5_BqRFEx_qX2dfWuj4ZPX_b7WaI5-sTgvR-1L_yYHg7exxIfwTtw_VDXiCIapdSegPun1hnD2mtd51RoGni7eQyGjqu1Vsl7r5wxs8xpCCICTLJ-l8Dr__v7OdEXt-jh6c=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Ichiban+sushi+%C4%91%C3%A0+n%E1%BA%B5ng/@16.0641333,108.2232655,17z/data=!3m1!4b1!4m6!3m5!1s0x3142191c361b4823:0xdde87196e2cd2d16!8m2!3d16.0641333!4d108.2232655!16s%2Fg%2F11rmrxclsh",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjqqfGk01vmdZABuW7hZ_CmTwaKGTlaSwc_1DOGTxYEb5QXxxSjXfcMbJgdEcVFNZpOOjQdvmqeNDuGjlNPzOcAs9IghMFbUAsao3YwM3RiogGbL3RNADYAe6VWJgWdbh5itqZbqg=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Ichiban+sushi+%C4%91%C3%A0+n%E1%BA%B5ng/@16.0641333,108.2232655,17z/data=!3m1!4b1!4m6!3m5!1s0x3142191c361b4823:0xdde87196e2cd2d16!8m2!3d16.0641333!4d108.2232655!16s%2Fg%2F11rmrxclsh",
+     "reel": null
+    },
+    {
+     "src": "photos/DhRymt5O9nr_033.jpg",
+     "credit": "@bakay_sevas",
+     "reel": "DhRymt5O9nr"
+    },
+    {
+     "src": "photos/DhRymt5O9nr_014.jpg",
+     "credit": "@bakay_sevas",
+     "reel": "DhRymt5O9nr"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DhRymt5O9nr",
+     "author": "bakay_sevas",
+     "url": "https://www.instagram.com/reel/DhRymt5O9nr/",
+     "says": "Автор радить японський ресторан із безлімітом за замовленням із меню: роли, сашимі, запечені устриці, темпура, лосось і м’ясо на грилі, страви приносять до столу. Їхній сет коштував 399 000 донгів (≈15,2 $), сети стартують від 199 000 донгів, адреса — 333 Hồ Nghinh.",
+     "thumb": "photos/DhRymt5O9nr_033.jpg"
     }
    ]
   },
@@ -2237,80 +2881,6 @@
    ]
   },
   {
-   "id": "da-lat",
-   "name": "Далат",
-   "name_local": "Đà Lạt",
-   "region": "Центральне нагір'я, провінція Ламдонг",
-   "kind": "city",
-   "lat": 11.935372,
-   "lng": 108.445617,
-   "description": "Гірське місто на висоті близько 1500 м із прохолодним кліматом, соснами, озерами та французькою колоніальною архітектурою. Тут багато парків, водоспадів і активностей: від каньйонінгу до гонок на картах. Беріть теплу кофту на вечір і виділіть мінімум 2–3 дні.",
-   "hours": "",
-   "rating": "4,8",
-   "price": "",
-   "address": "Далат, провінція Ламдонг, В'єтнам",
-   "website": "",
-   "google_maps_url": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikrSycTSsgbNifktf-1Y5DYwvbBofhcZePshv_OKgsPJDfPNKAwyf4LRe8-BHtsEidXMkYWbL_aMEn8KpfmMQScMTAi0r_w4gu8tKSd6vikWHzVzjRx6bj98Bc693hqf21Jr7PIlQi4PdX=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj2UvYGWuU_EtyEkSk_bnZ6EKZG-xcWz_smg_QNCuIQX_bGUSUDNWn-2jLPP-gGaKZB3CfXI6ynqg9pH4JF5fkz2XNkPvPvE4QN4wGxswewKZKHHcVWFedZE3sy7S3gj84EPEHUZCgcR5J_=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5XHK88El-QGMQXcTCD6FGHR5NRU0pAp3nEt_xr4DzQ5rs8pW23uv0QzQs237R4whvVN2BsnGH3RZSwwJ70u5Ticv87tPqu7W5tnI8SLXOVLDgmll6uTzY0BIGmC3qy_RA29fUG=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgPu0n-dF_vLsLXhbxhoUe8GbadFzSCy8F3TpLn6YksC93x4r8SojwyHywtCN4QQIwJSohczGfoMpnUBDAnWHfgh85fRFSnNePhz1t5Y1qCZ56Dw5-J6QhwBLVwGOWHqNSTjFaiJs82VO9o=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb50XT6vxpabuAVEdPyg0mkJ784WKAO3NryiHoh4fF-JHR17SXx0vx-W-EixzZZperMirbElo1znqtWzrIraBMl6BbUSHdgAhXdy3z5UErmqfv4ezOQrt4lXcs33rfi15JvpTqjEai7b9LWU=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrhTb9SLvrKoD9sd_rwy4WgYKvqkeAHmiLBihj-LzA_UvjWtRSx452B8offTDJPEAlIsXVHb6OEX3qQknnxVNjF1sqSLY6tz_7s8nVmekV3OrYg7tfanvjY2rHyAODpaQ-r6cSUS9oxGg6=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%C4%90%C3%A0+L%E1%BA%A1t+L%C3%A2m+%C4%90%E1%BB%93ng+Vi%E1%BB%87t+Nam/@11.9353721,108.4456174,17z/data=!3m1!4b1!4m6!3m5!1s0x3171139c0f1751b1:0x578123bbdb7e9364!8m2!3d11.9353721!4d108.4456174!16s%2Fg%2F11h808f4n_",
-     "reel": null
-    },
-    {
-     "src": "photos/DgniRVDhDkX_009.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    },
-    {
-     "src": "photos/DgniRVDhDkX_010.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DgniRVDhDkX",
-     "author": "trubin_roman",
-     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
-     "says": "4-те місце: гарна природа, купа парків і цікавих активностей — є чим зайнятись.",
-     "thumb": "photos/DgniRVDhDkX_009.jpg"
-    }
-   ]
-  },
-  {
    "id": "mekong-delta",
    "name": "Дельта Меконгу",
    "name_local": "Đồng bằng sông Cửu Long",
@@ -2567,6 +3137,75 @@
    ]
   },
   {
+   "id": "cao-bang",
+   "name": "Каобанг",
+   "name_local": "Cao Bằng",
+   "region": "Північний В'єтнам, провінція Каобанг (кордон з Китаєм)",
+   "kind": "nature",
+   "lat": 22.635689,
+   "lng": 106.252214,
+   "description": "Каобанг — гірська провінція на кордоні з Китаєм із рисовими терасами, карстовими пейзажами та геопарком ЮНЕСКО. Головна зірка — потужний водоспад Банзьок (Дек-Тян) на кордоні, поруч печера Нгуом Нгао й озеро Бабе. Порада: найкраще їхати у вересні–жовтні, коли рис золотий, а після дощів водоспад найповноводніший. Для поїздок по серпантинах краще орендувати скутер із гідом або авто.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Провінція Каобанг, північний В'єтнам; центр — місто Каобанг",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WigHy-aLdj8lG9JWavLjIYQP8M9l4km5azJB9062YQq5Pe4jjwMebbvGWAXYyKcWKCjjZZkpGTGb8CXhZ0o_bVXIvfzMgvvGsLkEMCAYYlUp6_VCyPkezf0HXZgaHqBqe-OkxlE6A=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQgiTRYDJDcQsbfBWWu3vgWhhdpyCwe2oT5AR6bgHt9DRunpNlAnL2nktHLSDxS3gDxT6aIiYRWszFX3LeYzEO2vGExaXSP-gbCK6QNyjDl1Ky_VUvVN7-vRKnUA0nFaOpxuz5=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhS2_AxSBiDsGd6lyWgdujEA1lADjTxjH8Fdf00M-wCve6A-UiHbAmKBwpSxDcbxJebLBh_h0a32klzCOwv7ZgktZ4FXU4SzMiwZXUdWkVpdTUAH8ziRB66L6AM7sapgW08e1e8=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhKXu6mGeq_naT738-PWhdep2RPs6QFHaUTfn5msUPztCTvxApw6DVyAziOg91EMEsTVHj1dwbeVcNR229YiC-kQak99hJH3fZ3WSjcp5LJ2oCwzeHhQ3KIz_faxOJlZmsXqFLA_SVCQAQ=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfoIyHyoWIRcPzDja0HxcsAcXswAcPCkCvojMmbpCOxjzcK4wP8KKADFpDfzf5wGNEJwc4IhuKi7bWGhV7O5cV-k1hkwFHzQ1D0LmNlhQfi8_xTYRVM8Mhdfw9pEWE6GGpwsIa=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXHQDSgAzdl4uVL8WEv8vwqakfZ-g-qpionlyQlMQoZK6WuOaxbP6CqpGsgpJz8k1aPBlCnZaNZRGj_xVjKyjFWP1XmQq8sxk7vzL6x4c0zSBKYWS-1pHEzrLd7mUQERXFJl3yGA=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/%D0%9A%D0%B0%D0%BE-%D0%91%D0%B0%D0%BD%D0%B3,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@22.7382435,106.0515443,9z/data=!3m1!4b1!4m6!3m5!1s0x36ca5cb6615867e7:0x653772f437765458!8m2!3d22.635689!4d106.2522143!16zL20vMDI0cGZo",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_008.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів водоспадів — Каобанг.",
+     "thumb": "photos/DgjszNuTpZI_008.jpg"
+    }
+   ]
+  },
+  {
    "id": "coworking-da-nang",
    "name": "Коворкінг-«храм віддалених працівників» (Дананг)",
    "name_local": "Enosta Space (колишній Enouvo Space)",
@@ -2601,6 +3240,132 @@
      "url": "https://www.instagram.com/reel/Dd8lXIJz1yu/",
      "says": "Автор, що живе у В'єтнамі майже два роки, в захваті від коворкингів Дананга. Цей працює 24/7, вхід вільний — плата лише за напій (чайник чаю з медом і цукерками ≈ 2,5$), швидкий вайфай, тиша, понад 200 місць, рис з куркою чи стейк ≈ 1,5$ і окрема зала з капсульними ліжками для дрімоти. Точну назву рілс не вказує, а пошук її не знайшов, тож координати — центр Дананга.",
      "thumb": "photos/Dd8lXIJz1yu_008.jpg"
+    }
+   ]
+  },
+  {
+   "id": "con-dao",
+   "name": "Кондао",
+   "name_local": "Côn Đảo",
+   "region": "Південь В'єтнаму, архіпелаг у Південно-Китайському морі (особлива зона Кондао, м. Хошимін)",
+   "kind": "nature",
+   "lat": 8.700928,
+   "lng": 106.611447,
+   "description": "Кондао — архіпелаг із 16 островів із дикими пляжами, коралами та національним парком, де на пляжах відкладають яйця морські черепахи. Тут тихо, без масового туризму, а ще лишилася похмура історія колишніх французьких і південнов'єтнамських в'язниць, які нині музеї. Порада: беріть скутер для об'їзду острова, а за черепашками (сезон приблизно травень–вересень) їдьте з рейнджерами за попередньою реєстрацією.",
+   "hours": "",
+   "rating": "4,6",
+   "price": "",
+   "address": "Côn Đảo, особлива зона Кондао, Хошимін, В'єтнам",
+   "website": "http://condaoresort.vn",
+   "google_maps_url": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6nAR9SRIo_oYU8JDj6978myEfzJ3HJUOKAoNwB9lMCu3nDrQ0guTj7F8evcXCnm650W9uLgxvgOoVkJfknrnFu19x2eUa3Sy3rBGF6ky9QdFYteP08f2EVAW7Yup_VqecrN94Yxw=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhLgTXzXD9V3RabgjkU2H8KS-MXgkc-wOfAQul2aE8jR5lkjaj-9lSEnhij-ch-Nhe0ApgrFTMA85n1T6xSCzJ2zL2wjs_xBhLTFL94W1S4-6xWtIfgnZeCE79n7EQCqlXrcgtWt9yH7YUj=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTOUpern35qJv2hKExJxUwjEfORzXoBBnvoReDBlsEOhKunHn8LBW4-jKArpQ869uL6eC8dIh3RDQVRKwmzNwFTlkPWz8rgo8ZdSKeSrs2MfpEGP9OEYbzUnhOB-MssulNX3iVCW_EYLXo=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBYlJIRW3pmAxJj7oU_VdbsJnCCr_vxZFpUbpsKaqYKia2iE0fTmBq1IrKPj5RzqIXXgVdOjeR3bgUkEkz4O6alIdXLn_qPzuZwxXkUWNu4Kj2az7Tk3s2ya1uhViwm4rQl6WQcB-nO6jJ=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhoAKKP7AHzzOUu8UneJ2s9FKYKRx0DD3CPBd5HAIFyGkSRoPR1pYfqBviz9TPcNlX7gozOAIiRoDU81amOf4rod083y9My8EcGo2pbyMB89XMvg-WumEBo8FJ2VWD_V5C-StGHdTHNuVA=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhsY9nNs5hl0NJKLwmNajDDEXEYDQGb3DhqWWD4WCgoK1wZbckgGUHeST7QEIkQ5n4kbc0tPn1ESxrmhb-dLpTHg9nZLauHQJpm5Lt2akrBNJPc39l7zgfi_Tqvb4gHrMtlZihkTYNHqPE=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/C%C3%B4n+%C4%90%E1%BA%A3o/@8.6944336,106.6398703,12z/data=!3m1!4b1!4m6!3m5!1s0x3198a9186b2f6e91:0xe0a6ec6a3d538a81!8m2!3d8.7009282!4d106.6114474!16zL20vMDVzaDBw",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_023.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для спокійного відпочинку — Кондао.",
+     "thumb": "photos/DgjszNuTpZI_023.jpg"
+    }
+   ]
+  },
+  {
+   "id": "quy-nhon",
+   "name": "Куїнён",
+   "name_local": "Quy Nhơn",
+   "region": "Центральне узбережжя, провінція Зялай (раніше Біньдінь)",
+   "kind": "city",
+   "lat": 13.778217,
+   "lng": 109.241523,
+   "description": "Спокійне прибережне місто в центральному В'єтнамі з довгою міською набережною, чистими пляжами та рибальськими селищами поруч. Тут значно менше туристів, ніж у Нячангу чи Дананзі, тож це гарне місце, щоб відпочити від натовпів. Поїздьте мопедом на Ки Ко, Ейкей Сунг і до пагод та веж чампа, а свіжі морепродукти їжте на місцевих ринках і в закладах біля пляжу.",
+   "hours": "",
+   "rating": "",
+   "price": "",
+   "address": "Куїнён, В'єтнам",
+   "website": "",
+   "google_maps_url": "https://www.google.com/maps/place/Quy+Nhon,+%D0%94%D0%B6%D0%B0-%D0%9B%D0%B0%D0%B9,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@13.7802304,109.2328451,14z/data=!3m1!4b1!4m6!3m5!1s0x316f6c7fb83e08eb:0x2dd7a40505599c8!8m2!3d13.7782174!4d109.2415233!16zL20vMDZqeXdk",
+   "notes": [],
+   "photos": [
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix7xzygh-CZEMH7eksV1ExughFTnM7jVZNuE5iAKxR6v5m54ab8tkcLEQaSYcykpdLClM8yxCckfCnTkMMugnO2pybdm1IzafAnco7hOm61lbGBfimEAdgy4_1DRIDsP-Cn0-L5V6XP1q_=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Quy+Nhon,+%D0%94%D0%B6%D0%B0-%D0%9B%D0%B0%D0%B9,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@13.7802304,109.2328451,14z/data=!3m1!4b1!4m6!3m5!1s0x316f6c7fb83e08eb:0x2dd7a40505599c8!8m2!3d13.7782174!4d109.2415233!16zL20vMDZqeXdk",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbT5OUH1rlaJylFqlQQy-BmkcEPgpDTOhpd2tsVTfRqJ6CkYC2E7bdOILaKMi5lfCKv2dD50ZdLe62Xrl3PMxt5G4v-xnzprvUtvXcplKW1i7fRoD9kZ-s7hDjc2T7c2DSNh0=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Quy+Nhon,+%D0%94%D0%B6%D0%B0-%D0%9B%D0%B0%D0%B9,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@13.7802304,109.2328451,14z/data=!3m1!4b1!4m6!3m5!1s0x316f6c7fb83e08eb:0x2dd7a40505599c8!8m2!3d13.7782174!4d109.2415233!16zL20vMDZqeXdk",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzpxkaC1Skh6TGHG-s-7ibIk7TDJe-HbYJwhrUhuIv_YTVxlCVrkdCAUTOShk85NWIDgaYnARrhplG-HoV7zFDTAzZJdE0csWuvjek2KNBkxPtdtBuuBqs2XnoNytnw3ZzkbFz=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Quy+Nhon,+%D0%94%D0%B6%D0%B0-%D0%9B%D0%B0%D0%B9,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@13.7802304,109.2328451,14z/data=!3m1!4b1!4m6!3m5!1s0x316f6c7fb83e08eb:0x2dd7a40505599c8!8m2!3d13.7782174!4d109.2415233!16zL20vMDZqeXdk",
+     "reel": null
+    },
+    {
+     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhwSMovRHD6j4mLStneFx8jw3hGQia1iozHsZMZSP9uteQ8fibN2i0rWJ4CyE-p2r8sXmlRPZnU-XEoEucGJEvJs5khkH1PIiHTpDJ7kqEpaEX8hlsLEP8jbnb6oYj1_OL7F3fc=w1280-h960-k-no",
+     "credit": "Google Maps",
+     "page": "https://www.google.com/maps/place/Quy+Nhon,+%D0%94%D0%B6%D0%B0-%D0%9B%D0%B0%D0%B9,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@13.7802304,109.2328451,14z/data=!3m1!4b1!4m6!3m5!1s0x316f6c7fb83e08eb:0x2dd7a40505599c8!8m2!3d13.7782174!4d109.2415233!16zL20vMDZqeXdk",
+     "reel": null
+    },
+    {
+     "src": "photos/DgjszNuTpZI_017.jpg",
+     "credit": "@vnexpress_hanoi",
+     "reel": "DgjszNuTpZI"
+    }
+   ],
+   "reels": [
+    {
+     "code": "DgjszNuTpZI",
+     "author": "vnexpress_hanoi",
+     "url": "https://www.instagram.com/reel/DgjszNuTpZI/",
+     "says": "Для любителів прихованих перлин — Куїнем.",
+     "thumb": "photos/DgjszNuTpZI_017.jpg"
     }
    ]
   },
@@ -2833,74 +3598,6 @@
      "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
      "says": "Сьоме місце: найстаріші храми Азії просто в джунглях, у кожен можна зайти всередину й побачити, що від них залишилось.",
      "thumb": "photos/DhBWKTOh23-_008.jpg"
-    }
-   ]
-  },
-  {
-   "id": "nha-trang",
-   "name": "Нячанг",
-   "name_local": "Nha Trang",
-   "region": "Кханьхоа, південно-центральне узбережжя",
-   "kind": "city",
-   "lat": 12.240994,
-   "lng": 109.196397,
-   "description": "Головний пляжний курорт В'єтнаму з довгою піщаною набережною, теплим морем, дайвінгом і поїздками на острови. Тут є розважальний парк VinWonders, а ще багато магазинів із усім потрібним для відпустки. Туристів багато, тож для спокою обирайте ранок або менш відвідувані пляжі.",
-   "hours": "",
-   "rating": "",
-   "price": "",
-   "address": "Нячанг, провінція Кханьхоа, В'єтнам",
-   "website": "",
-   "google_maps_url": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTDXi2Fcn-KBhfSKSWO_LdZ47E09a_kD9lSGCkh7aLXaJZDSZzCDmgzrpgPK4rT1wBtSpIRqaI_qiIflzPpdnk5-25TK30EbXE5c8jKlNPVHbmshAyGGgKOHznseVDUgkTgBS1=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WifejjrgLJZ2t6pCBRrjajWVVsptGb5EvUDvhHJXJx1pw55SvxF1bDkCUD7PQhhrgWZ9I92kdWN-Clbk6i_iL3dNsQEiaUJZyB87x2WEUQG6tfqjIbkIdsHag-lhFLlQPP9udNzn-0_Jjw=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi0vPuDtbOazAk1-VVfEejm_ujUhqYyBZe_smCVITWOnF2na-E9Pj-euFLf47NSSJk2RpZJigS-1PJ8I9OkeuheTo1kdNac_IH_lrYXCDytbOqQI7rZK2HeBPpt17vomuWN9YWZtiMeHGL3=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhahxE_8Cn4D_FrViMBOCX3roi1IPlSgNult0hGQKjNcRvQUl4R-nWKaV7pxdYl86B93LCv8g5ZKZoiU1SJ5PUazkpJmre0qWMvKSpqtvmyEzG2rRcHcmHggbpNPcMOj_1R3sC1=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WinXGpfzrYLEbUKdRvZCFhllqpc7hnLkS58dFG3y9CtAjTjxF2Vu9bpv2MsOpKNDRrfGIZon4J_EW3KhkMP1wDGE-cHLhztMJTkGJFHpYOTaoEOgGs4tNM1m59hcy5Ys0Ux50Nxnw=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Nha+Trang,+%D0%9A%D1%85%D0%B0%D0%BD%D1%85-%D0%A5%D0%BE%D0%B0,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@12.223718,109.2762695,12z/data=!3m1!4b1!4m6!3m5!1s0x317066bb1a8acfcb:0x51feadf3f8807739!8m2!3d12.2409935!4d109.1963968!16zL20vMDQ0Y2p2",
-     "reel": null
-    },
-    {
-     "src": "photos/DgniRVDhDkX_005.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    },
-    {
-     "src": "photos/DgniRVDhDkX_006.jpg",
-     "credit": "@trubin_roman",
-     "reel": "DgniRVDhDkX"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DgniRVDhDkX",
-     "author": "trubin_roman",
-     "url": "https://www.instagram.com/reel/DgniRVDhDkX/",
-     "says": "6-те місце: забагато туристів, із вражаючого — хіба що VinWonders.",
-     "thumb": "photos/DgniRVDhDkX_005.jpg"
     }
    ]
   },
@@ -4666,255 +5363,6 @@
    ]
   },
   {
-   "id": "ta-xua",
-   "name": "Та Суа",
-   "name_local": "Tà Xùa",
-   "region": "Шонла (повіт Бак’єн), північний захід В'єтнаму",
-   "kind": "city",
-   "lat": 21.299793,
-   "lng": 104.484712,
-   "description": "Високогірна комуна на межі провінцій Шонла та Єнбай, на висоті 1600–1800 м, відома «полюванням на хмари»: уранці долини вкриті морем туману, а гребінь «Спина динозавра» здіймається над ним. Поряд піки Дінь Зіо (Вітряний пік, ≈2865 м) та оглядовий пункт Кхе Кай. Найкращий сезон — з вересня до березня (особливо січень–березень); хмари непередбачувані, тож закладайте 2 ночі. Дорога вузька й крута, тепло вдягайтеся — вночі холодно.",
-   "hours": "",
-   "rating": "4,7",
-   "price": "",
-   "address": "Xã Tà Xùa, huyện Bắc Yên, tỉnh Sơn La, Việt Nam",
-   "website": "",
-   "google_maps_url": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfFxxnX6adLhqoHrj4d5p6M1gZCGDH_nimcHseffHbJ_wN_531rzHcGFQ5-_sN_pT3Q_heO-onF9Tycd2-XCKzjMeLNoGkdm2I7KahlNbBLiXhfuJZ6uZ2vsbySmdJ-y6DStybSXGKqjs=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgSL1G28bjgFig-V8Nc9apjxQL1bpIriIGt5EOouuxXm68KoLUKysysYnQkZST4EmmxdZiNadYM6BOc3OZ23a5DrtXxy5I4d14uABm9xZ77iu0s6MAN3e2yqdU986P09aqK4geEDQ=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6hugM5-bK_TmgnqH-ur01Hs2YkCn2PRqO8Z9ARxWrCb6kO7rCYGPhOOOEalh1pbkYjLndlIlc0oirP0qufDGgFt4YtUwOi-SVJUwyWU7RCi2pt78Al4jRVg3kt8FyHgG9e-aeF2ArmokOo=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6VFbbyr4FYxY3e34v01MoAMHdaf4nXJ2qJrI7YjbYuACTfY6uFGrdWlobmEztwO9gBNdEmGbcfgyrWqYF_aQW_gEDQ_aWPo0VUbCk06kNXZSrYpLotNRdixbklT_TB4PiCo7Jqa4HQzJ8=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/T%C3%A0+x%C3%B9a,+B%E1%BA%AFc+y%C3%AAn+,+S%C6%A1n+La/@21.2997933,104.4847116,17z/data=!3m1!4b1!4m6!3m5!1s0x31330700053db7ff:0x8caff61ec7696974!8m2!3d21.2997933!4d104.4847116!16s%2Fg%2F11zjqq4yjz",
-     "reel": null
-    },
-    {
-     "src": "photos/DfT1QyHJAhV_043.jpg",
-     "credit": "@bel4iy",
-     "reel": "DfT1QyHJAhV"
-    },
-    {
-     "src": "photos/DfT1QyHJAhV_071.jpg",
-     "credit": "@bel4iy",
-     "reel": "DfT1QyHJAhV"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DfT1QyHJAhV",
-     "author": "bel4iy",
-     "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
-     "says": "Кінцева точка 3-го дня мото-трипу: село, щоб піднятися вище хмар і побачити хмонгів. Дісталися вже в темряві по розбитій серпантинній дорозі, заселилися в готель з видом на гори; температура близько 18°, вечеря — після пошуків їжі, окрім свинячих субпродуктів.",
-     "thumb": "photos/DfT1QyHJAhV_043.jpg"
-    }
-   ]
-  },
-  {
-   "id": "phong-nha",
-   "name": "Фонг На — Ке Банг",
-   "name_local": "Vườn quốc gia Phong Nha - Kẻ Bàng",
-   "region": "Куангбінь, Центральний В'єтнам",
-   "kind": "nature",
-   "lat": 17.477679,
-   "lng": 106.13404,
-   "description": "Національний парк ЮНЕСКО з карстовими горами, джунглями та однією з найбільших печерних систем світу: підземні річки, величезні зали, сталактити. Тут і Фонг На з поїздкою на човні, і Тьєн Шон, і Тхієн Зионг (Райська печера), і Сон Дунг. Порада: найкращий сезон — лютий–серпень, а на Сон Дунг та інші трекінги бронюйте тур заздалегідь.",
-   "hours": "Печера Фонг На: щодня приблизно 7:00–17:00 (уточнюйте на місці); сам парк — вільний прохід",
-   "rating": "4,6",
-   "price": "Вхід у парк безкоштовний; печера Фонг На ≈150 000 ₫ (дорослий) + човен ≈550 000 ₫ на 12 осіб; Тьєн Шон ≈40 000 ₫; Райська печера ≈250 000 ₫",
-   "address": "Sơn Trạch, Bố Trạch, Quảng Bình, Vietnam (≈45 км на північний захід від Донгхої)",
-   "website": "https://phongnhakebang.vn",
-   "google_maps_url": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6FldrcanrdFNki3LknvCr2uP9Qdhw2LcPvGulu1duUufvHOypdOfTlTq1COa3nEklI5rh1rAI-Ls-JJoxabPzTf6DHCII88ClnLgNh6g-iTrFNksCf9_6LmAw_6j1iD-xcULSZJFFvfJI=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6WTw_9OB8gp4bOW0C5FXByPC8S5yKkTtvO2DYU0idce-86eBlR0oRy8Apasy3YCZqCSqzYPBFM3uI5d02Y6JFB5uBofVf-PXj3a0ynxz0VEXs2e-PehRCMS8mBwKGRmg17GwSM=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb41Dcf7UUKQZfZ8KadI1ydnpFwP8V5IS2zjO14N-_pzxtYagzCC4EsfjeyRbZSgEkFprMPpwI_xgUOGQZguw02dto6Fhdqo2Xgg7IadZwWodq47d0t4QdUzaZSza9E6p7djQXcb=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyWvlPcFKDFAp34rqYAXaSlq5mzi95i9bQifNVePgPC154eD7dH5sqzGevt2b0TgaQ4VBJdEpHcp8-kFvPqMvZJK3O82qOxAjWQDqrldr-l75KdVg3jNmAR8i1jUBnb85e7tGr=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiRlPQrx9s8QJgGcUtZe83cdecuvG7Y-Jgo8B5ku7_Egub64eBcDsHVcXHTavNxubeQOcJ_Rx6LJACOHcaoJx2VbfrMtMxejMjzQVPB6ZFVoYtEDIp2i38T7yAfSzwcxLZJLWLb=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhGdUOIVzRKo3GBI_qvs8qKfoj-xSdOiVokj_kpYQpbiLRjZkLKAkynYRptUOz7jUFL6HkE6HJ1gpBgYIFPj5nO92gNZVmSqBEfa14_5-I2D9sM852wumEx3jlUaKOzbDOBBbT5-75Iym4H=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/Phong+Nha+-+Ke+Bang+National+Park/@17.477679,106.1340395,17z/data=!3m1!4b1!4m6!3m5!1s0x3138ba4e96f40ad5:0x5d3b4a2c611e58b0!8m2!3d17.477679!4d106.1340395!16zL20vMDR6OGxi",
-     "reel": null
-    },
-    {
-     "src": "photos/DhBWKTOh23-_021.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
-    },
-    {
-     "src": "photos/DhBWKTOh23-_023.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DhBWKTOh23-",
-     "author": "nga_minh_sa",
-     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
-     "says": "Третє місце: місце, якого майже ніде не зустрінеш; підземні річки, печери, наче потрапив на іншу планету.",
-     "thumb": "photos/DhBWKTOh23-_021.jpg"
-    }
-   ]
-  },
-  {
-   "id": "phu-quoc",
-   "name": "Фукуок",
-   "name_local": "Phú Quốc",
-   "region": "Кієнзянг, південний В'єтнам (Сіамська затока)",
-   "kind": "city",
-   "lat": 10.289879,
-   "lng": 103.98402,
-   "description": "Найбільший острів В'єтнаму з білими пляжами, пальмами та національним парком, що вкриває майже половину острова. Тут добре для пляжного відпочинку, снорклінгу, нічного ринку в Зионгдонгу, ферм з перловими устрицями та виробництва рибного соусу. Порада: найкращий сезон — з листопада по квітень, а скутер зручно орендувати, щоб об'їхати південні пляжі (Бай Сао, Бай Кхем).",
-   "hours": "",
-   "rating": "4,4",
-   "price": "",
-   "address": "Острів Фукуок, провінція Анзянг (раніше Кієнзянг), В'єтнам",
-   "website": "https://nha-hang-happy.localo.site/",
-   "google_maps_url": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6IciOBy0WnJoZJn4VndGv2Iz_JS93TB9x7meXG5ixL5NBosvWblXPZsH5e-8z74S3zbTXT7PxxEzIHNImv_o5rYWI6GHJZiYYsLqhfyN8N7qlM5-sAW4aoHjiOkkDi8TIKVClK=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4AFmem8giQ-NapAlIBDvX0Kc6lRIFYVf5w4QVYTbH6OesbFa-Bj0T6PwoGYuDJQs8wEOhC24X_rBh7jkmqqHJ55csmINijKmeQ75Iq9grLcdnMNJEWf40mQ4lyNNiG2dfO_wt5=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5qnCwOO0hhVMG5gC3DNNAHuHgAm7XFUj71_eV9iPGaqkvLeVqFBwIQc3qRP1dLk4UNsQR7L0sO5kizsB7TLNuDafKJTZdpqu4_B-p8YxKzkHZT_Dd5H7ipF0K7i0PgL8F3r9O2L0NxPEH=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7XIBzcmNFWCATK0S8_kFQ4gxDsB13J2m8_WJslil5Dba0mbdnMvO6lS4t-_BSrYDDzGP-HOKojWPILwOQtFl57H1ldbvvG2wxfhnpWS8aARFcqU-mvX_ake57hCLGeNTKKTqz=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh3Abl42t5yM74-a4eGE5yRtjb4NA-zCOSmJgNaBqQQYi8ipqmZDgJpCEXiK3pr3ZGgok9Ot7MWz7PobMJnOlBpFdpDchp95gWF7SMcWd6r0meG8pMNPZPL9vnXRinl6I51D8LKVg=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whf01_AwwJLTE4JB_U7S0pKvih2_VvWjpTyh2lT2ZFua3dNYy2XIIIStPBi3r08i4NYoz15of-291wjSfa8bMknpZu3J4N7WzQxhw5SGS6cgCwLRUmStaYhlR0n3sUrZ_Q69Q2B=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA/@10.2288454,103.957424,11z/data=!3m1!4b1!4m6!3m5!1s0x31a78c62b49eda17:0x8aa79fbbdd72cdb!8m2!3d10.289879!4d103.98402!16zL20vMDVtcG43",
-     "reel": null
-    },
-    {
-     "src": "photos/DfHoXOAn7B6_011.jpg",
-     "credit": "@work.in.vietnam",
-     "reel": "DfHoXOAn7B6"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DfHoXOAn7B6",
-     "author": "work.in.vietnam",
-     "url": "https://www.instagram.com/reel/DfHoXOAn7B6/",
-     "says": "Прогулянки островами та снорклінг; для Фукуока в маршруті відведено 4 дні.",
-     "thumb": "photos/DfHoXOAn7B6_011.jpg"
-    }
-   ]
-  },
-  {
-   "id": "ha-giang-loop",
-   "name": "Ха Занг Луп",
-   "name_local": "Hà Giang Loop",
-   "region": "Провінція Ха Занг, північ В'єтнаму",
-   "kind": "route",
-   "lat": 22.816801,
-   "lng": 104.950451,
-   "description": "Культовий мотомаршрут приблизно на 350 км гірськими дорогами на кордоні з Китаєм. Дорога йде через перевал Ма Пі Ленг, каньйон Ньо Куе, рисові тераси й села народностей мяо та яо. Більшість їде 3–4 дні з тур-оператором або з водієм-«easy rider», а ночують у хостелах і homestay з караоке та посиденьками. Найкращий сезон: осінь (рисові тераси жовтіють у вересні–жовтні) і весна. Не їдьте без досвіду, бо дороги круті й туманні. Беріть теплий одяг і перевіряйте страховку на мотоцикл.",
-   "hours": "",
-   "rating": "",
-   "price": "Тур на 3–4 дні зазвичай коштує приблизно $100–200 з ночівлями та харчуванням (залежить від хостелу й формату)",
-   "address": "Стартова точка: місто Ха Занг, провінція Ха Занг, В'єтнам",
-   "website": "",
-   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=22.8168007,104.9504515",
-   "notes": [],
-   "photos": [
-    {
-     "src": "photos/DgXwmi9Aw8q_010.jpg",
-     "credit": "@lesya.zdesyaaa",
-     "reel": "DgXwmi9Aw8q"
-    },
-    {
-     "src": "photos/DgXwmi9Aw8q_012.jpg",
-     "credit": "@lesya.zdesyaaa",
-     "reel": "DgXwmi9Aw8q"
-    },
-    {
-     "src": "photos/wiki_ha-giang-loop.jpg",
-     "credit": "Wikipedia",
-     "page": "https://en.wikipedia.org/wiki/H%C3%A0_Giang_province",
-     "reel": null
-    }
-   ],
-   "reels": [
-    {
-     "code": "DgXwmi9Aw8q",
-     "author": "lesya.zdesyaaa",
-     "url": "https://www.instagram.com/reel/DgXwmi9Aw8q/",
-     "says": "Авторка називає Ха Занг Луп своїм улюбленим досвідом у Південно-Східній Азії: з ранку до 16:00 катаєшся горами з неймовірними видами й оглядовими майданчиками, бачиш життя місцевих. Вечорами хостел з караоке, більярдом і картами; тур на 4 дні коштував 17000 руб. усе включено. Дістатись можна автобусом з Ханоя чи Сапи; радить молодим, хто говорить англійською.",
-     "thumb": "photos/DgXwmi9Aw8q_010.jpg"
-    }
-   ]
-  },
-  {
    "id": "hoa-lu",
    "name": "Хоалу — стародавня столиця",
    "name_local": "Cố đô Hoa Lư",
@@ -5123,56 +5571,6 @@
      "url": "https://www.instagram.com/reel/DfT1QyHJAhV/",
      "says": "Одна з найвайбовіших локацій півночі В'єтнаму; автор їде її відвідати.",
      "thumb": "photos/DfT1QyHJAhV_048.jpg"
-    }
-   ]
-  },
-  {
-   "id": "hue",
-   "name": "Хюе",
-   "name_local": "Huế",
-   "region": "Центральний В'єтнам, провінція Тхианьтхьєн-Хюе",
-   "kind": "city",
-   "lat": 16.463712,
-   "lng": 107.590863,
-   "description": "Колишня столиця династії Нгуєн (1802–1945) на Запашній річці з величною Імператорською цитаделлю, палацами та гробницями імператорів. Це історичне й культурне серце центрального В'єтнаму, а старовинна кухня Хюе вважається однією з найвишуканіших у країні. Порада: виділіть мінімум день на цитадель і гробниці (Мін Манг, Кхай Динь, Ту Дик), а по дорозі до Дананга зупиніться на перевалі Хайван.",
-   "hours": "",
-   "rating": "",
-   "price": "",
-   "address": "Хюе, провінція Тхианьтхьєн-Хюе, В'єтнам",
-   "website": "",
-   "google_maps_url": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
-   "notes": [],
-   "photos": [
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQgiTRYDJDcQsbfBWWu3vgWhhdpyCwe2oT5AR6bgHt9DRunpNlAnL2nktHLSDxS3gDxT6aIiYRWszFX3LeYzEO2vGExaXSP-gbCK6QNyjDl1Ky_VUvVN7-vRKnUA0nFaOpxuz5=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
-     "reel": null
-    },
-    {
-     "src": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJMVCkHqQ_l8Tj4zqsaeTJZMBxGVm_aJ5EKdK2Ah199eAi0lbk0VuYkfmMg-f5Wmm7wPtAcSMzaJRz9Q9JOCIjDPCmsdTWYAEJZx6rtD9raok2C7Rtxov0eXYw6R8yYR7Covo=w1280-h960-k-no",
-     "credit": "Google Maps",
-     "page": "https://www.google.com/maps/place/%D0%A5%D1%8E%D0%B5,+%D0%A2%D1%85%D0%B8%D0%B0+%D0%A2%D1%85%D1%96%D1%94%D0%BD+%D0%A5%D1%83%D0%B5,+%D0%92'%D1%94%D1%82%D0%BD%D0%B0%D0%BC/@16.368645,107.614556,10z/data=!3m1!4b1!4m6!3m5!1s0x3141a115e1a7935f:0xbf3b50af70b5c7b7!8m2!3d16.4637117!4d107.5908628!16zL20vMGc3c2w",
-     "reel": null
-    },
-    {
-     "src": "photos/DhBWKTOh23-_012.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
-    },
-    {
-     "src": "photos/DhBWKTOh23-_014.jpg",
-     "credit": "@nga_minh_sa",
-     "reel": "DhBWKTOh23-"
-    }
-   ],
-   "reels": [
-    {
-     "code": "DhBWKTOh23-",
-     "author": "nga_minh_sa",
-     "url": "https://www.instagram.com/reel/DhBWKTOh23-/",
-     "says": "Четверте місце: можна торкнутися давньокитайської історії, побачити, як виглядали палаци, і зайти всередину.",
-     "thumb": "photos/DhBWKTOh23-_012.jpg"
     }
    ]
   },
@@ -5610,7 +6008,7 @@
    "reels": []
   }
  ],
- "reels_total": 26,
+ "reels_total": 28,
  "reels_without_place": [
   {
    "code": "DfUPPOQn6wK",
